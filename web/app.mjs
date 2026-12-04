@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const currency = new Intl.NumberFormat('en-CA', { style:'currency', currency:'CAD', minimumFractionDigits:0, maximumFractionDigits:2 });
 const integer = new Intl.NumberFormat('en-CA');
-const statuses = { A:'Private foundation', B:'Public foundation', C:'Charitable organization' };
+import {statuses, filingKey, filingIndex, searchText} from './filings.mjs';
 const geography = { AB:'Alberta', BC:'British Columbia', MB:'Manitoba', NB:'New Brunswick', NL:'Newfoundland and Labrador', NS:'Nova Scotia', NT:'Northwest Territories', NU:'Nunavut', ON:'Ontario', PE:'Prince Edward Island', QC:'Quebec', SK:'Saskatchewan', YT:'Yukon' };
 const money = cents => cents == null ? 'Unavailable' : currency.format(cents / 100);
 const memo = new Map();
@@ -43,13 +43,17 @@ function save() {
   const url = new URL(location.href);
   const params = new URLSearchParams();
   if (charity) params.set('charity', charity[0]);
-  for (const field of ['query','region','designation','sort','period']) if ($(field).value && $(field).value !== 'name') params.set(field, $(field).value);
+  for (const field of ['query','region','designation','sort','measure']) {
+    const value = $(field).value;
+    if (value && !(field === 'sort' && value === 'name') && !(field === 'measure' && value === '2')) params.set(field, value);
+  }
+  if (historyRows.length) params.set('period', filingKey(historyRows, Number($('period').value)));
   url.hash = params.toString();
   history.replaceState(null, '', url);
 }
 
-function drawList() {
-  const text = normalized($('query').value);
+function drawList(updateLink = true) {
+  const text = normalized(searchText($('query').value));
   const tokens = text.split(' ').filter(Boolean);
   const region = $('region').value, type = $('designation').value;
   const sorted = $('sort').value === 'revenue' ? sortedRevenue : directory;
@@ -61,18 +65,18 @@ function drawList() {
       hits = matches.concat(hits.filter(r => !ids.has(r[0])));
     }
   }
-  $('result-status').textContent = integer.format(hits.length) + ' charities';
+  $('result-status').textContent = hits.length ? integer.format(hits.length) + (hits.length === 1 ? ' charity' : ' charities') : 'No matches. Try fewer words or clear a filter.';
   const list = hits.slice(0, perPage).map(r => {
     const b = element('button');
     b.type = 'button';
     b.setAttribute('aria-pressed', String(charity?.[0] === r[0]));
     b.append(element('strong', r[1]), element('small', [locationFor(r), r[0]].filter(Boolean).join(' · ')));
-    b.addEventListener('click', () => open(r));
+    b.addEventListener('click', () => navigate(r));
     return b;
   });
   $('results').replaceChildren(...list);
   $('more').hidden = perPage >= hits.length;
-  save();
+  if (updateLink) save();
 }
 
 function metric(label, value) {
@@ -87,6 +91,7 @@ function drawBars() {
     const item = element('div', undefined, 'bar-item');
     const bar = element('div', undefined, 'bar');
     const fill = element('i');
+    if (r[metric] < 0) { fill.className = 'negative'; bar.title = 'Negative amount, shown by magnitude'; }
     fill.style.width = Math.abs(r[metric] || 0) / maximum * 100 + '%';
     bar.append(fill);
     bar.setAttribute('aria-hidden','true');
@@ -110,7 +115,7 @@ function drawPeriod() {
       const button = element('button', name || charity[1], 'jump-button');
       button.type = 'button';
       button.title = 'Open this recipient’s charity profile';
-      button.addEventListener('click', () => open(charity));
+      button.addEventListener('click', () => navigate(charity));
       recipient.append(button);
     } else recipient.textContent = name || 'Unnamed recipient';
     tr.append(recipient, element('td', bn || '—'), element('td', money(total)));
@@ -120,13 +125,17 @@ function drawPeriod() {
   drawBars();
   save();
 }
+function navigate(row) {
+  if (charity?.[0] !== row[0]) history.pushState(null, '', location.href);
+  open(row);
+}
 async function open(row, savedPeriod, jump = true) {
   charity = row; historyRows = []; grantTable = [];
   const ticket = ++request;
   $('view').hidden = true;
   $('placeholder').hidden = false;
   $('placeholder').textContent = 'Opening filings for ' + row[1] + '…';
-  drawList();
+  drawList(false);
   try {
     const bucket = Number(row[0].slice(0, 9)) % manifest.buckets;
     if (!memo.has(bucket)) memo.set(bucket, await (await response('./data/' + bucket + '.json')).json());
@@ -140,14 +149,19 @@ async function open(row, savedPeriod, jump = true) {
   $('title').textContent = row[1];
   $('designation-label').textContent = [row[0], statuses[row[4]], locationFor(row)].filter(Boolean).join(' · ');
   $('period').replaceChildren(...historyRows.map((r, i) => option(r[0] + ' · dataset ' + r[1], i)));
-  $('period').value = savedPeriod && +savedPeriod < historyRows.length ? savedPeriod : '0';
-  $('action-status').textContent = '';
+  const position = filingIndex(historyRows, savedPeriod);
+  $('period').value = String(Math.max(0, position));
+  $('action-status').textContent = position < 0 ? 'The linked filing is unavailable. Showing the latest available filing.' : '';
   $('placeholder').hidden = true;
   $('view').hidden = false;
   drawPeriod();
-  if (jump) $('title').focus({ preventScroll: window.matchMedia('(min-width: 851px)').matches });
+  if (jump) {
+    $('title').focus({preventScroll:true});
+    $('detail').scrollIntoView({block:'start'});
+  }
 }
 function escapeCSV(value) {
+  if (typeof value === 'number') return String(value);
   const text = String(value ?? '');
   return '"' + (/^[=+\-@\t\r]/.test(text) ? "'" : '') + text.replaceAll('"','""') + '"';
 }
@@ -157,7 +171,7 @@ function csv(file, rows) {
   const a = element('a'); a.href = url; a.download = file; a.click();
   setTimeout(() => URL.revokeObjectURL(url), 3000);
 }
-function dollars(cents) { return cents == null ? '' : (cents / 100).toFixed(2); }
+function dollars(cents) { return cents == null ? '' : cents / 100; }
 
 async function init() {
   try {
@@ -168,6 +182,7 @@ async function init() {
       a.href = url;
       $('source-list').append(' ', a);
     }
+    for (const [code, label] of Object.entries(statuses)) $('designation').append(option(label, code));
     directory = await charityIndex();
     for (const r of directory) {
       r[7] = normalized([r[0], r[1], r[2], r[3], geography[r[2]]].join(' '));
@@ -181,25 +196,46 @@ async function init() {
     $('result-status').textContent = 'The directory could not be opened. Follow the official charity-search link or reload this page.';
     return;
   }
-  const hash = new URLSearchParams(location.hash.slice(1));
-  for (const field of ['query','region','designation','sort']) if (hash.has(field)) $(field).value = hash.get(field).slice(0,130);
+  function restore() {
+    clearTimeout(timer);
+    const hash = new URLSearchParams(location.hash.slice(1));
+    $('query').value = (hash.get('query') || '').slice(0,130);
+    for (const field of ['region','designation','sort','measure']) {
+      const select = $(field);
+      select.value = hash.get(field);
+      if (select.selectedIndex < 0) select.selectedIndex = 0;
+    }
+    const selected = lookup.get(hash.get('charity'));
+    if (selected) open(selected, hash.get('period'), true);
+    else {
+      ++request;
+      charity = null; historyRows = []; grantTable = [];
+      $('view').hidden = true;
+      $('placeholder').hidden = false;
+      $('placeholder').textContent = hash.has('charity') ? 'The linked charity is unavailable in this directory. Try searching by name.' : 'Choose a charity to see its reported finances and gifts.';
+      drawList();
+    }
+  }
   $('query').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { perPage = 15; drawList(); }, 120); });
   for (const field of ['region','designation','sort']) $(field).addEventListener('change', () => { perPage = 15; drawList(); });
   $('more').addEventListener('click', () => { perPage += 15; drawList(); });
   for (const button of document.querySelectorAll('[data-query]')) button.addEventListener('click', () => { $('query').value = button.dataset.query; perPage = 15; drawList(); });
-  $('period').addEventListener('change', drawPeriod);
-  $('measure').addEventListener('change', drawBars);
+  $('period').addEventListener('change', () => { drawPeriod(); $('action-status').textContent = ''; });
+  $('measure').addEventListener('change', () => { drawBars(); save(); $('action-status').textContent = ''; });
   $('copy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(location.href); $('action-status').textContent = 'Link copied.'; }
     catch { $('action-status').textContent = 'Copy the URL from your browser’s address bar.'; }
   });
   $('grant-export').addEventListener('click', () => {
     const period = historyRows[Number($('period').value)];
-    csv('charity-gifts-' + charity[0] + '-' + period[0] + '.csv', [['fiscal_period_end','donee_number','reported_donee_name','gift_value_cad'], ...grantTable.map(r => [period[0],r[0],r[1],dollars(r[2])])]);
+    csv('charity-gifts-' + charity[0] + '-' + period[0] + '.csv', [['fiscal_period_end','donee_number','reported_donee_name','gift_value_cad','donor_number','donor_name','source_dataset_year','source_url'], ...grantTable.map(r => [period[0],r[0],r[1],dollars(r[2]),charity[0],charity[1],period[1],manifest.sources[period[1]]])]);
   });
-  $('financial-export').addEventListener('click', () => csv('charity-finances-' + charity[0] + '.csv', [['fiscal_period_end','source_dataset_year','revenue_cad','expenditures_cad','assets_cad','liabilities_cad'], ...historyRows.map(r => [r[0],r[1],...r.slice(2,6).map(dollars)])]));
-  const selected = lookup.get(hash.get('charity'));
-  if (selected) open(selected, hash.get('period'), false);
-  else drawList();
+  $('financial-export').addEventListener('click', () => csv('charity-finances-' + charity[0] + '.csv', [['fiscal_period_end','source_dataset_year','revenue_cad','expenditures_cad','assets_cad','liabilities_cad','charity_number','charity_name','source_url'], ...historyRows.map(r => [r[0],r[1],...r.slice(2,6).map(dollars),charity[0],charity[1],manifest.sources[r[1]]])]));
+  document.querySelector('.skip').addEventListener('click', event => {
+    event.preventDefault();
+    $('query').focus();
+  });
+  window.addEventListener('popstate', restore);
+  restore();
 }
 init();
