@@ -1,0 +1,532 @@
+[
+  {
+    "id": "rasc",
+    "title": "Royal Astronomical Society of Canada (RASC)",
+    "description": "Follow astronomy centres by registration number, including clubs that file under another name. Earlier returns can predate membership in RASC (Société royale d’astronomie du Canada).",
+    "sources": [
+      {
+        "label": "RASC centre directory",
+        "url": "https://www.rasc.ca/centres"
+      },
+      {
+        "label": "National registration",
+        "url": "https://www.rasc.ca/support-us"
+      },
+      {
+        "label": "Prince George centre history",
+        "url": "https://pgrasc.org/"
+      },
+      {
+        "label": "Sunshine Coast club history",
+        "url": "https://sunshinecoastastronomy.wordpress.com/about/"
+      },
+      {
+        "label": "Halifax donations policy (PDF)",
+        "url": "https://www.halifax.rasc.ca/images/documents/G14%20Donations%20to%20Halifax%20Centre%202024-10-01.pdf"
+      }
+    ],
+    "members": [
+      {
+        "label": "St. John’s",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://www.stjohnsrasc.ca/"
+      },
+      {
+        "label": "Halifax",
+        "bn": null,
+        "role": "unmatched",
+        "note": "The centre’s October 2024 donations policy says it had no separate charity registration and could not issue tax receipts.",
+        "url": "https://www.halifax.rasc.ca/images/documents/G14%20Donations%20to%20Halifax%20Centre%202024-10-01.pdf"
+      },
+      {
+        "label": "New Brunswick",
+        "bn": "768353070RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.rasc.ca/centres"
+      },
+      {
+        "label": "Société d’astronomie de Montréal (SAM)",
+        "bn": null,
+        "role": "unmatched",
+        "note": "RASC lists SAM separately from the Montréal Centre.",
+        "url": "https://www.lasam.ca/about"
+      },
+      {
+        "label": "Montréal Centre",
+        "bn": null,
+        "role": "unmatched",
+        "note": "RASC lists two centres in Montréal. This is the Montréal Centre.",
+        "url": "https://rascmontreal.org/"
+      },
+      {
+        "label": "Ottawa",
+        "bn": "119126258RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ottawa.rasc.ca"
+      },
+      {
+        "label": "Kingston",
+        "bn": "827905720RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://kingston.rasc.ca"
+      },
+      {
+        "label": "Belleville",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://rascbelleville.ca/"
+      },
+      {
+        "label": "Niagara",
+        "bn": "119126274RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://astronomyniagara.com/"
+      },
+      {
+        "label": "Toronto",
+        "bn": "889410577RR0001",
+        "role": "chapter",
+        "note": "The Toronto Centre has its own registration, separate from the national society.",
+        "url": "https://rascto.ca/"
+      },
+      {
+        "label": "Mississauga",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://mississauga.rasc.ca/"
+      },
+      {
+        "label": "Hamilton",
+        "bn": "119126266RR0001",
+        "role": "chapter",
+        "note": "The registered name includes 1968. Hamilton Amateur Astronomers is a separate club.",
+        "url": "https://www.rasc.ca/centres"
+      },
+      {
+        "label": "Kitchener-Waterloo",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://kw.rasc.ca/"
+      },
+      {
+        "label": "Sudbury",
+        "bn": null,
+        "role": "unmatched",
+        "note": "Also known as Sudbury Astronomy Club.",
+        "url": "https://sudburyastronomyclub.com"
+      },
+      {
+        "label": "London",
+        "bn": "892626243RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.rasclondon.ca/"
+      },
+      {
+        "label": "Sarnia",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://sites.google.com/site/rascsarnia/home"
+      },
+      {
+        "label": "Windsor",
+        "bn": "891510141RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.rascwindsor.com/"
+      },
+      {
+        "label": "Thunder Bay",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://www.tbrasc.org/"
+      },
+      {
+        "label": "Winnipeg",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://winnipeg.rasc.ca/"
+      },
+      {
+        "label": "Regina",
+        "bn": "889013595RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://regina.rasc.ca/"
+      },
+      {
+        "label": "Saskatoon",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://saskatoon.rasc.ca"
+      },
+      {
+        "label": "Edmonton",
+        "bn": "119126324RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://edmontonrasc.com/"
+      },
+      {
+        "label": "Calgary",
+        "bn": "119126316RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://calgary.rasc.ca/"
+      },
+      {
+        "label": "Okanagan",
+        "bn": "852276948RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ocrasc.ca/"
+      },
+      {
+        "label": "Fraser Valley",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://www.rasc.ca/centres"
+      },
+      {
+        "label": "Prince George",
+        "bn": "891422339RR0001",
+        "role": "chapter",
+        "note": "Look for Prince George Astronomical Society in the filings. Its centre history explains how the society joined RASC.",
+        "url": "https://pgrasc.org/"
+      },
+      {
+        "label": "Vancouver",
+        "bn": "856085485RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.rasc.ca/centres"
+      },
+      {
+        "label": "Victoria",
+        "bn": "119126332RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://victoria.rasc.ca/"
+      },
+      {
+        "label": "Sunshine Coast",
+        "bn": "812832277RR0001",
+        "role": "chapter",
+        "note": "Sunshine Coast Astronomy Club became a centre in 2008. The club name and location match the CRA record. The number here follows CRA because the donation page gives a different number.",
+        "url": "https://sunshinecoastastronomy.wordpress.com/about/"
+      },
+      {
+        "label": "Yukon",
+        "bn": null,
+        "role": "unmatched",
+        "note": "",
+        "url": "https://www.rasc.ca/centres"
+      },
+      {
+        "label": "RASC national office",
+        "bn": "119126282RR0001",
+        "role": "national",
+        "note": "The national society publishes this registration number. Toronto Centre files separately.",
+        "url": "https://www.rasc.ca/support-us"
+      }
+    ]
+  },
+  {
+    "id": "ronald-mcdonald",
+    "title": "Ronald McDonald House",
+    "description": "Compare the regional charities behind Canadian houses and family rooms. Several sites can share one return. Earlier years follow today’s charity accounts through name changes and mergers.",
+    "sources": [
+      {
+        "label": "Ronald McDonald House Canada program directory",
+        "url": "https://www.ronaldmcdonaldhouse.ca/en/find-a-program-location"
+      }
+    ],
+    "members": [
+      {
+        "label": "BC and Yukon",
+        "bn": "119222404RR0001",
+        "role": "chapter",
+        "note": "The Children’s Family House Society of B.C. files for this region.",
+        "url": "https://ronaldmcdonaldhousebcy.ca/contact-us/"
+      },
+      {
+        "label": "Alberta",
+        "bn": "119157402RR0001",
+        "role": "chapter",
+        "note": "The northern and southern chapters merged in 2018. The earlier separate Northern Alberta account is excluded.",
+        "url": "https://ronaldmcdonaldhousealberta.org/about/"
+      },
+      {
+        "label": "Saskatchewan",
+        "bn": "107407983RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ronaldmcdonaldhousesk.ca/"
+      },
+      {
+        "label": "Manitoba",
+        "bn": "104125323RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ronaldmcdonaldhousemanitoba.ca/"
+      },
+      {
+        "label": "Toronto",
+        "bn": "118852631RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ronaldmcdonaldhousetoronto.ca/"
+      },
+      {
+        "label": "Ottawa",
+        "bn": "119051480RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ronaldmcdonaldhouseottawa.ca/"
+      },
+      {
+        "label": "South Central Ontario",
+        "bn": "132779836RR0001",
+        "role": "chapter",
+        "note": "Based in Hamilton.",
+        "url": "https://www.ronaldmcdonaldhousesco.ca/"
+      },
+      {
+        "label": "Southwestern Ontario",
+        "bn": "119158806RR0001",
+        "role": "chapter",
+        "note": "London and Windsor share this account.",
+        "url": "https://ronaldmcdonaldhouseswo.ca/"
+      },
+      {
+        "label": "Québec",
+        "bn": "118921931RR0001",
+        "role": "chapter",
+        "note": "The Montréal and Québec City houses use the same charity number.",
+        "url": "https://maisonronaldmcdonaldqc.ca/"
+      },
+      {
+        "label": "Maritimes",
+        "bn": "118932490RR0001",
+        "role": "chapter",
+        "note": "The regional filing covers programs including Halifax and Moncton.",
+        "url": "https://ronaldmcdonaldhousemaritimes.ca/"
+      },
+      {
+        "label": "Newfoundland and Labrador",
+        "bn": "850502865RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ronaldmcdonaldhousenl.ca/"
+      },
+      {
+        "label": "Ronald McDonald House Canada",
+        "bn": "119123032RR0001",
+        "role": "national",
+        "note": "National account.",
+        "url": "https://www.ronaldmcdonaldhouse.ca/en/find-a-program-location"
+      }
+    ]
+  },
+  {
+    "id": "food-banks",
+    "title": "Food Banks Canada associations",
+    "description": "Compare the provincial and territorial associations listed by Food Banks Canada. Local food banks are outside this selection. The PEI association has no confirmed match here.",
+    "sources": [
+      {
+        "label": "Food Banks Canada association directory",
+        "url": "https://foodbankscanada.ca/about-us/provincial-and-territorial-associations/"
+      }
+    ],
+    "members": [
+      {
+        "label": "Food Banks BC",
+        "bn": "861331130RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.foodbanksbc.com/"
+      },
+      {
+        "label": "Food Banks Alberta",
+        "bn": "868896994RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://foodbanksalberta.ca/"
+      },
+      {
+        "label": "Food Banks of Saskatchewan",
+        "bn": "847758968RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://skfoodbanks.ca/"
+      },
+      {
+        "label": "Harvest Manitoba",
+        "bn": "131792616RR0001",
+        "role": "chapter",
+        "note": "Formerly Winnipeg Harvest.",
+        "url": "https://www.harvestmanitoba.ca/"
+      },
+      {
+        "label": "Feed Ontario",
+        "bn": "885260968RR0001",
+        "role": "chapter",
+        "note": "Filed under Ontario Association of Food Banks.",
+        "url": "https://feedontario.ca/"
+      },
+      {
+        "label": "Les Banques alimentaires du Québec",
+        "bn": "121134316RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://banquesalimentaires.org/"
+      },
+      {
+        "label": "Feed NB",
+        "bn": "129191250RR0001",
+        "role": "chapter",
+        "note": "Feed NB uses the Food Depot Alimentaire account. The historical New Brunswick Association of Food Banks has a separate registration and is excluded.",
+        "url": "https://www.feednb.ca/contact-us/"
+      },
+      {
+        "label": "Feed Nova Scotia",
+        "bn": "119039337RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.feednovascotia.ca/"
+      },
+      {
+        "label": "PEI Association of Food Banks",
+        "bn": null,
+        "role": "unmatched",
+        "note": "The network lists this association. Its contact address also serves a local food bank, so a shared address alone cannot identify a separate return.",
+        "url": "https://foodbankscanada.ca/about-us/provincial-and-territorial-associations/"
+      },
+      {
+        "label": "Community Food Sharing Association",
+        "bn": "119227429RR0001",
+        "role": "chapter",
+        "note": "Newfoundland and Labrador.",
+        "url": "https://www.cfsanl.ca/"
+      },
+      {
+        "label": "Food Bank Society of the Yukon",
+        "bn": "822547816RR0001",
+        "role": "chapter",
+        "note": "Filed under Food Bank Society of Whitehorse.",
+        "url": "https://yukonfoodbank.ca/"
+      },
+      {
+        "label": "Food Banks Canada",
+        "bn": "130643737RR0001",
+        "role": "national",
+        "note": "National account.",
+        "url": "https://foodbankscanada.ca/about-us/provincial-and-territorial-associations/"
+      }
+    ]
+  },
+  {
+    "id": "alzheimer",
+    "title": "Alzheimer societies",
+    "description": "Compare the ten provincial and territorial contacts listed by the Alzheimer Society of Canada. Some serve more than one jurisdiction. Local societies with separate registrations are outside this selection.",
+    "sources": [
+      {
+        "label": "Alzheimer Society of Canada federation directory",
+        "url": "https://alzheimer.ca/en/help-information/find-your-areas-alzheimer-society"
+      }
+    ],
+    "members": [
+      {
+        "label": "BC and Yukon",
+        "bn": "118784891RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://alzheimer.ca/bc/en"
+      },
+      {
+        "label": "Alberta and Northwest Territories",
+        "bn": "129690343RR0001",
+        "role": "chapter",
+        "note": "The Calgary society has a separate registration.",
+        "url": "https://alzheimer.ca/ab/en"
+      },
+      {
+        "label": "Saskatchewan",
+        "bn": "129963617RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://alzheimer.ca/sk/en"
+      },
+      {
+        "label": "Manitoba",
+        "bn": "106705353RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://alzheimer.mb.ca/"
+      },
+      {
+        "label": "Ontario",
+        "bn": "118784842RR0001",
+        "role": "chapter",
+        "note": "The provincial account excludes separate local filings.",
+        "url": "https://alzheimer.ca/on/en"
+      },
+      {
+        "label": "Québec federation",
+        "bn": "892678863RR0001",
+        "role": "chapter",
+        "note": "Fédération québécoise des Sociétés Alzheimer. Individual local societies can file separately.",
+        "url": "https://alzheimer.ca/federationquebecoise/en"
+      },
+      {
+        "label": "New Brunswick",
+        "bn": "893280263RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://alzheimer.ca/nb/en"
+      },
+      {
+        "label": "Nova Scotia",
+        "bn": "106705379RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://alzheimer.ca/ns/en"
+      },
+      {
+        "label": "Prince Edward Island",
+        "bn": "138791389RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://alzheimer.ca/pei/en"
+      },
+      {
+        "label": "Newfoundland and Labrador",
+        "bn": "132071374RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://alzheimer.ca/nl/en"
+      },
+      {
+        "label": "Alzheimer Society of Canada",
+        "bn": "118784925RR0001",
+        "role": "national",
+        "note": "National account.",
+        "url": "https://alzheimer.ca/en/help-information/find-your-areas-alzheimer-society"
+      }
+    ]
+  }
+]

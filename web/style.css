@@ -82,3 +82,4 @@ button.bar-item:hover,button.bar-item[aria-pressed=true]{background:var(--sage);
 button.bar-item[aria-pressed=true]{font-weight:bold}
 .barlist{gap:.12rem}
 #source-list a{display:inline-block;padding:.18rem}
+.chapter-invite{padding:.8rem 1rem;margin-bottom:1rem;background:var(--sage);line-height:1.7}.chapter-invite strong{margin-right:.5rem}

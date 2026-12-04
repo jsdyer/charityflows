@@ -1,7 +1,7 @@
 {
   "id": "charityflows",
   "title": "Charity Flows",
-  "description": "Search Canadian charity filings from 2003 to 2025. Compare revenue, spending and assets, then follow gifts to other charities.",
+  "description": "Compare Canadian charity chapters or build your own group. Explore CRA filings from 2003 to 2025 and follow gifts between charities.",
   "category": "disclosures",
   "tags": [
     "cra",
@@ -14,7 +14,13 @@
     "history",
     "archive",
     "foundations",
-    "finances"
+    "finances",
+    "RASC",
+    "astronomy",
+    "Ronald McDonald House",
+    "Alzheimer",
+    "food banks",
+    "chapter comparison"
   ],
   "icon": "hand-heart",
   "url": "/charityflows/",

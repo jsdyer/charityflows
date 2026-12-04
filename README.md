@@ -1,10 +1,14 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
-Try CanadaHelps or a local foundation. Choose a bar to open that filing, then jump to gifts. The table and CSV show up to 40 entries per filing. Totals include all matched gifts.
+Compare RASC centres or build a group of up to 40 charities. Choose a year and open any amount to see the filing. Individual gift tables show up to 40 entries per return. Totals include all matched gifts.
 <!-- /coolcode:guide -->
 
 [Open Charity Flows](https://coolcode.ca/charityflows/). Explore registered Canadian charities by name, business number, city, province, designation or recent reported revenue. Compare available fiscal periods, inspect qualified-donee gift values, and follow recipients where their reported charity business number exactly matches the index.
+
+[Compare chapters](https://coolcode.ca/charityflows/groups/) starts with RASC, Ronald McDonald House, food bank associations and Alzheimer societies. The current roster is applied across years. National offices are optional. Each annual sum counts accounts with one return ending that year and an available figure. Change uses only accounts present in both years. These are nominal sums and transfers can appear twice. Missing matches are listed separately. Shared custom links include registration numbers.
+
+Review affiliations and unmatched entries in `scripts/groups.json` against the linked directories and CRA records. Update the roster review date on the comparison page when checking membership. The regular build validates distinct registration numbers and extracts the same filing histories for the presets. Custom groups load the full directory on demand.
 
 The Canada Revenue Agency publishes annual T3010 packages on the Open Government Portal. The archive uses 23 packages from [2003](https://open.canada.ca/data/en/dataset/2fd1ba9b-ef22-4454-b652-c3b8b522dfc3) through [2025](https://open.canada.ca/data/en/dataset/4b60228a-2b78-45d3-8e05-f7150b8fe8d8). Earlier forms use different line numbers. Newer files may gain filings or corrections. The index date records when CoolCode built this edition in UTC. Check each charity’s fiscal dates and current registration separately.
 

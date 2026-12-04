@@ -164,6 +164,10 @@ def paired(path, obj):
 
 
 def publish(files, scratch):
+    if __package__:
+        from .groups import write as write_groups
+    else:
+        from groups import write as write_groups
     dist = ROOT / "dist"
     # Partition one annual package at a time. Retain only the fields displayed
     # by the tool, without holding decades of individual gifts in memory.
@@ -216,6 +220,7 @@ def publish(files, scratch):
     }))
     page = dist / "index.html"
     page.write_text(page.read_text().replace("{{built}}", built))
+    write_groups(dist)
     print(f"Wrote {len(directory):,} charities and {filings:,} filings", flush=True)
 
 

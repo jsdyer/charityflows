@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare charity chapters and local centres · Charity Flows</title>
+<meta name="description" content="Compare RASC astronomy centres and other Canadian charity groups by revenue, spending, assets and gifts. See which local accounts filed and follow each figure to the CRA return.">
+<link rel="canonical" href="https://coolcode.ca/charityflows/groups/">
+<link rel="stylesheet" href="../style.css?v=groups1"><link rel="stylesheet" href="groups.css"><link rel="stylesheet" href="picker.css">
+<script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script><script type="module" src="app.mjs"></script>
+</head><body>
+<header><nav class="wrap mast"><a href="../">← Charity Flows</a><a href="/">CoolCode.ca</a></nav>
+<div class="hero"><div class="wrap"><h1>Compare charity chapters</h1><p>See local centres side by side, even when they file under different names. Pick a group or make your own from CRA registrations.</p>
+<p class="stamp">Index last updated <time datetime="{{built}}" data-coolcode-data-date>{{built}}</time> UTC · 2003–2025</p></div></div></header>
+<main class="wrap">
+<p id="status" role="status">Opening the comparison…</p>
+<noscript>Enable JavaScript to compare accounts. <a href="../">Return to Charity Flows</a>.</noscript>
+<div id="ready" hidden>
+<div class="controls">
+<label>Charity group<select id="group"></select></label>
+<label>Measure<select id="metric"></select></label>
+<label>Starting year<select id="from"></select></label>
+<label>Fiscal year ending<select id="year"></select></label>
+</div>
+<details id="builder"><summary>Build your own group</summary></details>
+<section class="panel report" aria-labelledby="title">
+<div class="heading"><h2 id="title"></h2><div class="actions"><button id="share">Copy comparison link</button><button id="download">Download CSV</button></div></div>
+<p id="copied" role="status"></p><input id="manual" aria-label="Comparison link" readonly hidden>
+<p id="description"></p>
+<label class="toggle"><input type="checkbox" id="national"> Include the national office</label>
+<div class="summary" aria-live="polite" aria-atomic="true"><div><span id="total-label"></span><strong id="total"></strong><span id="coverage"></span></div><div><span id="change-label"></span><strong id="change"></strong><span id="matched"></span></div></div>
+<p id="highlight"></p>
+<p class="caution" id="caution"></p>
+<h3 id="history-title">Group history</h3>
+<p class="hint">Choose a bar to change the selected year. The number of reporting accounts can change. A dash means no usable figures.</p>
+<div id="history" aria-labelledby="history-title" role="group"></div>
+<p id="year-note" class="hint"></p>
+<div class="heading"><h3>Which accounts reported?</h3><label>Order by<select id="order"><option value="now">Selected value</option><option value="delta">Largest increase</option><option value="fall">Largest decrease</option><option value="name">Name</option></select></label></div>
+<p class="hint">Open a figure for the exact filing. The bars compare selected values on the same scale.</p>
+<table><thead><tr><th>Account</th><th id="before-col"></th><th id="now-col"></th><th>Change</th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+<section id="roster" class="panel"><h2>Which organizations are included?</h2><p>Membership list reviewed December 4, 2026 · <a href="#ready">Back to comparison</a></p><p id="scope"></p><div id="gaps"></div><details><summary>Check names, registration numbers and sources</summary><ul id="matches"></ul><ul id="sources"></ul></details></section>
+<details class="panel methods"><summary>How the comparison works</summary>
+<p>Each registration number counts once. The group uses the same list of accounts throughout history. A centre’s name or affiliation may have changed. An account can cover several branches. An unmatched centre may file under another name or share a registration.</p>
+<p>The year is the calendar year in which the fiscal period ended. Different year ends and short periods can affect comparisons. If several returns end in one year, open the account to review them individually. That year is excluded from the group calculation for that account. Missing figures stay blank in the CSV. Reported zeros count.</p>
+<p>The selected total includes every selected account with one usable figure that year. The change uses only accounts with figures in both selected years. Amounts are nominal Canadian dollars. Adding returns can count transfers between organizations twice. These totals describe the selected accounts and cannot establish the finances or effectiveness of an entire network.</p>
+<p>On recent returns, revenue, spending, assets and liabilities use CRA T3010 lines 4700, 5100, 4200 and 4350. Revenue less spending requires both figures. Matched gifts sum positive recipient entries linked to the filing, including entries beyond the 40 shown in the individual profile. The 2011 package has no recipient table. A zero matched amount means no positive matched entries. The 2025 package may still grow.</p>
+<p><a href="../manifest.json">CRA packages and file dates</a> · <a href="https://github.com/jsdyer/charityflows">Method and source code</a></p>
+</details>
+</div></main></body></html>
