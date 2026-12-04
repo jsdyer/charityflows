@@ -40,7 +40,7 @@ def page(path, title, description, heading, body, built, article=True):
 <meta name="description" content="{esc(description)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{url}">
-<link rel="stylesheet" href="../../style.css?v=reports"><link rel="stylesheet" href="../reports.css">
+<link rel="stylesheet" href="../../style.css?v=reports"><link rel="stylesheet" href="../reports.css?v=2">
 <script type="application/ld+json">{schema}</script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
 <body><header><nav class="wrap mast"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="/">CoolCode.ca</a></nav>
@@ -124,7 +124,7 @@ def report(g, accounts, manifest, start, end):
         body.append('</tr>')
     body.append('</tbody></table>')
     if other:
-        body.append('<h2>Outside these totals</h2><ul>')
+        body.append('<h2 id="outside">Outside these totals</h2><ul>')
         for m in other:
             if m['bn']:
                 line=link(m['label'],filing(m['bn']))+' · '+link('Include the national office',query+'&national=1')
@@ -132,7 +132,7 @@ def report(g, accounts, manifest, start, end):
                 line=link(m['label'],m['url'])+' · No separate match'
             body.append('<li>'+line+('. '+esc(m['note']) if m.get('note') else '')+'</li>')
         body.append('</ul>')
-    body.append('<h2>How the names were matched</h2><p>Each registration number appears once. The comparison follows today’s selection back through earlier filings, including years before a name or affiliation changed. Some offices share a return. An unmatched organization may still have income. The year is the calendar year when the fiscal period ended.</p>')
+    body.append('<h2>How the names were matched</h2><p>Each registration number appears once. The comparison follows this selection back through earlier filings, including years before a name or affiliation changed. Some offices share a return. An unmatched organization may still have income. The year is the calendar year when the fiscal period ended.</p>')
     body.append('<details><summary>Check individual matches and exceptions</summary><ul>')
     for m in local:
         body.append('<li>'+link(m['label'],m['url'])+' · '+m['bn']+(' · '+esc(m['note']) if m.get('note') else '')+'</li>')
@@ -152,6 +152,7 @@ def write(dist, groups, accounts, manifest):
     start=end-5
     paths=['','groups/','groups/reports/']
     cards=[]
+    directory={}
     shortcuts=[]
     for g in groups:
         slug=g['id']
@@ -162,14 +163,36 @@ def write(dist, groups, accounts, manifest):
         html,count,usable,total=report(g,accounts,manifest,start,end)
         (dist/path).mkdir(exist_ok=True)
         (dist/path/'index.html').write_text(html)
-        cards.append(f'<article class="card"><h2>{link(g["title"],"../"+slug+"/")}</h2><p>{esc(g["description"])}</p><p><b>{money(total)}</b> in {end} revenue · {usable} of {count} accounts</p><div class="links">{link("Read report","../"+slug+"/")}{link("Compare and map","../?group="+slug)}</div></article>')
         group_names=' '.join([g['title'],slug,*g.get('aliases',[])])
+        directory[slug]=dict(names=group_names, members=[])
+        for m in g['members']:
+            account=accounts.get(m['bn'],{})
+            row=single(account,end) if account else None
+            directory[slug]['members'].append([
+                m['label'],m['bn'],m['role'],account.get('province'),account.get('city'),
+                money(row[2]) if row else '—',f'{row[0]}_{row[1]}' if row else '',
+                account.get('name'),*m.get('aliases',[])
+            ])
+        cards.append(f'''<article class="card" data-group="{slug}">
+<h2>{link(g["title"],"../"+slug+"/")}</h2><p class="scope-description">{esc(g["description"])}</p>
+<p class="group-total"><b>{money(total)}</b> in {end} group revenue · {usable} of {count} accounts</p>
+<div class="matches" hidden></div><div class="links">{link("Read report","../"+slug+"/")}{link("Compare and map","../?group="+slug,"map-link")}</div></article>''')
         numbers=' '.join(m['bn'] for m in g['members'] if m['bn'])
         aliases=' '.join([g['title'],slug,*g.get('aliases',[]),*(word for m in g['members'] for word in [m['label'],*m.get('aliases',[])])])
         names={m['bn']:[m['label'],*m.get('aliases',[])] for m in g['members'] if m['bn']}
         labels=esc(json.dumps(names,ensure_ascii=False,separators=(',',':')))
         shortcuts.append(f'<a data-labels="{labels}" href="./groups/{slug}/" data-numbers="{numbers}" data-group="{esc(group_names)}" data-aliases="{esc(aliases)}">{esc(g["title"])}</a>')
-    intro='<p class="lead">Find familiar organizations behind different registered names. Each report compares the same accounts across two years and links to the filings behind the numbers.</p><nav class="links">'+link('Compare on a map','../','go')+link('Choose your own charities','../?build=1#builder')+'</nav>'
+    index=json.dumps(directory,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    intro=f'''<p class="lead">Try your city to compare local charities across groups, or open a report to see how one group changed over time.</p>
+<section class="finder panel" hidden aria-label="Find charity groups">
+<div class="fields"><label>Group, charity, city or registration number<input type="search" id="find" placeholder="Try Halifax, McGill or SPCA"></label>
+<label>Filing province or territory<select id="area"><option value="">Anywhere</option></select></label><button type="button" id="clear">Clear</button></div>
+<div class="samples">Try <button type="button">Halifax</button><button type="button">Vancouver</button><button type="button">RASC</button><button type="button">Hospital</button></div>
+<p id="found" role="status"></p><a class="go" id="combine" hidden></a>
+<p id="limits" hidden>Amounts show {end} revenue. A dash means no single figure. Compare includes each matched member once and skips national offices. Locations use the latest filing address.</p>
+</section>
+<nav class="links">{link('Explore the map','../')}{link('Choose your own charities','../?build=1#builder')}</nav>
+<script id="directory" type="application/json">{index}</script><script type="module" src="../finder.mjs"></script>'''
     folder=dist/'groups/reports'
     folder.mkdir(exist_ok=True)
     (folder/'index.html').write_text(page(paths[2],'Canadian charity groups and chapter finances','Explore Canadian charity networks by local registration. Compare revenue, spending and assets across years with links to CRA returns.','Canadian charity groups',intro+'<div class="cards">'+''.join(cards)+'</div>',manifest['built'],False))

@@ -234,7 +234,11 @@ async function apply(ids){
       await Promise.all(Array.from({length:Math.min(3,jobs.length)},load));
     }
     if(token!==generation)return false;
-    custom={id:'custom',title:'My comparison',description:'Only the registration numbers you selected are included. The comparison link contains those numbers.',members:ids.map(bn=>({bn,label:data.accounts[bn].name,role:'chapter'}))};
+    const labels=new Map();
+    for(const group of data.groups)for(const member of group.members){
+      if(member.bn && !labels.has(member.bn))labels.set(member.bn,member.label);
+    }
+    custom={id:'custom',title:'My comparison',description:'Only the registration numbers you selected are included. The comparison link contains those numbers.',members:ids.map(bn=>({bn,label:labels.get(bn)||data.accounts[bn].name,role:'chapter'}))};
     if(!$('group').querySelector('[value=custom]'))$('group').add(new Option('My comparison','custom'));
     selectGroup(custom);render();$('status').textContent='';
     return true;

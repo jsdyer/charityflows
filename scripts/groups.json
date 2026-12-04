@@ -3910,5 +3910,3619 @@
       "U15 Canada",
       "universities"
     ]
+  },
+  {
+    "id": "bird-observatories",
+    "title": "Bird observatories and banding societies",
+    "aliases": [
+      "bird migration",
+      "bird banding",
+      "ornithology",
+      "CMMN",
+      "observatoires d’oiseaux"
+    ],
+    "description": "What does it cost to run a bird observatory? Compare ten charities named in the Canadian Migration Monitoring Network partner directory. Spending covers each organization’s full activities. One charity can run several stations. This selection leaves out stations with a broader parent organization.",
+    "sources": [
+      {
+        "label": "Birds Canada · NatureCounts partner profiles",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN"
+      },
+      {
+        "label": "Canadian Migration Monitoring Network",
+        "url": "https://www.birdscanada.org/canadian-migration-monitoring-network"
+      }
+    ],
+    "members": [
+      {
+        "label": "Beaverhill Bird Observatory",
+        "bn": "134413525RR0001",
+        "role": "chapter",
+        "note": "The filing city is Edmonton. The observatory is near Tofield.",
+        "url": "https://beaverhillbirds.com/welcome/visiting-bbo/",
+        "aliases": [
+          "BBO",
+          "Tofield"
+        ]
+      },
+      {
+        "label": "Bruce Peninsula Bird Observatory",
+        "bn": "884545112RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://bpbo.ca/links/",
+        "aliases": [
+          "BPBO",
+          "Cabot Head"
+        ]
+      },
+      {
+        "label": "Calgary Bird Banding Society",
+        "bn": "898874573RR0001",
+        "role": "chapter",
+        "note": "The society operates a monitoring station at Inglewood Bird Sanctuary.",
+        "url": "https://calgarybirdbandingsociety.org/",
+        "aliases": [
+          "Inglewood Bird Sanctuary",
+          "CBBS"
+        ]
+      },
+      {
+        "label": "Delta Marsh Bird Observatory",
+        "bn": "898162581RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://dmbo.ca/",
+        "aliases": [
+          "DMBO",
+          "Lake Manitoba"
+        ]
+      },
+      {
+        "label": "Haldimand Bird Observatory",
+        "bn": "866470081RR0001",
+        "role": "chapter",
+        "note": "NatureCounts describes several stations under this observatory.",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN",
+        "aliases": [
+          "Ruthven Park",
+          "Rock Point",
+          "Selkirk"
+        ]
+      },
+      {
+        "label": "Innis Point Bird Observatory",
+        "bn": "119071215RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN",
+        "aliases": [
+          "IPBO",
+          "Ottawa Banding Group",
+          "Shirley’s Bay"
+        ]
+      },
+      {
+        "label": "Mackenzie Nature Observatory",
+        "bn": "888019296RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN",
+        "aliases": [
+          "Mugaha",
+          "Mackenzie Migration Monitoring Program"
+        ]
+      },
+      {
+        "label": "Pelee Island Bird Observatory",
+        "bn": "826157943RR0001",
+        "role": "chapter",
+        "note": "Earlier work under the Pelee Island Heritage Centre is outside this registration.",
+        "url": "https://pibo.ca/en/ways-to-donate/",
+        "aliases": [
+          "PIBO"
+        ]
+      },
+      {
+        "label": "Prince Edward Point Bird Observatory",
+        "bn": "869685420RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.peptbo.ca/",
+        "aliases": [
+          "PEPtBO"
+        ]
+      },
+      {
+        "label": "Rocky Point Bird Observatory",
+        "bn": "869770123RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN",
+        "aliases": [
+          "RPBO",
+          "Vancouver Island"
+        ]
+      },
+      {
+        "label": "Long Point Bird Observatory",
+        "bn": null,
+        "role": "unmatched",
+        "note": "Birds Canada operates this program. Its national return covers much more than Long Point.",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN",
+        "aliases": [
+          "Birds Canada",
+          "Oiseaux Canada"
+        ]
+      },
+      {
+        "label": "Atlantic Bird Observatory",
+        "bn": null,
+        "role": "unmatched",
+        "note": "NatureCounts lists an Acadia University affiliation. No separate return was matched here.",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN",
+        "aliases": [
+          "Acadia University",
+          "Bon Portage Island",
+          "Seal Island"
+        ]
+      },
+      {
+        "label": "Thunder Cape Bird Observatory",
+        "bn": null,
+        "role": "unmatched",
+        "note": "NatureCounts describes a joint project. No separate return was matched here.",
+        "url": "https://naturecounts.ca/nc/cmmn/partners.jsp?switchlang=EN",
+        "aliases": [
+          "Thunder Bay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ns-health-foundations",
+    "title": "Nova Scotia hospital and health foundations",
+    "description": "Compare the QEII, IWK and smaller community funds across Nova Scotia. This selection combines the Nova Scotia Health directory with participants listed by Health Care Foundations of Nova Scotia, including hospice and mental health charities. It excludes separate hospital auxiliaries. Each figure covers a charity’s full return.",
+    "aliases": [
+      "Nova Scotia hospitals",
+      "NS Health",
+      "hospital foundations"
+    ],
+    "sources": [
+      {
+        "label": "Nova Scotia Health foundation directory",
+        "url": "https://www.nshealth.ca/get-involved/foundations"
+      },
+      {
+        "label": "Health Care Foundations of Nova Scotia participants",
+        "url": "https://hcfns.ca/about-us"
+      }
+    ],
+    "members": [
+      {
+        "label": "Aberdeen Health Foundation",
+        "bn": "857641153RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "All Saints Community Health Care Foundation",
+        "bn": "895964096RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Annapolis West Health Foundation",
+        "bn": "890997976RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Bayview Communities Health Foundation",
+        "bn": "895259331RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Buchanan Memorial Hospital Charitable Foundation",
+        "bn": "893484360RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Cape Breton Regional Hospital Foundation",
+        "bn": "130404593RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": [
+          "CBRH"
+        ]
+      },
+      {
+        "label": "Clare Health Centre Foundation",
+        "bn": "752030494RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://hcfns.ca/about-us",
+        "aliases": []
+      },
+      {
+        "label": "Cobequid Community Health Centre Foundation",
+        "bn": "898454350RR0002",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Colchester East Hants Health Centre Foundation",
+        "bn": "133597476RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Cumberland Health Care Foundation",
+        "bn": "893299966RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Dartmouth General Hospital Foundation",
+        "bn": "122455611RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Digby & Area Health Service Charitable Foundation",
+        "bn": "891289340RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Eastern Kings Memorial Health Foundation",
+        "bn": "886342195RR0001",
+        "role": "chapter",
+        "note": "The Wolfville return uses the initials E K M. A similarly named foundation in Souris, PEI has a different registration.",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": [
+          "EKM"
+        ]
+      },
+      {
+        "label": "Eastern Memorial Hospital Foundation",
+        "bn": "886282631RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Glace Bay Hospital Foundation",
+        "bn": "893024364RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Guysborough Memorial Hospital Foundation",
+        "bn": "889724399RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Hants Community Hospital Foundation",
+        "bn": "869664896RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Hospice Palliative Care Society of Cape Breton County",
+        "bn": "118963768RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Inverness Consolidated Memorial Hospital Foundation",
+        "bn": "118971365RR0001",
+        "role": "chapter",
+        "note": "CRA truncates the registered name in the directory.",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "IWK Health Centre Foundation",
+        "bn": "867558090RR0001",
+        "role": "chapter",
+        "note": "The IWK also appears in the children’s hospital comparison. Adding the two groups would count this return twice.",
+        "url": "https://hcfns.ca/about-us",
+        "aliases": [
+          "IWK"
+        ]
+      },
+      {
+        "label": "Lillian Fraser Memorial Hospital Foundation",
+        "bn": "890553191RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://hcfns.ca/about-us",
+        "aliases": []
+      },
+      {
+        "label": "Mental Health Foundation of Nova Scotia",
+        "bn": "858635675RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Musquodoboit Valley Health Foundation",
+        "bn": "889877866RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "New Waterford Consolidated Hospital Charitable Foundation",
+        "bn": "119056943RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "North Cumberland Community Health Foundation",
+        "bn": "892960964RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "North Shore Health Services Foundation",
+        "bn": null,
+        "role": "unmatched",
+        "note": "The directory lists this Tatamagouche group separately from the Lillian Fraser Memorial Hospital Foundation. No separate registration was confirmed.",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Northside/Harbour View Hospital Foundation",
+        "bn": "892360769RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "QEII Health Sciences Centre Foundation",
+        "bn": "886463496RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": [
+          "QE2",
+          "QEII Foundation",
+          "Queen Elizabeth II"
+        ]
+      },
+      {
+        "label": "Queens General Hospital Foundation",
+        "bn": "889162392RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Roseway Hospital Foundation",
+        "bn": "892974767RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Sacred Heart Community Hospital Foundation",
+        "bn": "135897700RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Soldiers Memorial Hospital Foundation",
+        "bn": "119155976RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "South Cumberland Community Care Foundation",
+        "bn": "889024790RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "South Shore Health Foundation",
+        "bn": "119158483RR0001",
+        "role": "chapter",
+        "note": "The Bridgewater registration now appears as South Shore Health Foundation.",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "St. Martha's Regional Hospital Foundation",
+        "bn": "891470981RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "St. Mary’s Memorial Hospital Society",
+        "bn": "890725146RR0001",
+        "role": "chapter",
+        "note": "The provincial network lists the Sherbrooke group as St. Mary’s Memorial Hospital Society, matching the CRA name.",
+        "url": "https://hcfns.ca/about-us",
+        "aliases": []
+      },
+      {
+        "label": "Strait Richmond Healthcare Foundation",
+        "bn": "119199693RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Sutherland Harris Memorial Hospital Foundation",
+        "bn": "889011391RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "The Hospice Society of Greater Halifax",
+        "bn": "869623215RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://hcfns.ca/about-us",
+        "aliases": []
+      },
+      {
+        "label": "Twin Oaks/Birches Health Care Charitable Foundation",
+        "bn": "866322647RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Valley Hospice Foundation",
+        "bn": "894902923RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Valley Regional Hospital Foundation",
+        "bn": "119280808RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Victoria County Memorial Hospital Foundation",
+        "bn": "888984390RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Western Kings Memorial Health Society",
+        "bn": "889671145RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Yarmouth Hospital Foundation",
+        "bn": "119305555RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.nshealth.ca/get-involved/foundations",
+        "aliases": []
+      }
+    ]
+  },
+  {
+    "id": "bc-health-foundations",
+    "title": "BC hospital and health foundations",
+    "description": "Compare hospital fundraising in Langley, Vancouver and communities across BC. The selection follows the Fraser, Island, Interior and provincial health services directories, with additional coastal and northern foundations linked individually. Coverage is partial. Some accounts support several hospitals or fund work outside health care.",
+    "aliases": [
+      "British Columbia hospital foundations",
+      "Vancouver Coastal Health",
+      "Northern Health",
+      "Fraser Health",
+      "Island Health",
+      "Interior Health",
+      "PHSA"
+    ],
+    "sources": [
+      {
+        "label": "Fraser Health foundations",
+        "url": "https://www.fraserhealth.ca/about-us/foundations"
+      },
+      {
+        "label": "Island Health foundations",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support"
+      },
+      {
+        "label": "Interior Health foundations",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations"
+      },
+      {
+        "label": "Provincial Health Services Authority donation partners",
+        "url": "https://www.phsa.ca/donate"
+      }
+    ],
+    "members": [
+      {
+        "label": "Arrow Lakes Hospital Foundation (Nakusp)",
+        "bn": "119050425RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "BC Cancer Foundation",
+        "bn": "118818434RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.phsa.ca/donate",
+        "aliases": []
+      },
+      {
+        "label": "BC Children's Hospital Foundation",
+        "bn": "118852433RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.phsa.ca/donate",
+        "aliases": []
+      },
+      {
+        "label": "BC Emergency Health Services Foundation",
+        "bn": "830323838RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.phsa.ca/donate",
+        "aliases": []
+      },
+      {
+        "label": "BC Mental Health Foundation",
+        "bn": "892877366RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.phsa.ca/donate",
+        "aliases": []
+      },
+      {
+        "label": "BC Women's Health Foundation",
+        "bn": "890267537RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.phsa.ca/donate",
+        "aliases": []
+      },
+      {
+        "label": "Bulkley Valley Health Foundation",
+        "bn": "804357903RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.bvhealthfoundation.com",
+        "aliases": []
+      },
+      {
+        "label": "Burnaby Hospital and Community Foundation",
+        "bn": "106819295RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Campbell River Hospital Foundation",
+        "bn": "894135763RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Cariboo Memorial Hospital Foundation (Williams Lake)",
+        "bn": "758526339RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Castlegar and District Hospital Foundation",
+        "bn": "888064938RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Chase and District Health Services Foundation",
+        "bn": "885233940RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Chemainus Health Care Foundation",
+        "bn": "888989399RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Children's Health Foundation of Vancouver Island",
+        "bn": "898638291RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Comox Valley Healthcare Foundation",
+        "bn": "887712891RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Cowichan District Hospital Foundation",
+        "bn": "888991197RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Creston Valley Community Foundation",
+        "bn": "867050528RR0001",
+        "role": "chapter",
+        "note": "The directory uses Creston-Kootenay. CRA lists Creston Valley Community Foundation. Its return covers other community work too.",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Dawson Creek & District Hospital Foundation",
+        "bn": "894880541RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://dchospitalfoundation.ca",
+        "aliases": []
+      },
+      {
+        "label": "Delta Hospital and Community Health Foundation",
+        "bn": "129844114RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Dr. R.E.M. Lee Hospital Foundation",
+        "bn": "119230399RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://remleehospitalfoundation.org",
+        "aliases": [
+          "Ksyen Regional Hospital",
+          "Terrace"
+        ]
+      },
+      {
+        "label": "Eagle Ridge Hospital Foundation",
+        "bn": "119230597RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": []
+      },
+      {
+        "label": "East Kootenay Foundation for Health",
+        "bn": "118878677RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Eldercare Foundation",
+        "bn": "898816095RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Fort St. John Hospital Foundation",
+        "bn": "889340899RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://fsjhospitalfoundation.ca",
+        "aliases": []
+      },
+      {
+        "label": "Fraser Valley Health Care Foundation",
+        "bn": "871156725RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": [
+          "Abbotsford",
+          "Chilliwack",
+          "Mission",
+          "Hope"
+        ]
+      },
+      {
+        "label": "Kelowna General Hospital (KGH) Foundation",
+        "bn": "118978733RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Kootenay Boundary Regional Hospital & Health Foundation (Trail)",
+        "bn": "893123034RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Kootenay Lake Hospital Foundation (Nelson)",
+        "bn": "132004227RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Lady Minto Hospital Foundation",
+        "bn": "135048148RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Langley Community Health and Hospital Foundation",
+        "bn": "133892638RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": [
+          "Langley Memorial Hospital"
+        ]
+      },
+      {
+        "label": "Lillooet District Hospital Foundation",
+        "bn": "107626061RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Lions Gate Hospital Foundation",
+        "bn": "119020907RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://lghfoundation.com",
+        "aliases": []
+      },
+      {
+        "label": "Nanaimo & District Hospital Foundation",
+        "bn": "119050672RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Nelson Jubilee Manor/Place Foundation",
+        "bn": "884117672RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Nicola Valley Health Care Endowment Foundation (Merritt)",
+        "bn": "888510443RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Pacific Public Health Foundation",
+        "bn": "861277309RR0001",
+        "role": "chapter",
+        "note": "The former BCCDC Foundation for Public Health now files as Pacific Public Health Foundation.",
+        "url": "https://pacificpublichealth.ca/whats-new/introducing-pacific-public-health-foundation-formally-bccdc-foundation-for-public-health/",
+        "aliases": [
+          "BCCDC",
+          "Pacific Public Health Foundation"
+        ]
+      },
+      {
+        "label": "Peace Arch Hospital and Community Health Foundation",
+        "bn": "127311348RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Phoenix Foundation of the Boundary Communities",
+        "bn": "884969965RR0001",
+        "role": "chapter",
+        "note": "The Phoenix Foundation also supports projects outside health care.",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Powell River Hospital Foundation",
+        "bn": "130877426RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.prhospitalfoundation.com",
+        "aliases": []
+      },
+      {
+        "label": "Revelstoke District Health Foundation",
+        "bn": "119117844RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Richmond Hospital Foundation",
+        "bn": "119118883RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.richmondhospitalfoundation.com",
+        "aliases": []
+      },
+      {
+        "label": "Ridge Meadows Hospital Foundation",
+        "bn": "119032035RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Royal Columbian Hospital Foundation",
+        "bn": "119128866RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Royal Inland Hospital (RIH) Foundation (Kamloops)",
+        "bn": "119128965RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Saanich Peninsula Hospital & Healthcare Foundation",
+        "bn": "119130540RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Sechelt Hospital Foundation",
+        "bn": "889157194RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.sechelthospitalfoundation.org",
+        "aliases": []
+      },
+      {
+        "label": "Shuswap Hospital Foundation (Salmon Arm)",
+        "bn": "890431877RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "South Cariboo Health Foundation (100 Mile House)",
+        "bn": "857949531RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "South Okanagan Similkameen (SOS) Medical Foundation",
+        "bn": "119090793RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Spirit of the North Healthcare Foundation",
+        "bn": "137869897RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://spiritofthenorth.ca",
+        "aliases": []
+      },
+      {
+        "label": "Squamish Hospital Foundation",
+        "bn": "892297888RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://squamishhospital.com",
+        "aliases": []
+      },
+      {
+        "label": "St. Paul’s Foundation",
+        "bn": "119257939RR0001",
+        "role": "chapter",
+        "note": "The foundation supports several Providence Health Care sites.",
+        "url": "https://helpstpauls.com",
+        "aliases": [
+          "St Paul’s Hospital"
+        ]
+      },
+      {
+        "label": "Surrey Hospitals Foundation",
+        "bn": "891268740RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fraserhealth.ca/about-us/foundations",
+        "aliases": [
+          "Surrey Memorial Hospital"
+        ]
+      },
+      {
+        "label": "The Colin & Lois Pritchard Foundation (Kelowna)",
+        "bn": "825209612RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Tofino General Hospital Foundation",
+        "bn": "890315641RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Vernon Jubilee Hospital Foundation",
+        "bn": "119283372RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.interiorhealth.ca/about-ih/foundations",
+        "aliases": []
+      },
+      {
+        "label": "VGH & UBC Hospital Foundation",
+        "bn": "132173063RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vghfoundation.ca",
+        "aliases": [
+          "Vancouver General Hospital"
+        ]
+      },
+      {
+        "label": "Victoria Hospitals Foundation",
+        "bn": "107935637RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "West Coast General Hospital Foundation",
+        "bn": "890806243RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.islandhealth.ca/about-us/foundations-and-community-support",
+        "aliases": []
+      },
+      {
+        "label": "Whistler Health Care Foundation",
+        "bn": "895263077RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://whistlerhealthcarefoundation.org",
+        "aliases": []
+      }
+    ]
+  },
+  {
+    "id": "ab-health-foundations",
+    "title": "Alberta hospital and health foundations",
+    "description": "Follow the foundations and health trusts in the Alberta Health Services giving directory. A local hospital can have a dedicated fund, while a regional charity may support several sites. The returns include ambulance services, cancer care and other programs. These figures describe the charities’ finances. Hospital operating budgets are outside the comparison.",
+    "aliases": [
+      "Alberta hospitals",
+      "AHS",
+      "health trusts"
+    ],
+    "sources": [
+      {
+        "label": "Alberta Health Services giving directory",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx"
+      }
+    ],
+    "members": [
+      {
+        "label": "Airdrie Health Foundation",
+        "bn": "804272847RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Alberta Cancer Foundation",
+        "bn": "118780477RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Alberta Children’s Hospital Foundation",
+        "bn": "130373244RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Bassano & District Health Foundation",
+        "bn": "890033996RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Beaverlodge Hospital Foundation",
+        "bn": "889823597RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Bow Island & District Health Foundation",
+        "bn": "890718984RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Brooks and District Health Foundation",
+        "bn": "889632162RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Calgary Health Foundation",
+        "bn": "893834697RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Canmore & Area Health Care Foundation",
+        "bn": "898300306RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Capital Care Foundation",
+        "bn": "138748835RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Cardston & District Health Foundation",
+        "bn": "888397031RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Chinook Regional Hospital Foundation",
+        "bn": "107623241RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Claresholm & District Health Foundation",
+        "bn": "866372873RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Cold Lake Regional Health Foundation",
+        "bn": "898843289RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Coronation Health Centre Foundation",
+        "bn": "118876333RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Crowsnest Pass Health Foundation",
+        "bn": "892507443RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Daysland Hospital Foundation",
+        "bn": "118883289RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Devon General Hospital Foundation",
+        "bn": "890609449RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Drayton Valley Health Services Foundation",
+        "bn": "890600547RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Drumheller Area Health Foundation",
+        "bn": "890950041RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "EMS Foundation (Calgary)",
+        "bn": "899656672RR0001",
+        "role": "chapter",
+        "note": "This account is based in Calgary. The regional EMS foundation in Grande Prairie has its own registration.",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Fairview Health Complex Foundation",
+        "bn": "890086267RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Fort Macleod & District Health Foundation",
+        "bn": "867323081RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Fort Saskatchewan Community Hospital Foundation",
+        "bn": "855013165RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Glenrose Rehabilitation Hospital Foundation",
+        "bn": "891016347RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Grande Cache General Hospital Foundation",
+        "bn": "744930272RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Grande Prairie Regional Hospital Foundation",
+        "bn": "119107175RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Grimshaw/Berwyn Hospital Foundation",
+        "bn": "869597930RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "High River District Health Care Foundation",
+        "bn": "118957372RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Hinton Healthcare Foundation",
+        "bn": "889846390RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Hythe Nursing Home Foundation",
+        "bn": "890969645RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Jasper Healthcare Foundation",
+        "bn": "864688122RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Lac La Biche Regional Health Foundation",
+        "bn": "770934321RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Lacombe Health Trust",
+        "bn": "811476084RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Leduc Community Hospital Foundation",
+        "bn": "139138002RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Medicine Hat & District Health Foundation",
+        "bn": "889620126RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Mental Health Foundation",
+        "bn": "821577673RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "North County Health Foundation",
+        "bn": "871766895RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Northern Lights Health Foundation",
+        "bn": "107395030RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Northwest Health Foundation",
+        "bn": "890691199RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Oyen & District Health Care Foundation",
+        "bn": "887756260RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Peace River and District Health Foundation",
+        "bn": "803688407RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Ponoka & District Health Foundation",
+        "bn": "851146506RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Provost & District Health Services Foundation",
+        "bn": "136105251RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Red Deer Regional Health Foundation",
+        "bn": "140706664RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Regional EMS Foundation (Grande Prairie)",
+        "bn": "864700356RR0001",
+        "role": "chapter",
+        "note": "This is the Grande Prairie account.",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Rocky Mountain House and Area Health Services Foundation",
+        "bn": "797613916RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Rosebud Health Foundation",
+        "bn": "891394363RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Royal Alexandra Hospital Foundation",
+        "bn": "119126217RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Sheep River Health Trust",
+        "bn": "140663758RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "St. Paul and District Hospital Foundation",
+        "bn": "833913916RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Stettler Health Services Foundation",
+        "bn": "892694720RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Stollery Children’s Hospital Foundation",
+        "bn": "122073158RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Strathcona Community Hospital Foundation",
+        "bn": "840521298RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Strathmore District Health Foundation",
+        "bn": "898378385RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Sturgeon Community Hospital Foundation",
+        "bn": "897493995RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Swan Hills Hospital Foundation",
+        "bn": "833678774RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Taber and District Health Foundation",
+        "bn": "138484647RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Tofield and Area Health Services Foundation",
+        "bn": "861293025RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Two Hills Health Centre Foundation",
+        "bn": "813789161RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "University Hospital Foundation",
+        "bn": "889003240RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": [
+          "University of Alberta Hospital"
+        ]
+      },
+      {
+        "label": "Valleyview Health Centre Foundation",
+        "bn": "851429654RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Viking Health Foundation",
+        "bn": "870832169RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Vulcan County Health & Wellness Foundation",
+        "bn": "831907886RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Wainwright and District Community Health Foundation",
+        "bn": "892373960RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "WestView Health Centre Foundation",
+        "bn": "864578406RR0001",
+        "role": "chapter",
+        "note": "WestView’s contact page gives the registration filed under WestView Health Society.",
+        "url": "https://whcfoundation.com/contact-us",
+        "aliases": []
+      },
+      {
+        "label": "Wetaskiwin Health Foundation",
+        "bn": "119296416RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      },
+      {
+        "label": "Windy Slopes Health Foundation",
+        "bn": "890709223RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.albertahealthservices.ca/give/give.aspx",
+        "aliases": []
+      }
+    ]
+  },
+  {
+    "id": "nb-health-foundations",
+    "title": "New Brunswick hospital and health foundations",
+    "description": "Find hospital foundations in both the Horizon and Vitalité directories, including organizations that file under French names. Separate auxiliaries and alumni groups are outside the selection. Earlier returns follow the same registrations through name changes.",
+    "aliases": [
+      "New Brunswick hospitals",
+      "Nouveau-Brunswick",
+      "Horizon Health",
+      "Vitalité",
+      "fondations hospitalières"
+    ],
+    "sources": [
+      {
+        "label": "Horizon Health Network foundations",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/"
+      },
+      {
+        "label": "Réseau de santé Vitalité foundations",
+        "url": "https://vitalitenb.ca/en/health-network/foundations"
+      }
+    ],
+    "members": [
+      {
+        "label": "Bennett and Albert County Health Care Foundation",
+        "bn": "869019133RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Chaleur Regional Hospital Foundation",
+        "bn": "892304965RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Chalmers Foundation",
+        "bn": "119221794RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": [
+          "Dr Everett Chalmers Regional Hospital"
+        ]
+      },
+      {
+        "label": "Charlotte County Hospital Foundation",
+        "bn": "890679947RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "CHU Dumont Foundation",
+        "bn": "891275141RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Edmundston Regional Hospital Foundation",
+        "bn": "140877101RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Fondation de l’Hôpital de Lamèque",
+        "bn": "892179169RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Fondation Dr Romaric Boulay",
+        "bn": "891645061RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Fondation Hôpital de l’Enfant-Jésus",
+        "bn": "889280574RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Fondation Les Amis de l’Hôpital de Tracadie",
+        "bn": "891277345RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Friends Foundation (Moncton Hospital)",
+        "bn": "118933134RR0001",
+        "role": "chapter",
+        "note": "The Moncton account files under Friends of The Moncton Hospital Foundation.",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": [
+          "Moncton Hospital"
+        ]
+      },
+      {
+        "label": "Friends of Healthcare Foundation",
+        "bn": "891568545RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Friends of the Grand Falls General Hospital",
+        "bn": "118921956RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Grand Manan Hospital Foundation",
+        "bn": "855885810RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Harvey Community Hospital Foundation",
+        "bn": "118954114RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Hotel-Dieu of St. Joseph Hospital Foundation",
+        "bn": "889959391RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Les Ami.e.s de l’Hôpital Stella-Maris-de-Kent",
+        "bn": null,
+        "role": "unmatched",
+        "note": "Vitalité describes a partnership with the CHU Dumont Foundation. No separate account was confirmed here.",
+        "url": "https://vitalitenb.ca/en/health-network/foundations",
+        "aliases": []
+      },
+      {
+        "label": "Miramichi Regional Hospital Foundation",
+        "bn": "869735795RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Oromocto Public Hospital Foundation",
+        "bn": "888929486RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Rexton and Area Health Care Foundation",
+        "bn": "835313891RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Sackville Memorial Hospital Foundation",
+        "bn": "119618429RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Saint John Regional Hospital Foundation",
+        "bn": "119132363RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "St. Joseph’s Hospital Foundation",
+        "bn": "119183523RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Sussex Health Centre Foundation",
+        "bn": null,
+        "role": "unmatched",
+        "note": "Sussex Health Centre Services Inc. and the auxiliary have separate accounts. The directory entry alone could not confirm which registration to use.",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Tobique Valley Health Care Foundation",
+        "bn": "896338266RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Upper River Valley Hospital Foundation",
+        "bn": null,
+        "role": "unmatched",
+        "note": "No separate account confirmed under the name in Horizon’s directory. The older Carleton Memorial Hospital Foundation history is excluded.",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      },
+      {
+        "label": "Wauklehegan Manor/MacLean Memorial Hospital Foundation",
+        "bn": "119027290RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://horizonnb.ca/about-us/ways-to-give/foundations-auxiliaries-and-alumnae/",
+        "aliases": []
+      }
+    ]
+  },
+  {
+    "id": "library-foundations",
+    "title": "Public library foundations",
+    "description": "Compare selected Canadian charities that raise money for public libraries, from Toronto and Calgary to the Haskell library on the Canada–US border. Some support one place and others serve a whole region. These are the fundraising accounts. Library boards, municipal budgets and many local friends groups are outside this selection.",
+    "aliases": [
+      "public libraries",
+      "library fundraising",
+      "bibliothèques publiques"
+    ],
+    "sources": [
+      {
+        "label": "Calgary Public Library Foundation",
+        "url": "https://libraryfoundation.ca/"
+      },
+      {
+        "label": "Colchester-East Hants Public Library Foundation",
+        "url": "https://www.lovemylibrary.ca/foundation/"
+      },
+      {
+        "label": "Haskell Library Foundation",
+        "url": "https://www.haskelloperahouse.org/donate.html"
+      },
+      {
+        "label": "Toronto Public Library Foundation",
+        "url": "https://tplfoundation.ca/"
+      }
+    ],
+    "members": [
+      {
+        "label": "Calgary Public Library Foundation",
+        "bn": "872923537RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://libraryfoundation.ca/",
+        "aliases": []
+      },
+      {
+        "label": "Charlottetown Library Learning Centre Foundation",
+        "bn": "744490871RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cllcfoundation.ca/",
+        "aliases": [
+          "CLLC"
+        ]
+      },
+      {
+        "label": "Colchester-East Hants Public Library Foundation",
+        "bn": "855941332RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.lovemylibrary.ca/foundation/",
+        "aliases": [
+          "Truro"
+        ]
+      },
+      {
+        "label": "Elizabeth Kelly Library Foundation",
+        "bn": "850961772RR0001",
+        "role": "chapter",
+        "note": "The foundation takes its name from a librarian in Almonte.",
+        "url": "https://www.ekellyfoundation.ca/",
+        "aliases": [
+          "Mississippi Mills",
+          "Almonte"
+        ]
+      },
+      {
+        "label": "Fondation des amis de la bibliothèque de Saint-Lambert",
+        "bn": "887780666RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://organismes.saint-lambert.ca/section-bottin/fondation-des-amis-de-la-bibliotheque/",
+        "aliases": []
+      },
+      {
+        "label": "Friends of the New Brunswick Public Libraries Foundation",
+        "bn": "876425000RR0001",
+        "role": "chapter",
+        "note": "This account supports libraries across New Brunswick. The provincial library service identifies the Friends as the registered charity.",
+        "url": "https://www2.gnb.ca/content/dam/gnb/Departments/nbpl-sbpnb/pdf/politiques-policies/1068_DonorPrivacy.pdf#page=2",
+        "aliases": []
+      },
+      {
+        "label": "Friends of the Sheep River Library Foundation",
+        "bn": "824564876RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://sheepriverlibrary.ca/About-Us2/Support-Your-Library/friends-of-the-library",
+        "aliases": []
+      },
+      {
+        "label": "Gibsons & District Library Foundation",
+        "bn": "871892311RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://gibsonslibraryfoundation.ca/",
+        "aliases": []
+      },
+      {
+        "label": "Haskell Library Foundation",
+        "bn": "107470288RR0001",
+        "role": "chapter",
+        "note": "This Canadian account supports the library and opera house on the Québec–Vermont border. The US charity is outside this comparison.",
+        "url": "https://www.haskelloperahouse.org/donate.html",
+        "aliases": [
+          "Haskell Free Library",
+          "Stanstead"
+        ]
+      },
+      {
+        "label": "Toronto Public Library Foundation",
+        "bn": "886554476RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://tplfoundation.ca/",
+        "aliases": [
+          "TPL"
+        ]
+      },
+      {
+        "label": "Vancouver Public Library Foundation",
+        "bn": "880755285RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.vpl.ca/get-involved/support",
+        "aliases": [
+          "VPL"
+        ]
+      },
+      {
+        "label": "West Vancouver Memorial Library Foundation",
+        "bn": "887768661RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://westvanlibrary.ca/foundation/",
+        "aliases": []
+      }
+    ]
+  },
+  {
+    "id": "special-olympics",
+    "title": "Special Olympics Canada chapters",
+    "description": "Compare the 12 provincial and territorial chapters listed by Special Olympics Canada. A single chapter can serve many community programs. The national office is optional. Separate foundations and temporary Games organizing committees are outside the comparison.",
+    "aliases": [
+      "Special Olympics",
+      "Olympiques spéciaux",
+      "SOBC"
+    ],
+    "sources": [
+      {
+        "label": "Special Olympics Canada chapter directory",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/"
+      }
+    ],
+    "members": [
+      {
+        "label": "Alberta",
+        "bn": "118781145RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Alberta"
+        ]
+      },
+      {
+        "label": "British Columbia",
+        "bn": "129472411RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics British Columbia"
+        ]
+      },
+      {
+        "label": "Manitoba",
+        "bn": "119030732RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Manitoba"
+        ]
+      },
+      {
+        "label": "New Brunswick",
+        "bn": "132657206RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics New Brunswick"
+        ]
+      },
+      {
+        "label": "Newfoundland and Labrador",
+        "bn": "136650934RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Newfoundland and Labrador"
+        ]
+      },
+      {
+        "label": "Northwest Territories",
+        "bn": "894753458RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Northwest Territories"
+        ]
+      },
+      {
+        "label": "Nova Scotia",
+        "bn": "119159309RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Nova Scotia"
+        ]
+      },
+      {
+        "label": "Ontario",
+        "bn": "119068435RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Ontario"
+        ]
+      },
+      {
+        "label": "Prince Edward Island",
+        "bn": "119103208RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Prince Edward Island"
+        ]
+      },
+      {
+        "label": "Québec",
+        "bn": "119016053RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Québec"
+        ]
+      },
+      {
+        "label": "Saskatchewan",
+        "bn": "119140465RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Saskatchewan"
+        ]
+      },
+      {
+        "label": "Yukon",
+        "bn": "108229030RR0001",
+        "role": "chapter",
+        "url": "https://www.specialolympics.ca/get-involved/become-an-athlete/",
+        "note": "",
+        "aliases": [
+          "Special Olympics Yukon"
+        ]
+      },
+      {
+        "label": "Special Olympics Canada",
+        "bn": "118836337RR0001",
+        "role": "national",
+        "url": "https://www.specialolympics.ca/",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "easter-seals",
+    "title": "Easter Seals provincial partners",
+    "description": "An Easter Seals office may file under a different name, such as SaskAbilities or Fondation Papillon. Follow one operating charity per matched provincial partner. Some also serve a territory. The returns cover all the organization’s work, including programs outside Easter Seals. Separate housing and fundraising accounts are excluded.",
+    "aliases": [
+      "Easter Seal",
+      "Timbres de Pâques",
+      "disability services"
+    ],
+    "sources": [
+      {
+        "label": "Easter Seals Canada provincial directory",
+        "url": "https://easterseals.ca/en/easter-seals-in-your-province/"
+      },
+      {
+        "label": "Manitoba Possible annual reports",
+        "url": "https://www.manitobapossible.ca/annual-reports"
+      },
+      {
+        "label": "New Brunswick registration in the provincial report",
+        "url": "https://www.easterseals.nb.ca/library/uploads/annual_report_2006.pdf"
+      }
+    ],
+    "members": [
+      {
+        "label": "Alberta and Northwest Territories",
+        "bn": "106694169RR0001",
+        "role": "chapter",
+        "url": "https://easterseals.ab.ca/",
+        "note": ""
+      },
+      {
+        "label": "British Columbia and Yukon",
+        "bn": "119217248RR0001",
+        "role": "chapter",
+        "url": "https://www.eastersealsbcy.ca/help-centre/",
+        "note": "The regional site identifies the BC Lions Society as the service provider. The separate Easter Seal House Society and British Columbia Easter Seal Society accounts are outside this comparison.",
+        "aliases": [
+          "BC Lions Society",
+          "Easter Seals BC/Yukon"
+        ]
+      },
+      {
+        "label": "Manitoba Possible",
+        "bn": "107990533RR0001",
+        "role": "chapter",
+        "url": "https://www.manitobapossible.ca/",
+        "note": "Uses the Services account. Manitoba Possible Foundation has its own number."
+      },
+      {
+        "label": "New Brunswick",
+        "bn": "106866411RR0001",
+        "role": "chapter",
+        "url": "https://www.easterseals.nb.ca/",
+        "note": "The provincial annual report identifies the New Brunswick branch of the Canadian Rehabilitation Council for the Disabled."
+      },
+      {
+        "label": "Newfoundland and Labrador",
+        "bn": "119055085RR0001",
+        "role": "chapter",
+        "url": "https://www.eastersealsnl.ca/",
+        "note": ""
+      },
+      {
+        "label": "Nova Scotia",
+        "bn": "131640922RR0001",
+        "role": "chapter",
+        "url": "https://www.easterseals.ns.ca/",
+        "note": ""
+      },
+      {
+        "label": "Ontario",
+        "bn": "119068377RR0001",
+        "role": "chapter",
+        "url": "https://www.easterseals.org/",
+        "note": "The Ontario website gives the registration number behind its historical legal name."
+      },
+      {
+        "label": "Prince Edward Island",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://eastersealspei.org/",
+        "note": "Easter Seals PEI describes a Rotary project. No separate filing was confirmed. Including a broader Rotary return could bring in unrelated activities."
+      },
+      {
+        "label": "Fondation Papillon · Québec",
+        "bn": "107990095RR0001",
+        "role": "chapter",
+        "url": "https://www.fondationpapillon.ca/",
+        "note": "",
+        "aliases": [
+          "Papillon Foundation"
+        ]
+      },
+      {
+        "label": "SaskAbilities · Saskatchewan",
+        "bn": "107955221RR0001",
+        "role": "chapter",
+        "url": "https://www.saskabilities.ca/",
+        "note": ""
+      },
+      {
+        "label": "Easter Seals Canada",
+        "bn": "129031118RR0001",
+        "role": "national",
+        "url": "https://easterseals.ca/",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "local-food-banks",
+    "title": "Local food banks and food centres",
+    "description": "Explore a selection of charities in all ten provinces, Yukon and Nunavut. They range from neighbourhood food banks to regional distributors and a community food centre. Some also appear in the provincial association comparison. A distributor and a local pantry can both report the same donated food. Differences in how gifts in kind are recorded also affect comparisons.",
+    "aliases": [
+      "food bank",
+      "food pantry",
+      "food insecurity",
+      "banques alimentaires",
+      "Moisson"
+    ],
+    "sources": [
+      {
+        "label": "Food Banks Canada location finder for wider coverage",
+        "url": "https://foodbankscanada.ca/find-a-food-bank/"
+      },
+      {
+        "label": "Provincial and territorial associations",
+        "url": "https://foodbankscanada.ca/about-us/provincial-and-territorial-associations/"
+      }
+    ],
+    "members": [
+      {
+        "label": "Greater Vancouver Food Bank",
+        "bn": "107449787RR0001",
+        "role": "chapter",
+        "url": "https://foodbank.bc.ca/",
+        "note": "",
+        "aliases": [
+          "Vancouver"
+        ]
+      },
+      {
+        "label": "Langley Food Bank",
+        "bn": "132230459RR0001",
+        "role": "chapter",
+        "url": "https://langleyfoodbank.com/",
+        "note": ""
+      },
+      {
+        "label": "Surrey Food Bank",
+        "bn": "132168162RR0001",
+        "role": "chapter",
+        "url": "https://surreyfoodbank.org/",
+        "note": "Uses the operating society. The Surrey Food Bank Foundation has a separate registration."
+      },
+      {
+        "label": "Calgary Food Bank",
+        "bn": "130167349RR0001",
+        "role": "chapter",
+        "url": "https://www.calgaryfoodbank.com/",
+        "note": ""
+      },
+      {
+        "label": "Edmonton’s Food Bank",
+        "bn": "129185310RR0001",
+        "role": "chapter",
+        "url": "https://www.edmontonsfoodbank.com/",
+        "note": "",
+        "aliases": [
+          "Edmonton Gleaners"
+        ]
+      },
+      {
+        "label": "Regina Food Bank",
+        "bn": "119113975RR0001",
+        "role": "chapter",
+        "url": "https://www.reginafoodbank.ca/",
+        "note": ""
+      },
+      {
+        "label": "Saskatoon Food Bank and Learning Centre",
+        "bn": "119140903RR0001",
+        "role": "chapter",
+        "url": "https://www.saskatoonfoodbank.org/",
+        "note": ""
+      },
+      {
+        "label": "Harvest Manitoba",
+        "bn": "131792616RR0001",
+        "role": "chapter",
+        "url": "https://www.harvestmanitoba.ca/",
+        "note": "",
+        "aliases": [
+          "Winnipeg Harvest"
+        ]
+      },
+      {
+        "label": "Daily Bread Food Bank · Toronto",
+        "bn": "118881549RR0001",
+        "role": "chapter",
+        "url": "https://www.dailybread.ca/",
+        "note": ""
+      },
+      {
+        "label": "Ottawa Food Bank",
+        "bn": "108082363RR0001",
+        "role": "chapter",
+        "url": "https://www.ottawafoodbank.ca/",
+        "note": ""
+      },
+      {
+        "label": "The Food Bank of Waterloo Region",
+        "bn": "119233310RR0001",
+        "role": "chapter",
+        "url": "https://www.thefoodbank.ca/",
+        "note": ""
+      },
+      {
+        "label": "Food Banks Mississauga",
+        "bn": "118927011RR0001",
+        "role": "chapter",
+        "url": "https://www.foodbanksmississauga.ca/",
+        "note": "",
+        "aliases": [
+          "The Mississauga Food Bank"
+        ]
+      },
+      {
+        "label": "Hamilton Food Share",
+        "bn": "136957958RR0001",
+        "role": "chapter",
+        "url": "https://hamiltonfoodshare.org/",
+        "note": ""
+      },
+      {
+        "label": "North York Harvest Food Bank",
+        "bn": "119062495RR0001",
+        "role": "chapter",
+        "url": "https://northyorkharvest.com/",
+        "note": "",
+        "aliases": [
+          "Toronto"
+        ]
+      },
+      {
+        "label": "London Food Bank",
+        "bn": "136203205RR0001",
+        "role": "chapter",
+        "url": "https://www.londonfoodbank.ca/",
+        "note": ""
+      },
+      {
+        "label": "Food Bank of York Region",
+        "bn": "849539473RR0001",
+        "role": "chapter",
+        "url": "https://fbyr.ca/",
+        "note": ""
+      },
+      {
+        "label": "Moisson Montréal",
+        "bn": "103741757RR0001",
+        "role": "chapter",
+        "url": "https://www.moissonmontreal.org/",
+        "note": ""
+      },
+      {
+        "label": "Moisson Québec",
+        "bn": "119044097RR0001",
+        "role": "chapter",
+        "url": "https://moissonquebec.com/",
+        "note": ""
+      },
+      {
+        "label": "Feed NB · Moncton",
+        "bn": "129191250RR0001",
+        "role": "chapter",
+        "url": "https://www.feednb.ca/",
+        "note": "",
+        "aliases": [
+          "Food Depot Alimentaire"
+        ]
+      },
+      {
+        "label": "Feed Nova Scotia · Dartmouth",
+        "bn": "119039337RR0001",
+        "role": "chapter",
+        "url": "https://feednovascotia.ca/",
+        "note": ""
+      },
+      {
+        "label": "Halifax West Ecumenical Food Bank",
+        "bn": "888587466RR0001",
+        "role": "chapter",
+        "url": "https://www.halifaxwestfoodbank.ca/",
+        "note": ""
+      },
+      {
+        "label": "Upper Room Food Bank · Charlottetown",
+        "bn": "108102906RR0001",
+        "role": "chapter",
+        "url": "https://www.urhm.org/",
+        "note": "The ministry also runs a soup kitchen.",
+        "aliases": [
+          "Upper Room Hospitality Ministry"
+        ]
+      },
+      {
+        "label": "Community Food Sharing Association · St. John’s",
+        "bn": "119227429RR0001",
+        "role": "chapter",
+        "url": "https://www.cfsanl.ca/",
+        "note": "",
+        "aliases": [
+          "CFSA"
+        ]
+      },
+      {
+        "label": "Food Bank Society of the Yukon · Whitehorse",
+        "bn": "822547816RR0001",
+        "role": "chapter",
+        "url": "https://yukonfoodbank.ca/",
+        "note": "",
+        "aliases": [
+          "Whitehorse Food Bank"
+        ]
+      },
+      {
+        "label": "Qajuqturvik Community Food Centre · Iqaluit",
+        "bn": "810143925RR0001",
+        "role": "chapter",
+        "url": "https://qajuqturvik.ca/",
+        "note": "A community food centre with meal and other programs."
+      }
+    ]
+  },
+  {
+    "id": "ground-search-and-rescue",
+    "title": "Volunteer ground search and rescue teams",
+    "description": "Compare local teams from three published lists. British Columbia uses the 78 teams in the association’s 2022 review. Ontario and Nova Scotia use their team directories. The roster may differ from today’s active teams. Provincial umbrella organizations and dedicated marine or air services are outside this selection. Returns can cover other work and say little about volunteer hours or the number of searches.",
+    "aliases": [
+      "SAR",
+      "GSAR",
+      "search and rescue",
+      "ground SAR",
+      "volunteer rescue"
+    ],
+    "sources": [
+      {
+        "label": "BC Search and Rescue Association · 2022 roster",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2"
+      },
+      {
+        "label": "Ontario Search and Rescue Volunteer Association teams",
+        "url": "https://osarva.ca/teams/"
+      },
+      {
+        "label": "Nova Scotia Ground Search and Rescue Association teams",
+        "url": "https://sarnovascotia.com/gsar-teams"
+      },
+      {
+        "label": "BC team map",
+        "url": "https://bcsara.com/content/Map/"
+      }
+    ],
+    "members": [
+      {
+        "label": "Alberni Valley Rescue Squad · BC",
+        "bn": "130745334RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": ""
+      },
+      {
+        "label": "Archipelago SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Archipelago Search and Rescue"
+        ]
+      },
+      {
+        "label": "Arrow Lakes SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Arrow Lakes Search and Rescue"
+        ]
+      },
+      {
+        "label": "Arrowsmith SAR · BC",
+        "bn": "893193979RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Arrowsmith Search and Rescue"
+        ]
+      },
+      {
+        "label": "Atlin SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Atlin Search and Rescue"
+        ]
+      },
+      {
+        "label": "Barriere SAR · BC",
+        "bn": "890430341RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Barriere Search and Rescue"
+        ]
+      },
+      {
+        "label": "Bella Coola Valley SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Bella Coola Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Bulkley Valley SAR · BC",
+        "bn": "891042947RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Bulkley Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Burns Lake SAR · BC",
+        "bn": "819693011RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Burns Lake Search and Rescue"
+        ]
+      },
+      {
+        "label": "Campbell River SAR · BC",
+        "bn": "136008844RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "The latest filing available in this edition ends in 2023.",
+        "aliases": [
+          "Campbell River Search and Rescue"
+        ]
+      },
+      {
+        "label": "Castlegar SAR · BC",
+        "bn": "888157062RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Castlegar Search and Rescue"
+        ]
+      },
+      {
+        "label": "Central Cariboo SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Central Cariboo Search and Rescue"
+        ]
+      },
+      {
+        "label": "Central Fraser Valley SAR · BC",
+        "bn": "133771683RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Central Fraser Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Central Okanagan SAR · BC",
+        "bn": "868173295RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Central Okanagan Search and Rescue"
+        ]
+      },
+      {
+        "label": "Chetwynd SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Chetwynd Search and Rescue"
+        ]
+      },
+      {
+        "label": "Chilliwack SAR · BC",
+        "bn": "891962169RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Chilliwack Search and Rescue"
+        ]
+      },
+      {
+        "label": "Columbia Valley SAR · BC",
+        "bn": "872749767RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Columbia Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Comox Valley SAR · BC",
+        "bn": "870018744RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Comox Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Coquitlam SAR · BC",
+        "bn": "140958984RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Coquitlam Search and Rescue"
+        ]
+      },
+      {
+        "label": "Cowichan SAR · BC",
+        "bn": "865958953RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Cowichan Search and Rescue"
+        ]
+      },
+      {
+        "label": "Cranbrook SAR · BC",
+        "bn": "121992671RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Cranbrook Search and Rescue"
+        ]
+      },
+      {
+        "label": "Creston SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Creston Search and Rescue"
+        ]
+      },
+      {
+        "label": "Elkford SAR · BC",
+        "bn": "857485999RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Elkford Search and Rescue"
+        ]
+      },
+      {
+        "label": "Fernie SAR · BC",
+        "bn": "898329297RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Fernie Search and Rescue"
+        ]
+      },
+      {
+        "label": "Fort St. James SAR · BC",
+        "bn": "865672893RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Fort St. James Search and Rescue"
+        ]
+      },
+      {
+        "label": "Golden and District SAR · BC",
+        "bn": "875768111RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Golden and District Search and Rescue"
+        ]
+      },
+      {
+        "label": "Grand Forks SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Grand Forks Search and Rescue"
+        ]
+      },
+      {
+        "label": "Hope SAR · BC",
+        "bn": "131879363RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Hope Search and Rescue"
+        ]
+      },
+      {
+        "label": "Houston SAR · BC",
+        "bn": "840757355RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Houston Search and Rescue"
+        ]
+      },
+      {
+        "label": "Juan de Fuca SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Juan de Fuca Search and Rescue"
+        ]
+      },
+      {
+        "label": "Kamloops SAR · BC",
+        "bn": "888290269RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Kamloops Search and Rescue"
+        ]
+      },
+      {
+        "label": "Kaslo SAR · BC",
+        "bn": "861279420RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Kaslo Search and Rescue"
+        ]
+      },
+      {
+        "label": "Kent Harrison SAR · BC",
+        "bn": "888243631RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Kent Harrison Search and Rescue"
+        ]
+      },
+      {
+        "label": "Kimberley SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "A possible match under a regional name was left out pending confirmation.",
+        "aliases": [
+          "Kimberley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Kitimat Ground SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Kitimat Ground Search and Rescue"
+        ]
+      },
+      {
+        "label": "Ladysmith SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Ladysmith Search and Rescue"
+        ]
+      },
+      {
+        "label": "Lions Bay SAR · BC",
+        "bn": "891706442RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Lions Bay Search and Rescue"
+        ]
+      },
+      {
+        "label": "Logan Lake SAR · BC",
+        "bn": "856510771RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Logan Lake Search and Rescue"
+        ]
+      },
+      {
+        "label": "Mackenzie SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Mackenzie Search and Rescue"
+        ]
+      },
+      {
+        "label": "Metchosin SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Metchosin Search and Rescue"
+        ]
+      },
+      {
+        "label": "Mission SAR · BC",
+        "bn": "891806176RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Mission Search and Rescue"
+        ]
+      },
+      {
+        "label": "Nanaimo SAR · BC",
+        "bn": "889840997RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Nanaimo Search and Rescue"
+        ]
+      },
+      {
+        "label": "Nechako Valley SAR · BC",
+        "bn": "891130940RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Nechako Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Nelson SAR · BC",
+        "bn": "891006975RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Nelson Search and Rescue"
+        ]
+      },
+      {
+        "label": "Nicola Valley SAR · BC",
+        "bn": "862334620RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Nicola Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "North Peace SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "North Peace Search and Rescue"
+        ]
+      },
+      {
+        "label": "North Shore Rescue · BC",
+        "bn": "119061372RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": ""
+      },
+      {
+        "label": "Northern Rockies SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Northern Rockies Search and Rescue"
+        ]
+      },
+      {
+        "label": "Oliver/Osoyoos SAR · BC",
+        "bn": "814493078RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Oliver/Osoyoos Search and Rescue"
+        ]
+      },
+      {
+        "label": "Pemberton SAR · BC",
+        "bn": "895363489RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Pemberton Search and Rescue"
+        ]
+      },
+      {
+        "label": "PEMO SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "PEMO Search and Rescue"
+        ]
+      },
+      {
+        "label": "Penticton SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Penticton Search and Rescue"
+        ]
+      },
+      {
+        "label": "Powell River SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Powell River Search and Rescue"
+        ]
+      },
+      {
+        "label": "Prince George SAR · BC",
+        "bn": "885304204RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Prince George Search and Rescue"
+        ]
+      },
+      {
+        "label": "Prince Rupert SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Prince Rupert Search and Rescue"
+        ]
+      },
+      {
+        "label": "Princeton SAR · BC",
+        "bn": "875458812RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Princeton Search and Rescue"
+        ]
+      },
+      {
+        "label": "Quesnel SAR · BC",
+        "bn": "884071614RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Quesnel Search and Rescue"
+        ]
+      },
+      {
+        "label": "Revelstoke SAR · BC",
+        "bn": "792981714RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Revelstoke Search and Rescue"
+        ]
+      },
+      {
+        "label": "Ridge Meadows SAR · BC",
+        "bn": "119032068RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Ridge Meadows Search and Rescue"
+        ]
+      },
+      {
+        "label": "Robson Valley SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Robson Valley Search and Rescue"
+        ]
+      },
+      {
+        "label": "Rossland SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Rossland Search and Rescue"
+        ]
+      },
+      {
+        "label": "Salt Spring Island SAR · BC",
+        "bn": "831801121RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Salt Spring Island Search and Rescue"
+        ]
+      },
+      {
+        "label": "Shuswap Volunteer SAR · BC",
+        "bn": "872756044RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Shuswap Volunteer Search and Rescue"
+        ]
+      },
+      {
+        "label": "South Cariboo SAR · BC",
+        "bn": "889215513RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "South Cariboo Search and Rescue"
+        ]
+      },
+      {
+        "label": "South Columbia SAR · BC",
+        "bn": "869054585RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "South Columbia Search and Rescue"
+        ]
+      },
+      {
+        "label": "South Fraser SAR · BC",
+        "bn": "891080186RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "South Fraser Search and Rescue"
+        ]
+      },
+      {
+        "label": "South Peace SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "South Peace Search and Rescue"
+        ]
+      },
+      {
+        "label": "Sparwood SAR · BC",
+        "bn": "828293324RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Sparwood Search and Rescue"
+        ]
+      },
+      {
+        "label": "Squamish SAR · BC",
+        "bn": "887658664RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Squamish Search and Rescue"
+        ]
+      },
+      {
+        "label": "Stewart SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Stewart Search and Rescue"
+        ]
+      },
+      {
+        "label": "Sunshine Coast SAR · BC",
+        "bn": "856893102RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Sunshine Coast Search and Rescue"
+        ]
+      },
+      {
+        "label": "Terrace SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Terrace Search and Rescue"
+        ]
+      },
+      {
+        "label": "Tumbler Ridge SAR · BC",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Tumbler Ridge Search and Rescue"
+        ]
+      },
+      {
+        "label": "Vernon SAR · BC",
+        "bn": "889917043RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Vernon Search and Rescue"
+        ]
+      },
+      {
+        "label": "Wells Gray SAR · BC",
+        "bn": "873855423RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Wells Gray Search and Rescue"
+        ]
+      },
+      {
+        "label": "West Chilcotin SAR · BC",
+        "bn": "835742610RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "West Chilcotin Search and Rescue"
+        ]
+      },
+      {
+        "label": "West Coast Inland SAR · BC",
+        "bn": "892988320RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "West Coast Inland Search and Rescue"
+        ]
+      },
+      {
+        "label": "Whistler SAR · BC",
+        "bn": "885905497RR0001",
+        "role": "chapter",
+        "url": "https://bcsara.com/wp-content/uploads/2023/09/BCSARA_2022_Year_In_Review_Report.pdf#page=2",
+        "note": "",
+        "aliases": [
+          "Whistler Search and Rescue"
+        ]
+      },
+      {
+        "label": "Springhill Ground Search and Rescue · NS",
+        "bn": "865653539RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Pictou County Volunteer Ground Search and Rescue · NS",
+        "bn": "889637542RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "East Hants Ground Search and Rescue · NS",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Pugwash Ground Search and Rescue · NS",
+        "bn": "119106219RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Colchester Ground Search and Rescue · NS",
+        "bn": "891540940RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Halifax Search and Rescue · NS",
+        "bn": "890480593RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Sheet Harbour Ground Search and Rescue · NS",
+        "bn": "894199504RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Musquodoboit Valley Search and Rescue · NS",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Eastern Shore Ground Search and Rescue · NS",
+        "bn": "896716719RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Annapolis County Ground Search and Rescue · NS",
+        "bn": "118787456RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Digby Ground Search and Rescue · NS",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Valley Search and Rescue · NS",
+        "bn": "888754843RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Clare Ground Search & Rescue · NS",
+        "bn": "809835663RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "West Hants Ground Search and Rescue · NS",
+        "bn": "131568560RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Strait Area Ground Search and Rescue · NS",
+        "bn": "838885226RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Inverness County Ground Search and Rescue · NS",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Cheticamp Search and Rescue · NS",
+        "bn": "892554361RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Cape Breton Ground Search and Rescue · NS",
+        "bn": "866350226RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Yarmouth County Ground Search and Rescue · NS",
+        "bn": "893380360RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "North Queens Ground Search and Rescue · NS",
+        "bn": "816030936RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Shelburne County Ground Search and Rescue · NS",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Queens Ground Search & Rescue · NS",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": "An older Queens County registration ends in the available files in 2005. Continuity with the listed team is uncertain."
+      },
+      {
+        "label": "Lunenburg County Ground Search and Rescue · NS",
+        "bn": "131983041RR0001",
+        "role": "chapter",
+        "url": "https://sarnovascotia.com/gsar-teams",
+        "note": ""
+      },
+      {
+        "label": "Marathon Search & Rescue · ON",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Lakehead Search & Rescue · ON",
+        "bn": "119002640RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "North Shore Search & Rescue · ON",
+        "bn": "892324799RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Sault Search & Rescue · ON",
+        "bn": "119141661RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Timmins Porcupine Search & Rescue · ON",
+        "bn": "892910167RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "North Bay Search & Rescue · ON",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Bimaajitoon Search & Rescue · ON",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Ottawa Valley SAR Dog Association · ON",
+        "bn": "885193029RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Sauvetage Benevole Outaouais - Ottawa Volunteer Search & Rescue · ON",
+        "bn": "890983299RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Rideau Ground Search & Rescue · ON",
+        "bn": "834248056RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Georgian Bay Search & Rescue · ON",
+        "bn": "864986377RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Dufferin Emergency Search & Rescue · ON",
+        "bn": "768237091RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Peterborough County Specialized Rescue Unit · ON",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Ontario Volunteer Emergency Response Team · ON",
+        "bn": "892978560RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Search & Rescue Niagara · ON",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Search & Rescue Guelph · ON",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "London Search & Rescue · ON",
+        "bn": "709310478RR0001",
+        "role": "chapter",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      },
+      {
+        "label": "Huron and Area Search & Rescue · ON",
+        "bn": null,
+        "role": "unmatched",
+        "url": "https://osarva.ca/teams/",
+        "note": ""
+      }
+    ]
   }
 ]
