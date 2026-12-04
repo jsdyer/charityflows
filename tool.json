@@ -1,7 +1,7 @@
 {
   "id": "charityflows",
   "title": "Charity Flows",
-  "description": "Compare Canadian charity filings and explore grants to reported recipients.",
+  "description": "Search Canadian charity filings from 2003 to 2025. Compare revenue, spending and assets, then follow gifts to other charities.",
   "category": "disclosures",
   "tags": [
     "cra",
@@ -10,7 +10,11 @@
     "donation",
     "qualified",
     "donee",
-    "grant"
+    "grant",
+    "history",
+    "archive",
+    "foundations",
+    "finances"
   ],
   "icon": "hand-heart",
   "url": "/charityflows/",
@@ -19,7 +23,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "CRA charity filings report finances and gifts to qualified donees.",
+    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file.",
     "cadence": "Monthly"
   }
 }

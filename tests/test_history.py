@@ -1,0 +1,48 @@
+import tempfile
+import unittest
+from pathlib import Path
+from scripts import build
+
+
+class History(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.base = Path(temp.name)
+        self.bn = "123456789RR0001"
+
+    def source(self, year, kind, text):
+        path = self.base / kind
+        path.write_bytes(text.replace("DONOR", self.bn).encode("cp1252"))
+        return {(year, kind): path}
+
+    def package(self, year):
+        form = ",Form ID" if year >= 2009 else ""
+        value = ",23" if form else ""
+        files = self.source(year, "identity", "BN,Designation,Legal Name,Account Name,City,Province\nDONOR,A,Fondation été,,Québec,QC\n")
+        files.update(self.source(year, "financial", f"BN,FPE{form},4700,5100,4200,4350\nDONOR,{year}-06-30{value},100,-5,200,\n"))
+        return files
+
+    def test_legacy_joins_by_date_and_preserves_accents(self):
+        files = self.package(2003)
+        files.update(self.source(2003, "gifts", "BN,FPE,#,Donee BN,Donee Name,Total Gifts\n"
+                                 "DONOR,2003-06-30,1,999999999RR0001,A,10\n"
+                                 "DONOR,2003-06-30,2,999999999RR0001,A,15\n"
+                                 "DONOR,2003-12-31,3,,B,900\n"))
+        names, filings, count = build.annual(files, 2003)
+        self.assertEqual(names[self.bn][1], "Fondation été")
+        self.assertEqual(count, 2)
+        self.assertEqual(next(iter(filings.values()))[2:8], [10000, -500, 20000, None, 1, 2500])
+
+    def test_missing_file_differs_from_no_matching_gifts(self):
+        files = self.package(2011)
+        self.assertEqual(next(iter(build.annual(files, 2011)[1].values()))[6:], [None,None,[]])
+        files = self.package(2025)
+        files.update(self.source(2025, "gifts", "BN,FPE,Form ID,#,Donee BN,Donee Name,Total Gifts\nDONOR,2025-06-30,99,1,,Other form,999\n"))
+        self.assertEqual(next(iter(build.annual(files, 2025)[1].values()))[6:], [0,0,[]])
+
+    def test_registry(self):
+        self.assertEqual(sorted(build.SOURCES), list(range(2003,2026)))
+        self.assertEqual([y for y in build.SOURCES if not build.source_url(y,'gifts')], [2011])
+        for y in build.SOURCES:
+            self.assertTrue(build.source_url(y, 'financial').endswith('.csv'))

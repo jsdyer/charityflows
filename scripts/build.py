@@ -4,7 +4,7 @@ import argparse
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import csv
-from datetime import date
+from datetime import date, datetime, timezone
 from decimal import Decimal, InvalidOperation
 import gzip
 from http.client import IncompleteRead
@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 import re
 from shutil import copytree, rmtree
+from contextlib import ExitStack
 from tempfile import TemporaryDirectory
 from time import sleep
 from urllib.error import URLError
@@ -19,12 +20,17 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 CDN = "https://open.canada.ca/data/dataset/"
-SOURCES = {
-    2022: ("b2acb3be-c720-4329-a8c0-d4d36c8db61e", ("4284197f-73f9-4c28-8e4f-56aeaf9414cf", "2436c7a6-7ad4-45d2-abea-62de613e6ef0", "af071c2f-e88d-4d9f-9d1c-173bcb161d3e")),
-    2023: ("05b3abd0-e70f-4b3b-a9c5-acc436bd15b6", ("31a52caf-fa79-4ab3-bded-1ccc7b61c17f", "0b9b4b01-5cb6-4981-b007-ae88f48cc799", "c603fe1f-cc4c-480e-b1cd-7fd949c42487")),
-    2024: ("80c00cdb-1358-415c-bb8b-0de7f12675b8", ("694fdc72-eae4-4ee0-83eb-832ab7b230e3", "e545170c-3689-4833-b2a8-e9e83100ab59", "8195b2cb-ce2d-4cd2-b829-6d07f4959f49")),
-}
-DOCUMENTS = ("ident", "financial_d_and_schedule_6", "qualified_donees")
+SOURCES = {int(year): source for year, source in
+           json.loads((ROOT / "scripts/sources.json").read_text()).items()}
+DOCUMENTS = ("identity", "financial", "gifts")
+
+
+def source_url(year, which):
+    source = SOURCES[year]
+    path = source[which]
+    return f"{CDN}{source['dataset']}/resource/{path}" if path else None
+
+
 BN = re.compile(r"[0-9]{9}RR[0-9]{4}\Z")
 BUCKETS = 128
 LIMIT = 110_000_000
@@ -33,14 +39,17 @@ GRANT_LIMIT = 40
 
 def acquire(job, directory, local):
     year, which = job
-    dataset, resources = SOURCES[year]
-    filename = f"{DOCUMENTS[which]}_{year}_updated.csv"
+    url = source_url(year, which)
+    filename = url.rsplit("/", 1)[-1]
+    target = directory / f"{year}-{filename}"
     if local:
-        return (year, which), directory / filename
-    target = directory / filename
-    url = f"{CDN}{dataset}/resource/{resources[which]}/download/{filename}"
+        # Older packages reuse filenames. Honour the original flat layout only
+        # when the filename already specifies the year.
+        if not target.exists() and str(year) in filename:
+            target = directory / filename
+        return (year, which), target
     request = Request(url, headers={"User-Agent": "CoolCode Charity Flows build"})
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             with urlopen(request, timeout=90) as response, target.open("wb") as output:
                 size = 0
@@ -49,22 +58,34 @@ def acquire(job, directory, local):
                     if size > LIMIT:
                         raise ValueError(f"{filename} exceeded expected size")
                     output.write(block)
+                expected = response.headers.get("Content-Length")
+                if expected and size != int(expected):
+                    raise IncompleteRead(b"", int(expected) - size)
             if target.stat().st_size < 1_000_000:
                 raise ValueError(f"{filename} was not a complete source CSV")
             return (year, which), target
         except (URLError, TimeoutError, IncompleteRead):
-            if attempt == 2:
+            if attempt == 3:
                 raise
-            sleep(2 ** attempt)
+            sleep(4 ** attempt)
 
 
 def rows(path, fields):
-    with path.open(encoding="utf-8-sig", errors="replace", newline="") as stream:
-        reader = csv.DictReader(stream)
-        if not set(fields).issubset(reader.fieldnames or []):
-            raise ValueError(f"{path.name} no longer has expected columns")
+    # Several older CRA exports use Windows-1252, including accented names.
+    try:
+        path.read_bytes().decode("utf-8-sig")
+        encoding = "utf-8-sig"
+    except UnicodeDecodeError:
+        encoding = "cp1252"
+    with path.open(encoding=encoding, errors="replace", newline="") as stream:
+        reader = csv.reader(stream)
+        header = [name.strip() for name in next(reader, [])]
+        if not set(fields).issubset(header):
+            raise ValueError(f"{path.name} missing columns {set(fields) - set(header)}")
+        indices = [header.index(k) for k in fields]
         for row in reader:
-            yield tuple((row.get(k) or "").strip() for k in fields)
+            if row:
+                yield tuple(row[i].strip() if i < len(row) else "" for i in indices)
 
 
 def number(value):
@@ -79,41 +100,38 @@ def number(value):
     return None
 
 
-def make(files):
-    identity, financials, gifts = {}, {}, defaultdict(dict)
-    covered = []
-    for year in SOURCES:
-        n = 0
-        for bn, status, name, account, city, province in rows(files[year, 0],
-                ("BN", "Designation", "Legal Name", "Account Name", "City", "Province")):
-            if BN.fullmatch(bn) and (name or account):
-                identity[bn] = [bn, name or account, province, city, status]
-                n += 1
-        if n < 50_000:
-            raise ValueError(f"Identification data for {year} appears incomplete")
-        count = 0
-        for bn, end, form, revenue, expense, assets, liabilities in rows(files[year, 1],
-                ("BN", "FPE", "Form ID", "4700", "5100", "4200", "4350")):
-            if bn not in identity:
+def keyed_rows(path, year, fields):
+    # Pre-2009 CRA core and donee tables share BN and FPE only.
+    keys = ("BN", "FPE", "Form ID") if year >= 2009 else ("BN", "FPE")
+    for row in rows(path, keys + fields):
+        yield (row[0], row[1], row[2] if year >= 2009 else ""), row[len(keys):]
+
+
+def annual(files, year):
+    names = {}
+    for bn, status, name, account, city, province in rows(files[year, "identity"],
+            ("BN", "Designation", "Legal Name", "Account Name", "City", "Province")):
+        if BN.fullmatch(bn) and (name or account):
+            names[bn] = [bn, name or account, province, city, status]
+    financials = {}
+    for key, values in keyed_rows(files[year, "financial"], year, ("4700", "5100", "4200", "4350")):
+        bn, end, _ = key
+        if bn not in names:
+            continue
+        try:
+            if date.fromisoformat(end).isoformat() != end:
                 continue
-            try:
-                if date.fromisoformat(end).isoformat() != end:
-                    continue
-            except ValueError:
-                continue
-            key = (bn, end, form)
-            if key in financials and financials[key][1] != year:
-                gifts.pop(key, None)
-            financials[key] = [end, year, *map(number, (revenue, expense, assets, liabilities))]
-            count += 1
-        if count < 50_000:
-            raise ValueError(f"Financial data for {year} appears incomplete")
-        covered.append([year, count])
+        except ValueError:
+            continue
+        financials[key] = [end, year, *map(number, values)]
+
+    gifts = defaultdict(dict)
+    count = None
+    if (year, "gifts") in files:
         count = 0
-        for bn, end, form, line, donee, name, total in rows(files[year, 2],
-                ("BN", "FPE", "Form ID", "#", "Donee BN", "Donee Name", "Total Gifts")):
-            key = (bn, end, form)
-            if key not in financials or financials[key][1] != year:
+        fields = ("#", "Donee BN", "Donee Name", "Total Gifts")
+        for key, (line, donee, name, total) in keyed_rows(files[year, "gifts"], year, fields):
+            if key not in financials:
                 continue
             cents = number(total)
             if not cents or cents < 0 or not (donee or name):
@@ -121,65 +139,96 @@ def make(files):
             donee = donee if BN.fullmatch(donee) else ""
             gifts[key][line] = [donee, name, cents]
             count += 1
-        if count < 25_000:
-            raise ValueError(f"Donee data for {year} appears incomplete")
-        print(f"{year}: {covered[-1][1]:,} financial and {count:,} matched gift rows", flush=True)
-
-    histories = defaultdict(list)
     for key, finance in financials.items():
-        grant_lines = gifts.pop(key, {})
+        if count is None:
+            finance.extend([None, None, []])
+            continue
         grouped = {}
-        for line, (donee, name, value) in grant_lines.items():
+        for line, (donee, name, value) in gifts.pop(key, {}).items():
             recipient = ("registered", donee) if donee else ("as filed", line)
             grant = grouped.setdefault(recipient, [donee, name, 0])
             grant[2] += value
         grants = sorted(grouped.values(), key=lambda r: (-r[2], r[1]))
-        histories[key[0]].append([*finance, len(grants), sum(r[2] for r in grants), grants[:GRANT_LIMIT]])
-
-    directory = []
-    bucket = [{} for _ in range(BUCKETS)]
-    for bn, history in histories.items():
-        history.sort(reverse=True, key=lambda r: (r[0], r[1]))
-        latest = history[0]
-        directory.append([*identity[bn], latest[2], latest[0]])
-        bucket[int(bn[:9]) % BUCKETS][bn] = history
-    directory.sort(key=lambda row: (row[1].casefold(), row[0]))
-    return directory, bucket, covered
+        finance.extend([len(grants), sum(r[2] for r in grants), grants[:GRANT_LIMIT]])
+    return names, financials, count
 
 
 def encode(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
 
 
-def publish(directory, buckets, covered):
+def paired(path, obj):
+    plain = encode(obj)
+    path.write_bytes(plain)
+    path.with_suffix(".json.gz").write_bytes(gzip.compress(plain, compresslevel=5, mtime=0))
+
+
+def publish(files, scratch):
     dist = ROOT / "dist"
+    # Partition one annual package at a time. Retain only the fields displayed
+    # by the tool, without holding decades of individual gifts in memory.
+    covered, identity = [], {}
+    paths = [scratch / f"part-{n}" for n in range(BUCKETS)]
+    with ExitStack() as stack:
+        outputs = [stack.enter_context(path.open("wb")) for path in paths]
+        for year in sorted(SOURCES):
+            names, financials, count = annual(files, year)
+            if min(len(names), len(financials)) < 50_000:
+                raise ValueError(f"Insufficient identification or financial rows for {year}")
+            if count is not None and count < 25_000:
+                raise ValueError(f"Insufficient matched gift rows for {year}")
+            print(f"{year}: {len(financials):,} filings, {count} matched gift rows", flush=True)
+            covered.append([year, len(financials)])
+            identity.update(names)
+            for (bn, _, form), row in financials.items():
+                outputs[int(bn[:9]) % BUCKETS].write(encode([bn, form, row]) + b"\n")
+            del financials
+
     if dist.exists():
         rmtree(dist)
     copytree(ROOT / "web", dist)
     data = dist / "data"
     data.mkdir()
-    index = encode(directory)
-    (dist / "index.json").write_bytes(index)
-    (dist / "index.json.gz").write_bytes(gzip.compress(index, mtime=0))
+    directory = []
+    filings = 0
+    for num, path in enumerate(paths):
+        unique = {}
+        with path.open("rb") as stream:
+            for line in stream:
+                bn, form, row = json.loads(line)
+                unique[bn, row[0], form] = row
+        bucket = defaultdict(list)
+        filings += len(unique)
+        for (bn, _, _), row in unique.items():
+            bucket[bn].append(row)
+        for bn, history in bucket.items():
+            history.sort(reverse=True, key=lambda r: (r[0], r[1]))
+            latest = history[0]
+            directory.append([*identity[bn], latest[2], latest[0]])
+        paired(data / f"{num}.json", bucket)
+    directory.sort(key=lambda row: (row[1].casefold(), row[0]))
+    paired(dist / "index.json", directory)
+    built = datetime.now(timezone.utc).date().isoformat()
     (dist / "manifest.json").write_bytes(encode({
-        "built": date.today().isoformat(), "charities": len(directory), "covered": covered, "buckets": BUCKETS,
-        "grantLimit": GRANT_LIMIT, "sources": {yr: CDN + ds for yr, (ds, _) in SOURCES.items()},
+        "built": built, "charities": len(directory), "filings": filings, "covered": covered, "buckets": BUCKETS,
+        "grantLimit": GRANT_LIMIT, "sources": {yr: CDN + src["dataset"] for yr, src in SOURCES.items()},
+        "giftSources": {yr: source_url(yr, "gifts") for yr in SOURCES},
     }))
-    for num, subset in enumerate(buckets):
-        (data / f"{num}.json").write_bytes(encode(subset))
-    print(f"Wrote {len(directory):,} charities and {len(buckets)} detail shards", flush=True)
+    page = dist / "index.html"
+    page.write_text(page.read_text().replace("{{built}}", built))
+    print(f"Wrote {len(directory):,} charities and {filings:,} filings", flush=True)
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--input-dir", type=Path, help="Read the nine unmodified official CSV downloads")
+    cli.add_argument("--input-dir", type=Path, help="Read official downloads with YEAR- prefixed filenames")
     args = cli.parse_args()
-    jobs = [(year, n) for year in SOURCES for n in range(len(DOCUMENTS))]
+    jobs = [(year, n) for year in SOURCES for n in DOCUMENTS if source_url(year, n)]
     with TemporaryDirectory(prefix="charity-flows-") as scratch:
         base = args.input_dir or Path(scratch)
         with ThreadPoolExecutor(max_workers=4) as pool:
             files = dict(pool.map(lambda work: acquire(work, base, args.input_dir is not None), jobs))
-        publish(*make(files))
+        publish(files, Path(scratch))
 
 
 if __name__ == "__main__":

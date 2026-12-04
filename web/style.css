@@ -72,3 +72,13 @@ th{font-family:var(--mono);color:var(--green)}
 .panel,.list,.list button{min-width:0;overflow-wrap:anywhere}
 #detail{scroll-margin-top:.75rem}
 @media(max-width:480px){.bar-item{grid-template-columns:1fr auto}.bar-item .bar{grid-row:2;grid-column:1/-1}}
+
+.hero .stamp{margin-top:.85rem;font:.84rem/1.5 var(--mono);color:#e2efdc}
+.hero .stamp strong{color:var(--signal)}
+#jump-gifts{margin-bottom:.8rem}
+#gift-title{scroll-margin-top:1rem}
+button.bar-item{width:100%;text-align:left;color:var(--ink);background:var(--sheet);border:1px solid transparent;padding:.28rem;min-height:2.2rem}
+button.bar-item:hover,button.bar-item[aria-pressed=true]{background:var(--sage);border-color:var(--green)}
+button.bar-item[aria-pressed=true]{font-weight:bold}
+.barlist{gap:.12rem}
+#source-list a{display:inline-block;padding:.18rem}

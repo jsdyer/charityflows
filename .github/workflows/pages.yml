@@ -17,7 +17,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v6
         with:
@@ -34,6 +34,7 @@ jobs:
           test -s dist/index.html
       - name: Run application tests
         run: |
+          python3 -m unittest discover -s tests
           shopt -s nullglob
           tests=(tests/*.test.mjs tests/*.test.cjs)
           if (( ${#tests[@]} )); then

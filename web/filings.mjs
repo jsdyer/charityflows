@@ -12,7 +12,10 @@ export function filingKey(rows, i) {
 export function filingIndex(rows, value) {
   if (!value) return 0;
   // Links made before dated links used a zero-based row number.
-  if (/^\d+$/.test(value)) return Number(value) < rows.length ? Number(value) : -1;
+  if (/^\d+$/.test(value)) {
+    const original = rows.map((r, i) => r[1] >= 2022 && r[1] <= 2024 ? i : -1).filter(i => i >= 0);
+    return original[Number(value)] ?? -1;
+  }
   return rows.findIndex((_, i) => filingKey(rows, i) === value);
 }
 

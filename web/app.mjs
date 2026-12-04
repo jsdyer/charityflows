@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const currency = new Intl.NumberFormat('en-CA', { style:'currency', currency:'CAD', minimumFractionDigits:0, maximumFractionDigits:2 });
 const integer = new Intl.NumberFormat('en-CA');
-import {statuses, filingKey, filingIndex, searchText} from './filings.mjs';
+import {statuses, filingKey, filingIndex, searchText} from './filings.mjs?v=history3';
 const geography = { AB:'Alberta', BC:'British Columbia', MB:'Manitoba', NB:'New Brunswick', NL:'Newfoundland and Labrador', NS:'Nova Scotia', NT:'Northwest Territories', NU:'Nunavut', ON:'Ontario', PE:'Prince Edward Island', QC:'Quebec', SK:'Saskatchewan', YT:'Yukon' };
 const money = cents => cents == null ? 'Unavailable' : currency.format(cents / 100);
 const memo = new Map();
@@ -27,14 +27,14 @@ async function response(url) {
   if (!data.ok) throw new Error('HTTP ' + data.status);
   return data;
 }
-async function charityIndex() {
+async function readJSON(path) {
   if (typeof DecompressionStream === 'function') {
     try {
-      const data = await response('./index.json.gz');
+      const data = await response(path + '.gz');
       return await new Response(data.body.pipeThrough(new DecompressionStream('gzip'))).json();
     } catch { /* Fall back to the plain static index. */ }
   }
-  return (await response('./index.json')).json();
+  return (await response(path)).json();
 }
 function locationFor(row) {
   return [row[3], geography[row[2]] || row[2]].filter(Boolean).join(', ');
@@ -70,7 +70,7 @@ function drawList(updateLink = true) {
     const b = element('button');
     b.type = 'button';
     b.setAttribute('aria-pressed', String(charity?.[0] === r[0]));
-    b.append(element('strong', r[1]), element('small', [locationFor(r), r[0]].filter(Boolean).join(' · ')));
+    b.append(element('strong', r[1]), element('small', [locationFor(r), r[0], r[6] && 'Latest filing ' + r[6]].filter(Boolean).join(' · ')));
     b.addEventListener('click', () => navigate(r));
     return b;
   });
@@ -88,8 +88,18 @@ function drawBars() {
   const metric = Number($('measure').value);
   const maximum = Math.max(1, ...historyRows.map(r => Math.abs(r[metric] || 0)));
   $('trend').replaceChildren(...[...historyRows].reverse().map(r => {
-    const item = element('div', undefined, 'bar-item');
-    const bar = element('div', undefined, 'bar');
+    const item = element('button', undefined, 'bar-item');
+    const index = historyRows.indexOf(r);
+    item.type = 'button';
+    item.setAttribute('aria-pressed', String(index === Number($('period').value)));
+    item.setAttribute('aria-label', r[0] + ', CRA file ' + r[1] + ', ' + money(r[metric]) + '. Open filing');
+    item.addEventListener('click', () => {
+      $('period').value = String(index);
+      drawPeriod();
+      $('action-status').textContent = '';
+      $('period').focus();
+    });
+    const bar = element('span', undefined, 'bar');
     const fill = element('i');
     if (r[metric] < 0) { fill.className = 'negative'; bar.title = 'Negative amount, shown by magnitude'; }
     fill.style.width = Math.abs(r[metric] || 0) / maximum * 100 + '%';
@@ -104,7 +114,10 @@ function drawPeriod() {
   if (!row) return;
   $('metrics').replaceChildren(...['Revenue','Expenditures','Assets','Liabilities'].map((label, i) => metric(label, row[2 + i])));
   $('report-source').href = manifest.sources[row[1]];
-  $('grants-summary').textContent = row[6] ?
+  $('gift-title').textContent = 'Gifts to qualified donees · ' + row[0];
+  $('grants-summary').textContent = row[6] == null
+    ? 'CRA’s ' + row[1] + ' package has no recipient file. Gift amounts are unknown.'
+    : row[6] ?
     `${integer.format(row[6])} recipient entries · ${money(row[7])} reported total · ${integer.format(row[8].length)} largest displayed` :
     'The selected filing has no matched positive qualified-donee gift entries in this source.';
   grantTable = row[8];
@@ -121,6 +134,7 @@ function drawPeriod() {
     tr.append(recipient, element('td', bn || '—'), element('td', money(total)));
     return tr;
   }));
+  $('grants').closest('table').hidden = !grantTable.length;
   $('grant-export').disabled = !grantTable.length;
   drawBars();
   save();
@@ -138,7 +152,7 @@ async function open(row, savedPeriod, jump = true) {
   drawList(false);
   try {
     const bucket = Number(row[0].slice(0, 9)) % manifest.buckets;
-    if (!memo.has(bucket)) memo.set(bucket, await (await response('./data/' + bucket + '.json')).json());
+    if (!memo.has(bucket)) memo.set(bucket, await readJSON('./data/' + bucket + '.json'));
     if (request !== ticket) return;
     historyRows = memo.get(bucket)[row[0]];
     if (!historyRows?.length) throw new Error('No filing rows');
@@ -194,14 +208,14 @@ async function init() {
   }
   try {
     manifest = await (await response('./manifest.json')).json();
-    $('data-status').textContent = `${integer.format(manifest.charities)} charities · CRA annual files ${manifest.covered.map(r => r[0]).join(', ')} · Index built ${manifest.built}`;
+    $('data-status').textContent = `${integer.format(manifest.charities)} charity accounts · ${integer.format(manifest.filings ?? manifest.covered.reduce((n, r) => n + r[1], 0))} filings`;
     for (const [year, url] of Object.entries(manifest.sources)) {
       const a = element('a', year + ' ↗');
       a.href = url;
       $('source-list').append(' ', a);
     }
     for (const [code, label] of Object.entries(statuses)) $('designation').append(option(label, code));
-    directory = await charityIndex();
+    directory = await readJSON('./index.json');
     for (const r of directory) {
       r[7] = normalized([r[0], r[1], r[2], r[3], geography[r[2]]].join(' '));
       r[8] = normalized(r[1]);
@@ -236,6 +250,7 @@ async function init() {
     }
   }
   for (const field of ['region','designation','sort']) $(field).addEventListener('change', () => { perPage = 15; drawList(); });
+  $('jump-gifts').addEventListener('click', () => $('gift-title').focus());
   $('more').addEventListener('click', () => { perPage += 15; drawList(); });
   $('period').addEventListener('change', () => { drawPeriod(); $('action-status').textContent = ''; });
   $('measure').addEventListener('change', () => { drawBars(); save(); $('action-status').textContent = ''; });
