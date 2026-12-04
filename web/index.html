@@ -17,13 +17,13 @@
 <section aria-labelledby="directory" class="panel">
  <h2 id="directory">Charity directory</h2>
  <label>Search by name, city, or business number<input id="query" type="search" maxlength="130" placeholder="e.g. Canadian Red Cross"></label>
- <div class="samples" aria-label="Example searches"><button type="button" data-query="Canadian Red Cross">Red Cross</button><button type="button" data-query="CanadaHelps">CanadaHelps</button><button type="button" data-query="United Way">United Way</button></div>
+ <div class="samples" aria-label="Example searches"><button type="button" disabled data-query="Canadian Red Cross">Red Cross</button><button type="button" disabled data-query="CanadaHelps">CanadaHelps</button><button type="button" disabled data-query="United Way">United Way</button></div>
  <div class="list">
-  <label>Province or territory<select id="region"><option value="">Any region</option></select></label>
-  <label>Designation<select id="designation"><option value="">Any designation</option></select></label>
-  <label>Sort<select id="sort"><option value="name">Name</option><option value="revenue">Highest revenue in latest filing</option></select></label>
+  <label>Province or territory<select id="region" disabled><option value="">Any region</option></select></label>
+  <label>Designation<select id="designation" disabled><option value="">Any designation</option></select></label>
+  <label>Sort<select id="sort" disabled><option value="name">Name</option><option value="revenue">Highest revenue in latest filing</option></select></label>
  </div>
- <p id="result-status" class="status" role="status"></p><div id="results" class="list"></div><button id="more" type="button" hidden>More charities</button>
+ <p id="result-status" class="status" role="status">Loading the directory. You can enter a search now.</p><div id="results" class="list"></div><button id="more" type="button" hidden>More charities</button>
 </section>
 <section id="detail" class="panel" aria-label="Selected charity">
  <p class="empty" id="placeholder" role="status">Choose a charity to see its reported finances and gifts.</p>

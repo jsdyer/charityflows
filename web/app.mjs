@@ -174,6 +174,24 @@ function csv(file, rows) {
 function dollars(cents) { return cents == null ? '' : cents / 100; }
 
 async function init() {
+  let ready = false, pendingQuery = $('query').value || undefined;
+  function search() {
+    if (!ready) {
+      pendingQuery = $('query').value;
+      return;
+    }
+    clearTimeout(timer);
+    perPage = 15;
+    timer = setTimeout(() => drawList(), 120);
+  }
+  $('query').addEventListener('input', search);
+  for (const button of document.querySelectorAll('[data-query]')) {
+    button.disabled = false;
+    button.addEventListener('click', () => {
+      $('query').value = button.dataset.query;
+      search();
+    });
+  }
   try {
     manifest = await (await response('./manifest.json')).json();
     $('data-status').textContent = `${integer.format(manifest.charities)} charities · CRA annual files ${manifest.covered.map(r => r[0]).join(', ')} · Index built ${manifest.built}`;
@@ -199,7 +217,8 @@ async function init() {
   function restore() {
     clearTimeout(timer);
     const hash = new URLSearchParams(location.hash.slice(1));
-    $('query').value = (hash.get('query') || '').slice(0,130);
+    $('query').value = pendingQuery ?? (hash.get('query') || '').slice(0,130);
+    pendingQuery = undefined;
     for (const field of ['region','designation','sort','measure']) {
       const select = $(field);
       select.value = hash.get(field);
@@ -216,10 +235,8 @@ async function init() {
       drawList();
     }
   }
-  $('query').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { perPage = 15; drawList(); }, 120); });
   for (const field of ['region','designation','sort']) $(field).addEventListener('change', () => { perPage = 15; drawList(); });
   $('more').addEventListener('click', () => { perPage += 15; drawList(); });
-  for (const button of document.querySelectorAll('[data-query]')) button.addEventListener('click', () => { $('query').value = button.dataset.query; perPage = 15; drawList(); });
   $('period').addEventListener('change', () => { drawPeriod(); $('action-status').textContent = ''; });
   $('measure').addEventListener('change', () => { drawBars(); save(); $('action-status').textContent = ''; });
   $('copy').addEventListener('click', async () => {
@@ -235,6 +252,8 @@ async function init() {
     event.preventDefault();
     $('query').focus();
   });
+  ready = true;
+  for (const field of ['region','designation','sort']) $(field).disabled = false;
   window.addEventListener('popstate', restore);
   restore();
 }
