@@ -1,12 +1,14 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
-Compare RASC centres or build a group of up to 40 charities. Choose a year and open any amount to see the filing. Individual gift tables show up to 40 entries per return. Totals include all matched gifts.
+Try McGill or RASC. Open a group report, choose a province on the map and sort either year to compare filings. Build and share your own group of up to 250 charities.
 <!-- /coolcode:guide -->
 
 [Open Charity Flows](https://coolcode.ca/charityflows/). Explore registered Canadian charities by name, business number, city, province, designation or recent reported revenue. Compare available fiscal periods, inspect qualified-donee gift values, and follow recipients where their reported charity business number exactly matches the index.
 
-[Compare chapters](https://coolcode.ca/charityflows/groups/) starts with RASC, Ronald McDonald House, food bank associations and Alzheimer societies. The current roster is applied across years. National offices are optional. Each annual sum counts accounts with one return ending that year and an available figure. Change uses only accounts present in both years. These are nominal sums and transfers can appear twice. Missing matches are listed separately. Shared custom links include registration numbers.
+[Group reports](https://coolcode.ca/charityflows/groups/reports/) link to [interactive comparisons](https://coolcode.ca/charityflows/groups/). Search the directory by familiar names as well as registered names. Sort either year or the change column in either direction. The CSV follows that order. The map uses the latest CRA province or territory for all years, and lists the filing cities. Service areas can differ. Shared links retain the selected region. The current roster is applied across years. National offices are optional. Each annual sum counts accounts with one return ending that year and an available figure. Change uses only accounts present in both years. These are nominal sums and transfers can appear twice. Missing matches are listed separately. Shared custom links include registration numbers.
+
+The monthly build generates a static article for each group, a report directory, search aliases and a project sitemap. Articles compare the penultimate package year with five years earlier to allow time for filings. The CoolCode sitemap index links to this project sitemap. Keep group IDs stable for article links. Run the Python and Node tests and serve the built output to `tests/reports_browser.py`, `tests/groups_browser.py`, `tests/map_browser.py` and `tests/history_browser.py`. Each accepts the site root URL as its argument. Push to main to build and deploy. Province outlines are generalized public-domain Natural Earth boundaries. The optional offline regeneration procedure is in `scripts/map_paths.py`.
 
 Review affiliations and unmatched entries in `scripts/groups.json` against the linked directories and CRA records. Update the roster review date on the comparison page when checking membership. The regular build validates distinct registration numbers and extracts the same filing histories for the presets. Custom groups load the full directory on demand.
 

@@ -1,6 +1,7 @@
 import {searchText} from '../filings.mjs';
 
-const limit = 40, pageSize = 8;
+export const limit = 250;
+const pageSize = 8;
 const account = /^\d{9}RR\d{4}$/;
 const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
   .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -8,10 +9,10 @@ const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
 export function searchable(rows, groups) {
   const aliases = new Map();
   for (const group of groups) {
-    for (const {bn, label} of group.members) {
+    for (const {bn, label, aliases:otherNames=[]} of group.members) {
       if (!account.test(bn)) continue;
       const prior = aliases.get(bn) || '';
-      aliases.set(bn, [prior, group.id, group.title, label].join(' '));
+      aliases.set(bn, [prior, group.id, group.title, ...(group.aliases||[]), ...otherNames, label].join(' '));
     }
   }
   return rows.map(([bn, name, province, city, , , end]) => {
@@ -83,7 +84,7 @@ export function setupPicker(host, getMembers, apply, groups = []) {
     const current = getMembers().filter(m => account.test(m.bn));
     const size = new Set([...draft.keys(), ...current.map(m => m.bn)]).size;
     if (size > limit) {
-      message.textContent = 'Adding the whole group would exceed 40 accounts. Your selection is unchanged.';
+      message.textContent = 'Adding the whole group would exceed '+limit+' accounts. Your selection is unchanged.';
       return;
     }
     const before = draft.size;
@@ -151,7 +152,7 @@ export function setupPicker(host, getMembers, apply, groups = []) {
   const title = node('strong', 'Your selection');
   selection.append(title, chosen);
   columns.append(find, selection);
-  body.append(node('p', 'Choose up to 40 charity accounts. Add the group on screen to edit its membership, or search for your own choices. Each registration counts once.'), controls, message, columns);
+  body.append(node('p', 'Choose up to '+limit+' charity accounts. Add the group on screen to edit its membership, or search for your own choices. Each registration counts once.'), controls, message, columns);
   host.append(body);
 
   function item(member, fromResults) {
@@ -195,7 +196,7 @@ export function setupPicker(host, getMembers, apply, groups = []) {
     compare.disabled = clear.disabled = applying || !draft.size;
     compare.textContent = draft.size ? 'Compare selection (' + draft.size + ')' : 'Compare selection';
     addGroup.disabled = applying;
-    message.textContent = draft.size === limit ? '40 accounts selected. Remove one to add another.'
+    message.textContent = draft.size === limit ? limit+' accounts selected. Remove one to add another.'
       : draft.size + (draft.size === 1 ? ' account selected.' : ' accounts selected.');
     chosen.replaceChildren(...[...draft.values()].map(m => item(m, false)));
     renderResults();

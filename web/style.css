@@ -83,3 +83,6 @@ button.bar-item[aria-pressed=true]{font-weight:bold}
 .barlist{gap:.12rem}
 #source-list a{display:inline-block;padding:.18rem}
 .chapter-invite{padding:.8rem 1rem;margin-bottom:1rem;background:var(--sage);line-height:1.7}.chapter-invite strong{margin-right:.5rem}
+.chapter-invite details{margin:.3rem 0 0}.chapter-invite summary{cursor:pointer}
+#group-list{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;padding:.5rem 0}
+#related-groups:not([hidden]),#group-suggestions:not([hidden]){display:grid;gap:.35rem;margin:.7rem 0;padding:.75rem;background:var(--sage);line-height:1.45}

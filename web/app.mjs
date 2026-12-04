@@ -52,14 +52,38 @@ function save() {
   history.replaceState(null, '', url);
 }
 
+const reports = Array.from(document.querySelectorAll('#group-list a'),a=>({
+  title:a.textContent,href:a.href,aliases:normalized(a.dataset.aliases),numbers:new Set(a.dataset.numbers.split(' '))
+}));
+const aliases = new Map();
+for(const a of document.querySelectorAll('#group-list a[data-labels]')){
+  for(const [bn,names] of Object.entries(JSON.parse(a.dataset.labels))){
+    const entry=aliases.get(bn)||{names:[],terms:[]};
+    entry.names.push(...names.map(normalized));
+    entry.terms.push(a.dataset.group,...names);
+    aliases.set(bn,entry);
+  }
+}
+function reportLinks(id,label,items) {
+  const box=$(id);
+  box.hidden=!items.length;
+  box.replaceChildren(element('strong',label));
+  for(const item of items){
+    const a=element('a',item.title);
+    a.href=item.href;
+    box.append(a);
+  }
+}
 function drawList(updateLink = true) {
   const text = normalized(searchText($('query').value));
   const tokens = text.split(' ').filter(Boolean);
+  reportLinks('group-suggestions','Related group reports',text.length<3?[]:
+    reports.filter(g=>g.numbers.has(text.toUpperCase())||tokens.every(t=>g.aliases.includes(t))));
   const region = $('region').value, type = $('designation').value;
   const sorted = $('sort').value === 'revenue' ? sortedRevenue : directory;
   let hits = sorted.filter(r => (!region || r[2] === region) && (!type || r[4] === type) && tokens.every(t => r[7].includes(t)));
   if (text) {
-    const matches = hits.filter(r => r[0].toLowerCase() === text || r[8] === text);
+    const matches = hits.filter(r => r[0].toLowerCase() === text || r[8] === text || aliases.get(r[0])?.names.includes(text));
     if (matches.length) {
       const ids = new Set(matches.map(r => r[0]));
       hits = matches.concat(hits.filter(r => !ids.has(r[0])));
@@ -70,6 +94,8 @@ function drawList(updateLink = true) {
     const b = element('button');
     b.type = 'button';
     b.setAttribute('aria-pressed', String(charity?.[0] === r[0]));
+    const alias=aliases.get(r[0])?.terms[1];
+    if(alias && normalized(alias)!==r[8])b.append(element('small',alias));
     b.append(element('strong', r[1]), element('small', [locationFor(r), r[0], r[6] && 'Latest filing ' + r[6]].filter(Boolean).join(' · ')));
     b.addEventListener('click', () => navigate(r));
     return b;
@@ -161,6 +187,7 @@ async function open(row, savedPeriod, jump = true) {
     return;
   }
   $('title').textContent = row[1];
+  reportLinks('related-groups','Compare this charity with others',reports.filter(g=>g.numbers.has(row[0])));
   $('designation-label').textContent = [row[0], statuses[row[4]], locationFor(row)].filter(Boolean).join(' · ');
   $('period').replaceChildren(...historyRows.map((r, i) => option(r[0] + ' · dataset ' + r[1], i)));
   const position = filingIndex(historyRows, savedPeriod);
@@ -217,7 +244,7 @@ async function init() {
     for (const [code, label] of Object.entries(statuses)) $('designation').append(option(label, code));
     directory = await readJSON('./index.json');
     for (const r of directory) {
-      r[7] = normalized([r[0], r[1], r[2], r[3], geography[r[2]]].join(' '));
+      r[7] = normalized([r[0], r[1], r[2], r[3], geography[r[2]],aliases.get(r[0])?.terms.join(' ')].join(' '));
       r[8] = normalized(r[1]);
       lookup.set(r[0], r);
     }

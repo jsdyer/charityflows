@@ -1,7 +1,7 @@
 {
   "id": "charityflows",
   "title": "Charity Flows",
-  "description": "Compare Canadian charity chapters or build your own group. Explore CRA filings from 2003 to 2025 and follow gifts between charities.",
+  "description": "Find Canadian charities by familiar or registered names. Map charity groups, compare annual filings and follow gifts from 2003 to 2025.",
   "category": "disclosures",
   "tags": [
     "cra",
@@ -20,7 +20,19 @@
     "Ronald McDonald House",
     "Alzheimer",
     "food banks",
-    "chapter comparison"
+    "chapter comparison",
+    "Habitat for Humanity",
+    "YMCA",
+    "United Way",
+    "Centraide",
+    "SPCA",
+    "Humane Canada",
+    "CMHA",
+    "community foundations",
+    "children’s hospitals",
+    "U15",
+    "McGill",
+    "charity map"
   ],
   "icon": "hand-heart",
   "url": "/charityflows/",

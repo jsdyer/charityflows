@@ -1,4 +1,5 @@
 """Build the small comparison file from exactly the same histories as individual profiles."""
+import gzip
 import json
 import re
 from pathlib import Path
@@ -50,5 +51,11 @@ def write(dist):
     output = dist / 'groups'
     (output / 'data.json').write_text(json.dumps(dict(groups=groups, accounts=accounts, built=manifest['built'],
         sources=manifest['sources'], buckets=manifest['buckets']), ensure_ascii=False, separators=(',', ':')))
+    (output / 'data.json.gz').write_bytes(gzip.compress((output / 'data.json').read_bytes(), mtime=0))
     page = output / 'index.html'
     page.write_text(page.read_text().replace('{{built}}', manifest['built']))
+    if __package__:
+        from .reports import write as reports
+    else:
+        from reports import write as reports
+    reports(dist, groups, accounts, manifest)

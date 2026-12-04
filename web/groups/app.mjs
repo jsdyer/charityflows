@@ -1,4 +1,5 @@
-import {setupPicker,readIndex} from './picker.mjs';
+import {renderMap} from './map.mjs';
+import {setupPicker,readIndex,limit} from './picker.mjs?v=2';
 import {compare,metrics,csv,validBN} from './model.mjs';
 
 const $ = id => document.getElementById(id);
@@ -32,6 +33,7 @@ function save(){
   if(current===custom)q.set('accounts',members().map(m=>m.bn).join(','));
   else q.set('group',current.id);
   for(const id of ['year','from','metric','order'])q.set(id,$(id).value);
+  if($('chapter-map').dataset.region)q.set('region',$('chapter-map').dataset.region);
   if($('national').checked)q.set('national','1');
   history.replaceState(null,'',url);
   $('copied').textContent='';$('manual').hidden=true;
@@ -42,7 +44,7 @@ function roster(){
   if(current===custom)return;
   const local=current.members.filter(m=>m.role==='chapter');
   const gaps=current.members.filter(m=>!m.bn);
-  $('scope').textContent=local.length+' matched local or regional accounts. '+gaps.length+' listed without a separate match. Follow the links to check affiliations. The national office has its own switch.';
+  $('scope').textContent=local.length+' matched accounts. '+gaps.length+' listed without a separate match. Follow the links to check membership.';
   const missing=$('gaps');missing.replaceChildren();
   if(gaps.length){
     missing.append(el('h3','No separate match in this comparison'));
@@ -62,6 +64,9 @@ function roster(){
 function selectGroup(group){
   current=group;$('group').value=group.id;
   $('title').textContent=group.title;$('description').textContent=group.description;
+  $('story').hidden=group===custom;
+  $('story').href='./'+group.id+'/';
+  $('story').textContent='Read this group’s report';
   const national=group.members.some(m=>m.role==='national');
   $('national').parentElement.hidden=!national;
   $('national').checked=false;
@@ -94,7 +99,7 @@ function historyChart(list,metric,year){
     b.setAttribute('aria-pressed',String(t.year===year));
     b.title=t.year+' · '+(t.total===null?'No usable figures':money(t.total))+' · '+count(t.count)+' reporting';
     b.setAttribute('aria-label',b.title);
-    b.append(bar(t.total,pos,true),el('span',t.year),el('span',t.count?t.count+'/'+list.length:'—'));
+    b.append(bar(t.total,pos,true),el('span',t.year),el('span',t.count?String(t.count):'—'));
     b.onclick=()=>{
       if(t.year===$('from').value)$('from').value=$('year').value;
       $('year').value=t.year;render();
@@ -102,22 +107,54 @@ function historyChart(list,metric,year){
     };
     return b;
   }));
-  $('year-note').textContent='Labels show accounts with a figure out of all selected accounts. Gold marks '+year+'. '+(trend.some(t=>t.total<0)?'Rust bars extend below zero. ':'')+'The newest CRA package can still grow.';
+  $('year-note').textContent='Numbers below each year count accounts with a figure out of '+list.length+' selected. Gold marks '+year+'. '+(trend.some(t=>t.total<0)?'Rust bars extend below zero. ':'')+'The newest CRA package can still grow.';
+}
+function sortControls(year,from){
+  // Keep existing shared URLs (now, delta, fall and name) working.
+  const menu=$('order');
+  const columns=[
+    ['name','Account','name','reverse-name','A to Z','Z to A'],
+    ['before',from,'before','before-low','highest first','lowest first'],
+    ['now',year,'now','now-low','highest first','lowest first'],
+    ['change','Change','delta','fall','largest increase first','largest decrease first']
+  ];
+  for(const [id,label,first,second,firstText,secondText] of columns){
+    const th=$(id+'-col'),button=th.querySelector('button');
+    const active=menu.value===first||menu.value===second;
+    const ascending=(menu.value===first)===(id==='name');
+    if(active)th.setAttribute('aria-sort',ascending?'ascending':'descending');
+    else th.removeAttribute('aria-sort');
+    th.querySelector('.sort-label').textContent=label;
+    for(const [value,text] of [[first,firstText],[second,secondText]]){
+      menu.querySelector('[value="'+value+'"]').textContent=label+' · '+text;
+    }
+    const next=menu.value===first?second:first;
+    button.title='Sort by '+label+' · '+(next===first?firstText:secondText);
+    button.replaceChildren(label+' ');
+    const arrow=el('span',active?(ascending?'↑':'↓'):'↕');
+    arrow.setAttribute('aria-hidden','true');
+    button.append(arrow);
+    button.onclick=()=>{
+      menu.value=next;
+      menu.dispatchEvent(new Event('change',{bubbles:true}));
+    };
+  }
 }
 function table(result,year,from){
-  $('before-col').textContent=from;$('now-col').textContent=year;
+  sortControls(year,from);
   const order=$('order').value;
-  const key=r=>order==='now'?r.now.amount:r.delta;
+  const key=r=>order.startsWith('now')?r.now.amount:order.startsWith('before')?r.before.amount:r.delta;
+  const lowFirst=order==='fall'||order.endsWith('-low');
   rows=result.rows.slice().sort((a,b)=>{
-    if(order!=='name'){
+    if(order!=='name'&&order!=='reverse-name'){
       const x=key(a),y=key(b);
       if(x==null && y!=null)return 1;
       if(y==null && x!=null)return -1;
-      if(x!==y)return order==='fall'?x-y:y-x;
+      if(x!==y)return lowFirst?x-y:y-x;
     }
-    return a.label.localeCompare(b.label,'en-CA');
+    return (order==='reverse-name'?-1:1)*a.label.localeCompare(b.label,'en-CA');
   });
-  const pos=scale(rows.map(r=>r.now.amount));
+  const pos=scale(rows.flatMap(r=>[r.before.amount,r.now.amount]));
   $('rows').replaceChildren(...rows.map(r=>{
     const tr=el('tr'),name=el('td');
     name.append(link(r.label,profile(r.bn,r.now.key?r.now:r.before)),el('small',[r.name===r.label?'':r.name,r.city,r.province,r.role==='national'?'National office':''].filter(Boolean).join(' · ')),el('small',r.bn));
@@ -126,7 +163,7 @@ function table(result,year,from){
       const cell=el('td');cell.append(el('span',label,'col-label'));
       if(p.key){
         cell.append(link(p.reason||money(p.amount),profile(r.bn,p),'money'),el('small',p.end));
-        if(p===r.now && p.amount!==null)cell.append(bar(p.amount,pos,false));
+        if(p.amount!==null)cell.append(bar(p.amount,pos,false));
       }else cell.append(p.reason);
       tr.append(cell);
     }
@@ -160,11 +197,11 @@ function render(){
   ].filter(Boolean).join(' ');
   if(current!==custom)$('caution').append(' ',link('Check membership and gaps','#roster'),'.');
   if(current.id==='rasc')$('caution').append(' Sunshine Coast uses the CRA number. Its donation page lists a different one.');
+  renderMap($('chapter-map'),r.rows,{year,from,metric,profile,money});
   historyChart(list,metric,year);table(r,year,from);save();
 }
 
-async function bucket(n){
-  const url='../data/'+n+'.json';
+async function readData(url){
   if(typeof DecompressionStream==='function'){
     try{
       const res=await fetch(url+'.gz');
@@ -176,7 +213,7 @@ async function bucket(n){
 }
 async function apply(ids){
   const token=++generation;
-  if(!ids.length||ids.length>40||new Set(ids).size!==ids.length||!ids.every(validBN))throw Error('Invalid account selection');
+  if(!ids.length||ids.length>limit||new Set(ids).size!==ids.length||!ids.every(validBN))throw Error('Invalid account selection');
   $('status').textContent='Opening '+count(ids.length)+'…';
   try{
     const missing=ids.filter(bn=>!data.accounts[bn]);
@@ -186,7 +223,7 @@ async function apply(ids){
       const jobs=[...new Set(missing.map(bn=>Number(bn.slice(0,9))%data.buckets))];
       async function load(){
         while(jobs.length && token===generation){
-          const n=jobs.shift(),batch=await bucket(n);
+          const n=jobs.shift(),batch=await readData('../data/'+n+'.json');
           for(const bn of missing.filter(b=>Number(b.slice(0,9))%data.buckets===n)){
             const a=names.get(bn);
             if(!a||!Array.isArray(batch[bn])||!batch[bn].length)throw Error('Unknown charity');
@@ -210,16 +247,16 @@ function download(){
   const metric=$('metric').value;
   const out=[['Group','Registration','Label','CRA name','Role','Metric','Fiscal year ending','Period end','CAD','Status','CRA package','Filing']];
   for(const r of rows)for(const [year,p] of [[$('from').value,r.before],[$('year').value,r.now]]){
-    out.push([current.title,r.bn,r.label,r.name,r.role==='national'?'National':current===custom?'Selected':'Local or regional',metrics[metric],year,p.end,p.amount==null?'':p.amount/100,p.reason||'Reported',data.sources[p.edition],new URL(profile(r.bn,p),location.href).href]);
+    out.push([current.title,r.bn,r.label,r.name,r.role==='national'?'National':current===custom?'Selected':'Group member',metrics[metric],year,p.end,p.amount==null?'':p.amount/100,p.reason||'Reported',data.sources[p.edition],new URL(profile(r.bn,p),location.href).href]);
   }
   const a=el('a');a.download='charityflows-'+current.id+'-'+metric+'.csv';
   a.href=URL.createObjectURL(new Blob([csv(out)],{type:'text/csv;charset=utf-8'}));a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),30000);
 }
 async function start(){
-  const response=await fetch('data.json');
-  if(!response.ok)throw Error('Comparison unavailable');
-  data=await response.json();
+  const anchor=location.hash;
+  $('chapter-map').addEventListener('regionchange',save);
+  data=await readData('data.json');
   years=Object.keys(data.sources).sort();
   for(const g of data.groups)$('group').add(new Option(g.id==='rasc'?'RASC astronomy centres':g.title,g.id));
   for(const [k,v] of Object.entries(metrics))$('metric').add(new Option(v,k));
@@ -234,7 +271,12 @@ async function start(){
     generation++;$('status').textContent='';
     selectGroup($('group').value==='custom'?custom:data.groups.find(g=>g.id===$('group').value));render();
   };
-  for(const id of ['year','from','metric','order','national'])$(id).onchange=()=>{
+  // Reordering the table should leave the map selection and chart untouched.
+  $('order').onchange=()=>{
+    table({rows},$('year').value,$('from').value);
+    save();
+  };
+  for(const id of ['year','from','metric','national'])$(id).onchange=()=>{
     if($('year').value===$('from').value)$(id==='from'?'year':'from').value=lastYears[id];
     render();
   };
@@ -250,6 +292,7 @@ async function start(){
     catch{render();$('status').textContent='The shared group could not load. Showing the named group below instead.';}
   }else render();
   $('ready').hidden=false;
+  if(anchor==='#chapter-map')$('chapter-map').scrollIntoView();
   if(params.get('build')==='1'){$('builder').open=true;$('builder').scrollIntoView();}
 }
 start().catch(()=>{$('status').textContent='The comparison could not open. Reload or return to Charity Flows.';});

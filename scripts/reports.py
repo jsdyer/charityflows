@@ -1,0 +1,182 @@
+"""Generate crawlable reports from the same accounts and fiscal-year rules as the comparison."""
+import json
+from html import escape as esc
+from urllib.parse import urlencode
+from xml.etree import ElementTree as ET
+
+ROOT = 'https://coolcode.ca/charityflows/'
+
+
+def link(label, href, cls=''):
+    return f'<a class="{cls}" href="{esc(href)}">{esc(label)}</a>'
+
+
+def money(n):
+    if n is None:
+        return '—'
+    return ('−' if n < 0 else '') + '$' + f'{abs(n)//100:,}' + (f'.{abs(n)%100:02}' if n%100 else '')
+
+
+def single(account, year):
+    hits = [r for r in account['rows'] if r[0][:4] == str(year)]
+    return hits[0] if len(hits) == 1 else None
+
+
+def filing(bn, row=None):
+    return '../../#charity=' + bn + (f'&period={row[0]}_{row[1]}' if row else '')
+
+
+def page(path, title, description, heading, body, built, article=True):
+    url = ROOT + path
+    kind = 'Article' if article else 'CollectionPage'
+    meta = {'@context':'https://schema.org','@type':kind,'headline':title,'url':url,
+            'description':description,'inLanguage':'en-CA',
+            'author':{'@type':'Person','name':'Jeffrey Dyer','url':'https://coolcode.ca/about/'},
+            'isPartOf':{'@type':'WebSite','name':'CoolCode.ca','url':'https://coolcode.ca/'}}
+    schema = json.dumps(meta,ensure_ascii=False).replace('<',r'\u003c')
+    return f'''<!doctype html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} · Charity Flows</title><link rel="canonical" href="{url}">
+<meta name="description" content="{esc(description)}">
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
+<meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{url}">
+<link rel="stylesheet" href="../../style.css?v=reports"><link rel="stylesheet" href="../reports.css">
+<script type="application/ld+json">{schema}</script>
+<script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
+<body><header><nav class="wrap mast"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="/">CoolCode.ca</a></nav>
+<div class="hero"><div class="wrap"><p>CHARITY FLOWS / CANADA</p><h1>{esc(heading)}</h1>
+<p>By Jeffrey Dyer · Data last updated <time data-coolcode-data-date datetime="{built}">{built}</time> UTC</p></div></div></header>
+<main class="wrap">{body}</main></body></html>'''
+
+
+def report(g, accounts, manifest, start, end):
+    name, key = g['title'], g['id']
+    local = [m for m in g['members'] if m['role']=='chapter']
+    other = [m for m in g['members'] if m['role']!='chapter']
+    def amount(m, year, field=2):
+        r = single(accounts[m['bn']],year)
+        return r[field] if r else None
+    ranked = sorted(local,key=lambda m:(amount(m,end) is None,-(amount(m,end) or 0),m['label']))
+    usable = [m for m in ranked if amount(m,end) is not None]
+    paired = [m for m in usable if amount(m,start) is not None]
+    total = sum(amount(m,end) for m in usable) if usable else None
+    title = f'{name} revenue, spending and assets, {start}–{end}'
+    desc = f'Compare {len(local)} Canadian charity accounts for {name}. See revenue, spending and assets, check which returns are missing and open individual CRA filings.'
+    query = '../?' + urlencode(dict(group=key,year=end,**{'from':start}))
+    body = [f'<article><p class="lead">{esc(g["description"])}</p>',
+            '<nav class="links">'+link('Compare years →',query,'go')+link('View map',query+'#chapter-map')+link('See individual returns','#returns')+'</nav>',
+            f'<section class="numbers"><div><small>{end} reported revenue</small><strong>{money(total)}</strong>{len(usable)} of {len(local)} selected accounts</div>']
+    if paired:
+        a,b = [sum(amount(m,y) for m in paired) for y in (start,end)]
+        delta = b-a
+        change = (f'{delta/a:+.1%}' if a>0 else money(delta))
+        body.append(f'<div><small>Change from {start} to {end}</small><strong>{change}</strong>{len(paired)} accounts with both figures</div>')
+    body.append('</section><h2>Where did revenue change?</h2>')
+    if paired:
+        up = sum(amount(m,end)>amount(m,start) for m in paired)
+        down = sum(amount(m,end)<amount(m,start) for m in paired)
+        steady = len(paired)-up-down
+        pattern = ', '.join(f'{n} {word}' for n,word in [(up,'reported an increase'),(down,'reported a decrease'),(steady,'reported the same amount')] if n)
+        body.append(f'<p>Across the same {len(paired)} accounts, reported revenue went from {money(a)} in {start} to {money(b)} in {end}. Of those accounts, {pattern}.</p>')
+        for direction, label in [(1,'increase'),(-1,'decrease')]:
+            m=max(paired,key=lambda m:direction*(amount(m,end)-amount(m,start)))
+            x,y=amount(m,start),amount(m,end)
+            if direction*(y-x)>0:
+                anchor=link(m['label'],filing(m['bn'],single(accounts[m['bn']],end)))
+                body.append(f'<p>{anchor} had the largest dollar {label}, from {money(x)} to {money(y)}. The difference was {money(abs(y-x))}.</p>')
+    else:
+        body.append('<p>No selected account has a single usable revenue figure in both years.</p>')
+    if len(usable)>=2 and total>0 and all(amount(m,end)>=0 for m in usable):
+        first=usable[0]
+        share=amount(first,end)/total
+        body.append(f'<p>In {end}, {esc(first["label"])} reported the most revenue at {money(amount(first,end))}, or {share:.1%} of the amount shown for that year.</p>')
+    # A second lens on the same accounts. Coverage is specific to the measure.
+    field = 4 if key in ('community-foundations','rasc','childrens-hospitals','u15','alzheimer','habitat') else 3
+    metric = 'assets' if field==4 else 'spending'
+    figures = sorted((m for m in local if amount(m,end,field) is not None),
+                     key=lambda m: -amount(m,end,field))
+    if figures:
+        values = [amount(m,end,field) for m in figures]
+        middle = len(values)//2
+        median = (values[middle]+values[(len(values)-1)//2])/2
+        anchor = link(figures[0]['label'],filing(figures[0]['bn'],single(accounts[figures[0]['bn']],end))+f'&measure={field}')
+        body.append(f'<h2>How does {metric} compare?</h2>' if field==3 else '<h2>How large are the reported assets?</h2>')
+        body.append(f'<p>Among the {len(figures)} accounts with a figure for {end}, the median for {metric} was {money(round(median))}. {anchor} reported the highest amount at {money(values[0])}. '
+                    +link('Compare '+metric+' across the group →',query+'&metric='+metric)+'</p>')
+        if field==4:
+            body.append('<p>Assets can include buildings, investments and restricted funds. Only part of the total may be available for current programs.</p>')
+    body.append('<p>These sums cover the selected registrations. Transfers between them can appear twice. Figures are Canadian dollars before inflation adjustments. A large change can reflect a one-time gift, a merger or a short filing period. Check the return before drawing conclusions.</p>')
+    body.append(f'<h2 id="returns">Individual returns</h2><p>Ordered by {end} revenue. Choose a figure to open its fiscal period. A dash means a figure is unavailable or several returns ended that year. Reported zeros appear as $0.</p>')
+    columns=[(start,2,'Revenue'),(end,2,'Revenue'),(end,3,'Spending'),(end,4,'Assets')]
+    body.append('<table><thead><tr><th scope="col">Registration</th>'+''.join(f'<th scope="col">{y}<br>{label}</th>' for y,_,label in columns)+'</tr></thead><tbody>')
+    peak=max([1]+[amount(m,end) or 0 for m in ranked])
+    for m in ranked:
+        bn=m['bn']
+        account=accounts[bn]
+        subtitle=' · '.join(filter(None,[account['name'],account['city'],account['province'],bn]))
+        body.append('<tr><th scope="row">'+link(m['label'],filing(bn))+'<small>'+esc(subtitle)+'</small></th>')
+        for y,field,label in columns:
+            r=single(account,y)
+            n=amount(m,y,field)
+            cell=link(money(n),filing(bn,r)+f'&measure={field}') if n is not None else '—'
+            bar=f'<i aria-hidden="true" style="width:{100*n/peak:.3f}%"></i>' if y==end and field==2 and n and n>0 else ''
+            body.append(f'<td><span>{y} {label}</span>{cell}{bar}</td>')
+        body.append('</tr>')
+    body.append('</tbody></table>')
+    if other:
+        body.append('<h2>Outside these totals</h2><ul>')
+        for m in other:
+            if m['bn']:
+                line=link(m['label'],filing(m['bn']))+' · '+link('Include the national office',query+'&national=1')
+            else:
+                line=link(m['label'],m['url'])+' · No separate match'
+            body.append('<li>'+line+('. '+esc(m['note']) if m.get('note') else '')+'</li>')
+        body.append('</ul>')
+    body.append('<h2>How the names were matched</h2><p>Each registration number appears once. The comparison follows today’s selection back through earlier filings, including years before a name or affiliation changed. Some offices share a return. An unmatched organization may still have income. The year is the calendar year when the fiscal period ended.</p>')
+    body.append('<details><summary>Check individual matches and exceptions</summary><ul>')
+    for m in local:
+        body.append('<li>'+link(m['label'],m['url'])+' · '+m['bn']+(' · '+esc(m['note']) if m.get('note') else '')+'</li>')
+    body.append('</ul></details><h3>Sources</h3><ul>')
+    for source in g['sources']:
+        body.append('<li>'+link(source['label'],source['url'])+'</li>')
+    editions=sorted({str(r[1]) for m in local for y in (start,end) if (r:=single(accounts[m['bn']],y))})
+    for y in editions:
+        body.append('<li>'+link('Canada Revenue Agency · T3010 package '+y,manifest['sources'][y])+'</li>')
+    latest=max(manifest['sources'])
+    body.append(f'</ul><p>The {latest} package can still gain returns, so this report uses {end} for the comparison. Explore other years in the interactive view. Membership reviewed December 4, 2026.</p><nav class="links">'+link('Explore this group',query,'go')+link('Browse all reports','../reports/')+link('Make a custom group','../?build=1#builder')+'</nav></article>')
+    return page('groups/'+key+'/',title,desc,name+' finances',''.join(body),manifest['built']),len(local),len(usable),total
+
+
+def write(dist, groups, accounts, manifest):
+    end=int(max(manifest['sources']))-1
+    start=end-5
+    paths=['','groups/','groups/reports/']
+    cards=[]
+    shortcuts=[]
+    for g in groups:
+        slug=g['id']
+        if slug in ('reports','custom'):
+            raise ValueError('Reserved group name')
+        path='groups/'+slug+'/'
+        paths.append(path)
+        html,count,usable,total=report(g,accounts,manifest,start,end)
+        (dist/path).mkdir(exist_ok=True)
+        (dist/path/'index.html').write_text(html)
+        cards.append(f'<article class="card"><h2>{link(g["title"],"../"+slug+"/")}</h2><p>{esc(g["description"])}</p><p><b>{money(total)}</b> in {end} revenue · {usable} of {count} accounts</p><div class="links">{link("Read report","../"+slug+"/")}{link("Compare and map","../?group="+slug)}</div></article>')
+        group_names=' '.join([g['title'],slug,*g.get('aliases',[])])
+        numbers=' '.join(m['bn'] for m in g['members'] if m['bn'])
+        aliases=' '.join([g['title'],slug,*g.get('aliases',[]),*(word for m in g['members'] for word in [m['label'],*m.get('aliases',[])])])
+        names={m['bn']:[m['label'],*m.get('aliases',[])] for m in g['members'] if m['bn']}
+        labels=esc(json.dumps(names,ensure_ascii=False,separators=(',',':')))
+        shortcuts.append(f'<a data-labels="{labels}" href="./groups/{slug}/" data-numbers="{numbers}" data-group="{esc(group_names)}" data-aliases="{esc(aliases)}">{esc(g["title"])}</a>')
+    intro='<p class="lead">Find familiar organizations behind different registered names. Each report compares the same accounts across two years and links to the filings behind the numbers.</p><nav class="links">'+link('Compare on a map','../','go')+link('Choose your own charities','../?build=1#builder')+'</nav>'
+    folder=dist/'groups/reports'
+    folder.mkdir(exist_ok=True)
+    (folder/'index.html').write_text(page(paths[2],'Canadian charity groups and chapter finances','Explore Canadian charity networks by local registration. Compare revenue, spending and assets across years with links to CRA returns.','Canadian charity groups',intro+'<div class="cards">'+''.join(cards)+'</div>',manifest['built'],False))
+    home=dist/'index.html'
+    home.write_text(home.read_text().replace('<!-- group shortcuts -->',''.join(shortcuts)))
+    root=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+    for path in paths:
+        ET.SubElement(ET.SubElement(root,'url'),'loc').text=ROOT+path
+    ET.indent(root)
+    ET.ElementTree(root).write(dist/'sitemap.xml',encoding='utf-8',xml_declaration=True)

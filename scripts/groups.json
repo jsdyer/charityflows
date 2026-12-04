@@ -243,6 +243,11 @@
         "note": "The national society publishes this registration number. Toronto Centre files separately.",
         "url": "https://www.rasc.ca/support-us"
       }
+    ],
+    "aliases": [
+      "astronomy",
+      "SRAC",
+      "Société royale d’astronomie du Canada"
     ]
   },
   {
@@ -340,6 +345,10 @@
         "note": "National account.",
         "url": "https://www.ronaldmcdonaldhouse.ca/en/find-a-program-location"
       }
+    ],
+    "aliases": [
+      "RMHC",
+      "McDonalds"
     ]
   },
   {
@@ -437,7 +446,8 @@
         "note": "National account.",
         "url": "https://foodbankscanada.ca/about-us/provincial-and-territorial-associations/"
       }
-    ]
+    ],
+    "aliases": []
   },
   {
     "id": "alzheimer",
@@ -527,6 +537,3378 @@
         "note": "National account.",
         "url": "https://alzheimer.ca/en/help-information/find-your-areas-alzheimer-society"
       }
+    ],
+    "aliases": [
+      "dementia"
+    ]
+  },
+  {
+    "id": "habitat",
+    "title": "Habitat for Humanity",
+    "description": "Compare the local affiliates in Habitat Canada’s directory. An affiliate can run several ReStores. Each row follows the charity’s whole return, including activities beyond store sales. Earlier figures can predate mergers or changes in territory.",
+    "sources": [
+      {
+        "label": "Habitat for Humanity national directory",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      }
+    ],
+    "members": [
+      {
+        "label": "Camrose",
+        "bn": "893104299RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://camrose.habitat.ca/en"
+      },
+      {
+        "label": "Chatham-Kent",
+        "bn": "856999867RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Cornwall & the Counties",
+        "bn": "895707818RR0001",
+        "role": "chapter",
+        "note": "A federal grant record connects the Cornwall operating name to Seaway Valley.",
+        "url": "https://search.open.canada.ca/grants/record/esdc-edsc%2C014-2025-2026-Q2-15003%2Ccurrent"
+      },
+      {
+        "label": "Edmonton",
+        "bn": "129443966RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://hfh.org/"
+      },
+      {
+        "label": "Greater Ottawa",
+        "bn": "140290735RR0001",
+        "role": "chapter",
+        "note": "The Greater Ottawa affiliate files as National Capital Region.",
+        "url": "https://habitatgo.com/",
+        "aliases": [
+          "Habitat Ottawa"
+        ]
+      },
+      {
+        "label": "Greater Toronto Area",
+        "bn": "133824680RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatgta.ca/",
+        "aliases": [
+          "Habitat GTA"
+        ]
+      },
+      {
+        "label": "Greater Vancouver",
+        "bn": "881983183RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatgv.ca/",
+        "aliases": [
+          "Habitat Metro Vancouver"
+        ]
+      },
+      {
+        "label": "Grey Bruce",
+        "bn": "895319945RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Guelph Wellington",
+        "bn": "861892198RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Halton-Mississauga-Dufferin",
+        "bn": "866072432RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Hamilton",
+        "bn": "138935267RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitathamilton.ca/"
+      },
+      {
+        "label": "Heartland Ontario",
+        "bn": "136473717RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitat4home.ca/"
+      },
+      {
+        "label": "Huron County",
+        "bn": "845327345RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Huronia",
+        "bn": "890092596RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Kingston Limestone Region",
+        "bn": "891522567RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatkingston.com/"
+      },
+      {
+        "label": "Lethbridge",
+        "bn": "138399035RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatforhumanitylethbridge.com/"
+      },
+      {
+        "label": "Manitoba",
+        "bn": "119301034RR0001",
+        "role": "chapter",
+        "note": "Habitat Manitoba files as Winnipeg Habitat for Humanity Inc.",
+        "url": "https://www.habitat.mb.ca/wp-content/uploads/2026/04/2025-Audited-Financial-Statement.pdf"
+      },
+      {
+        "label": "Mid-Vancouver Island",
+        "bn": "881877781RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "New Brunswick",
+        "bn": "899221915RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Newfoundland and Labrador",
+        "bn": "891304743RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatnl.ca/"
+      },
+      {
+        "label": "Niagara",
+        "bn": "899006191RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatniagara.ca/"
+      },
+      {
+        "label": "Northumberland",
+        "bn": "871696498RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatnorthumberland.ca/"
+      },
+      {
+        "label": "Northwest Territories",
+        "bn": "830803284RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://nwt.habitat.ca/en"
+      },
+      {
+        "label": "Nova Scotia",
+        "bn": "138524939RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatns.ca/"
+      },
+      {
+        "label": "Okanagan",
+        "bn": "893198176RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Ontario Gateway North",
+        "bn": "887017515RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatgatewaynorth.com/"
+      },
+      {
+        "label": "Peterborough & Kawartha Region",
+        "bn": "857724447RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatpeterborough.ca/"
+      },
+      {
+        "label": "Prince Edward Island",
+        "bn": "892389339RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Prince Edward-Hastings",
+        "bn": "892805169RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatpeh.org/"
+      },
+      {
+        "label": "Québec",
+        "bn": "870773868RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://quebec.habitat.ca/fr"
+      },
+      {
+        "label": "Red Deer",
+        "bn": "892511163RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatreddeer.ca/"
+      },
+      {
+        "label": "Sarnia/Lambton",
+        "bn": "139361638RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Saskatchewan",
+        "bn": "891927030RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatsaskatchewan.ca/"
+      },
+      {
+        "label": "Sault Ste. Marie & Area",
+        "bn": "865217756RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatsault.ca/"
+      },
+      {
+        "label": "Southeast BC",
+        "bn": "884886425RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://southeastbc.habitat.ca/en"
+      },
+      {
+        "label": "Southern Alberta",
+        "bn": "135820496RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Sunshine Coast",
+        "bn": "863787370RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitatsc.ca/"
+      },
+      {
+        "label": "Thousand Islands",
+        "bn": "884342825RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Thunder Bay",
+        "bn": "139262182RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitattbay.com/"
+      },
+      {
+        "label": "Vancouver Island North",
+        "bn": "865088140RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vin.habitat.ca/en"
+      },
+      {
+        "label": "Victoria",
+        "bn": "890604135RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatvictoria.com/"
+      },
+      {
+        "label": "Waterloo Region",
+        "bn": "133293928RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatwr.ca/site/home"
+      },
+      {
+        "label": "Windsor-Essex",
+        "bn": "138819479RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.habitatwindsor.org/"
+      },
+      {
+        "label": "Yukon",
+        "bn": "871142907RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      },
+      {
+        "label": "Habitat for Humanity national office",
+        "bn": "118950120RR0001",
+        "role": "national",
+        "note": "",
+        "url": "https://habitat.ca/en/how-we-help/affordable-homeownership-program/find-a-habitat-near-you"
+      }
+    ],
+    "aliases": [
+      "ReStore"
+    ]
+  },
+  {
+    "id": "ymca",
+    "title": "YMCA Canada",
+    "description": "Compare the 37 associations listed by YMCA Canada, including the joint YMCA-YWCA associations in Winnipeg and on Vancouver Island. One association can operate several facilities. Separate fundraising foundations and predecessor registrations are outside this comparison.",
+    "sources": [
+      {
+        "label": "YMCA Canada national directory",
+        "url": "https://ymca.ca/en/locations"
+      }
+    ],
+    "members": [
+      {
+        "label": "The YMCAs of Quebec",
+        "bn": "119307031RR0001",
+        "role": "chapter",
+        "note": "The website also gives the separate foundation number 119001790RR0001. The comparison follows the operating association.",
+        "url": "https://www.ymcaquebec.org/fr"
+      },
+      {
+        "label": "YMCA BC",
+        "bn": "803976075RR0001",
+        "role": "chapter",
+        "note": "Earlier figures predate the formation of YMCA BC and cover a smaller territory.",
+        "url": "https://www.ymcabc.ca",
+        "aliases": [
+          "YMCA Greater Vancouver"
+        ]
+      },
+      {
+        "label": "YMCA Calgary",
+        "bn": "118824168RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcacalgary.org/"
+      },
+      {
+        "label": "YMCA Northumberland",
+        "bn": "119307171RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Brandon",
+        "bn": "119307106RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymcabrandon.ca/"
+      },
+      {
+        "label": "YMCA of Cape Breton",
+        "bn": "107434201RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Central East Ontario",
+        "bn": "119091882RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Cumberland",
+        "bn": "119307007RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcaofcumberland.com/"
+      },
+      {
+        "label": "YMCA of Eastern Ontario",
+        "bn": "108225418RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://eo.ymca.ca/"
+      },
+      {
+        "label": "YMCA of Exploits Valley",
+        "bn": "107357048RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://exploitsvalleyymca.ca/"
+      },
+      {
+        "label": "YMCA of Fredericton",
+        "bn": "118931351RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://fredericton.ymca.ca/"
+      },
+      {
+        "label": "YMCA of Greater Halifax/Dartmouth",
+        "bn": "136560760RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymcahfx.ca/"
+      },
+      {
+        "label": "YMCA of Greater Moncton",
+        "bn": "119235877RR0001",
+        "role": "chapter",
+        "note": "Search for Greater Moncton Y.M.C.A. Inc. in the filings.",
+        "url": "https://moncton.ymca.ca/"
+      },
+      {
+        "label": "YMCA of Greater Toronto",
+        "bn": "119307080RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcagta.org/"
+      },
+      {
+        "label": "YMCA of Hamilton/Burlington/Brantford",
+        "bn": "108083825RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcahbb.ca/"
+      },
+      {
+        "label": "YMCA of Lethbridge",
+        "bn": "119242030RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Newfoundland & Labrador",
+        "bn": "108225533RR0001",
+        "role": "chapter",
+        "note": "CRA lists the Northeast Avalon name. Exploits Valley and Western Newfoundland have separate registrations in the directory.",
+        "url": "https://ymca.ca/en/locations",
+        "aliases": [
+          "YMCA St. John’s"
+        ]
+      },
+      {
+        "label": "YMCA of Niagara",
+        "bn": "119307064RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Northeastern Ontario",
+        "bn": "108227570RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymcaneo.ca/"
+      },
+      {
+        "label": "YMCA of Northern Alberta",
+        "bn": "119307122RR0001",
+        "role": "chapter",
+        "note": "The Edmonton registration serves Northern Alberta.",
+        "url": "https://ymcanab.ca/"
+      },
+      {
+        "label": "YMCA of Oakville",
+        "bn": "119064400RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Owen Sound Grey Bruce",
+        "bn": "119074995RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymcaowensound.on.ca/"
+      },
+      {
+        "label": "YMCA of Pictou County",
+        "bn": "119093011RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://pcymca.ca/"
+      },
+      {
+        "label": "YMCA of Regina",
+        "bn": "119307155RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://regina.ymca.ca/"
+      },
+      {
+        "label": "YMCA of Saskatoon",
+        "bn": "889538443RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymcasaskatoon.org/"
+      },
+      {
+        "label": "YMCA of Sault Ste. Marie",
+        "bn": "121935274RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ssmymca.ca/"
+      },
+      {
+        "label": "YMCA of Simcoe/Muskoka",
+        "bn": "119215119RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Southeastern Alberta",
+        "bn": "107687857RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA of Southern Interior BC",
+        "bn": "119240224RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcasibc.ca/"
+      },
+      {
+        "label": "YMCA of Southwest Nova Scotia",
+        "bn": "123648594RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymcasouthwestns.ca/"
+      },
+      {
+        "label": "YMCA of Southwestern New Brunswick",
+        "bn": "119253086RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://swnb.ymca.ca/"
+      },
+      {
+        "label": "YMCA of Southwestern Ontario",
+        "bn": "107641649RR0002",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcaswo.ca/"
+      },
+      {
+        "label": "YMCA of the National Capital Region",
+        "bn": "119072072RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcaottawa.ca/"
+      },
+      {
+        "label": "YMCA of Three Rivers",
+        "bn": "119307098RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.ymcathreerivers.ca/"
+      },
+      {
+        "label": "YMCA of Western NL",
+        "bn": "107497323RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA-YWCA of Vancouver Island",
+        "bn": "108225566RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://vancouverislandy.com/"
+      },
+      {
+        "label": "YMCA-YWCA of Winnipeg",
+        "bn": "119263093RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      },
+      {
+        "label": "YMCA Canada national office",
+        "bn": "119246460RR0001",
+        "role": "national",
+        "note": "",
+        "url": "https://ymca.ca/en/locations"
+      }
+    ],
+    "aliases": [
+      "YWCA"
+    ]
+  },
+  {
+    "id": "united-way",
+    "title": "United Way Centraide",
+    "description": "Compare regional registrations linked to the Canadian directory. Some offices share a return. Mergers can move revenue between accounts, so a jump can reflect a larger territory. The selection follows the listed registrations through time and omits many former local accounts.",
+    "sources": [
+      {
+        "label": "United Way Centraide national directory",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "Seven local United Ways join United Way Maritimes",
+        "url": "https://www.unitedwaymaritimes.ca/about-us/news/united-way-maritimes-brings-together-seven-united-ways/"
+      },
+      {
+        "label": "Centraide regional offices in central and western Québec",
+        "url": "https://centraide-rcoq.ca/"
+      },
+      {
+        "label": "Centraide Côte-Nord",
+        "url": "https://centraidecn.ca/"
+      }
+    ],
+    "members": [
+      {
+        "label": "Centraide Côte-Nord (Haute-Côte-Nord / Manicouagan)",
+        "bn": "140707217RR0001",
+        "role": "chapter",
+        "note": "Côte-Nord now presents the two territories together. This comparison retains the separate Duplessis and Haute-Côte-Nord / Manicouagan filings available through 2025.",
+        "url": "https://centraidecn.ca/"
+      },
+      {
+        "label": "Centraide des régions du Centre-Ouest du Québec",
+        "bn": "118842426RR0001",
+        "role": "chapter",
+        "note": "Six regions in the directory share this organization. Their individual offices are counted together.",
+        "url": "https://centraide-rcoq.ca/",
+        "aliases": [
+          "Centraide Abitibi-Témiscamingue et Nord-du-Québec",
+          "Centraide Centre-du-Québec",
+          "Centraide Hautes-Laurentides",
+          "Centraide Lanaudière",
+          "Centraide Mauricie",
+          "Centraide Sud-Ouest du Québec"
+        ]
+      },
+      {
+        "label": "Centraide Duplessis",
+        "bn": "130387277RR0001",
+        "role": "chapter",
+        "note": "Côte-Nord now presents the two territories together. This comparison retains the separate Duplessis and Haute-Côte-Nord / Manicouagan filings available through 2025.",
+        "url": "https://centraidecn.ca/"
+      },
+      {
+        "label": "Centraide Estrie",
+        "bn": "118842467RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.centraideestrie.com/"
+      },
+      {
+        "label": "Centraide Gaspésie Îles-de-la-Madeleine",
+        "bn": "119459097RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.centraidegim.com/"
+      },
+      {
+        "label": "Centraide Grand Montréal",
+        "bn": "118842517RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "Centraide Laurentides",
+        "bn": "106885270RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.centraidelaurentides.org/"
+      },
+      {
+        "label": "Centraide Outaouais",
+        "bn": "118842459RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://centraideoutaouais.com/"
+      },
+      {
+        "label": "Centraide Québec, Chaudière-Appalaches et Bas-Saint-Laurent",
+        "bn": "132286808RR0001",
+        "role": "chapter",
+        "note": "The national directory lists Bas-Saint-Laurent separately. The CRA registration covers the combined organization.",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/",
+        "aliases": [
+          "Centraide Bas-Saint-Laurent",
+          "Centraide Québec et Chaudière-Appalaches"
+        ]
+      },
+      {
+        "label": "Centraide Richelieu-Yamaska",
+        "bn": "130628936RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.centraidery.org/"
+      },
+      {
+        "label": "Centraide Saguenay-Lac-St-Jean",
+        "bn": "106885312RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Alberta Capital Region",
+        "bn": "119260487RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Alberta Northwest",
+        "bn": "131791790RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayabnw.org/"
+      },
+      {
+        "label": "United Way Brandon & District",
+        "bn": "118816644RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.brandonuw.ca"
+      },
+      {
+        "label": "United Way British Columbia",
+        "bn": "108160185RR0001",
+        "role": "chapter",
+        "note": "Earlier figures cover a narrower territory. Several former local registrations in BC are outside this selection.",
+        "url": "https://uwbc.ca/",
+        "aliases": [
+          "United Way Lower Mainland",
+          "United Way Vancouver"
+        ]
+      },
+      {
+        "label": "United Way Bruce Grey",
+        "bn": "898768627RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayofbrucegrey.com/"
+      },
+      {
+        "label": "United Way Calgary and Area",
+        "bn": "130229750RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://calgaryunitedway.org"
+      },
+      {
+        "label": "United Way Cape Breton",
+        "bn": "108160086RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedwaycapebreton.com/"
+      },
+      {
+        "label": "United Way Centraide Greater Moncton and Southeastern New Brunswick Region",
+        "bn": "119278455RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Centraide North East Ontario / Nord-est de l'Ontario",
+        "bn": "108160037RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Centraide Stormont, Dundas & Glengarry",
+        "bn": "130557598RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwaysdg.com/"
+      },
+      {
+        "label": "United Way Centraide Windsor-Essex Chatham-Kent",
+        "bn": "108160334RR0001",
+        "role": "chapter",
+        "note": "The comparison follows the Windsor-Essex registration. It excludes the former separate Chatham-Kent account.",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Central Alberta",
+        "bn": "119278364RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Durham Region",
+        "bn": "119278323RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwaydr.com/"
+      },
+      {
+        "label": "United Way East Ontario",
+        "bn": "108160250RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedwayeo.ca/"
+      },
+      {
+        "label": "United Way Elgin Middlesex",
+        "bn": "119260503RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayem.ca/"
+      },
+      {
+        "label": "United Way Estevan",
+        "bn": "119278182RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayestevan.com/"
+      },
+      {
+        "label": "United Way Fort McMurray and Wood Buffalo",
+        "bn": "119260495RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Golden Horseshoe",
+        "bn": "107462988RR0001",
+        "role": "chapter",
+        "note": "Earlier figures cover a narrower territory. The separate Niagara registration is outside this selection.",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/",
+        "aliases": [
+          "Niagara regional successor",
+          "United Way Halton and Hamilton"
+        ]
+      },
+      {
+        "label": "United Way Greater Toronto",
+        "bn": "119278216RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedwaygt.org/"
+      },
+      {
+        "label": "United Way Guelph Wellington Dufferin",
+        "bn": "107457053RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayguelph.com/"
+      },
+      {
+        "label": "United Way Haliburton Kawartha Lakes",
+        "bn": "105454508RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://hkl.unitedway.ca/"
+      },
+      {
+        "label": "United Way Hastings & Prince Edward",
+        "bn": "131921652RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayhpe.ca/"
+      },
+      {
+        "label": "United Way Kingston, Frontenac, Lennox and Addington",
+        "bn": "125978270RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Leeds & Grenville",
+        "bn": "119278273RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Lethbridge & South Western Alberta",
+        "bn": "131582355RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://lethbridgeunitedway.ca/"
+      },
+      {
+        "label": "United Way Maritimes",
+        "bn": "119278232RR0001",
+        "role": "chapter",
+        "note": "Seven United Ways joined in 2024. Earlier years on this registration mainly describe Halifax. The comparison omits separate predecessor accounts and the RR0002 return.",
+        "url": "https://www.unitedwaymaritimes.ca/about-us/news/united-way-maritimes-brings-together-seven-united-ways/",
+        "aliases": [
+          "United Way Halifax",
+          "United Way Central New Brunswick",
+          "United Way Saint John, Kings and Charlotte",
+          "United Way Colchester County",
+          "United Way Lunenburg County",
+          "United Way Pictou County",
+          "United Way Prince Edward Island",
+          "United Way PEI"
+        ]
+      },
+      {
+        "label": "United Way Newfoundland & Labrador",
+        "bn": "853328672RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedwaynl.ca/"
+      },
+      {
+        "label": "United Way Northumberland",
+        "bn": "107785339RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://mynuw.org/"
+      },
+      {
+        "label": "United Way Northwest Territories",
+        "bn": "890068547RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://nwt.unitedway.ca/"
+      },
+      {
+        "label": "United Way Oxford",
+        "bn": "119303642RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayoxford.ca/"
+      },
+      {
+        "label": "United Way Pembina Valley",
+        "bn": "119278307RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedwaypembinavalley.ca/"
+      },
+      {
+        "label": "United Way Perth-Huron",
+        "bn": "119278414RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://perthhuron.unitedway.ca/"
+      },
+      {
+        "label": "United Way Peterborough & District",
+        "bn": "105454482RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.uwpeterborough.ca/"
+      },
+      {
+        "label": "United Way Regina",
+        "bn": "119278372RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwayregina.ca/"
+      },
+      {
+        "label": "United Way Sarnia-Lambton",
+        "bn": "119278380RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Saskatoon & Area",
+        "bn": "119276509RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwaysaskatoon.ca/"
+      },
+      {
+        "label": "United Way Sault Ste. Marie & Algoma District",
+        "bn": "108160300RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Simcoe Muskoka",
+        "bn": "118799485RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://uwsimcoemuskoka.ca/"
+      },
+      {
+        "label": "United Way South Eastern Alberta",
+        "bn": "119278299RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Thunder Bay",
+        "bn": "129820387RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Waterloo Region Communities",
+        "bn": "119278133RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      },
+      {
+        "label": "United Way Winnipeg",
+        "bn": "119278513RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://unitedwaywinnipeg.ca/"
+      },
+      {
+        "label": "United Way Centraide national office",
+        "bn": "119278141RR0001",
+        "role": "national",
+        "note": "",
+        "url": "https://www.unitedway.ca/find-a-local-united-way-centraide/"
+      }
+    ],
+    "aliases": [
+      "United Ways"
+    ]
+  },
+  {
+    "id": "childrens-hospitals",
+    "title": "Children’s hospital foundations",
+    "description": "Compare the charities behind SickKids, the IWK and other children’s hospitals. These returns cover each foundation’s work, which can include research and other sites. McMaster shares a wider hospital foundation, so its figures stay out of the totals.",
+    "sources": [
+      {
+        "label": "Canada’s Children’s Hospital Foundations member directory",
+        "url": "https://childrenshospitals.ca/member-foundations/"
+      },
+      {
+        "label": "Hamilton Health Sciences Foundation tax receipts",
+        "url": "https://hamiltonhealth.ca/tax-policy/"
+      }
+    ],
+    "members": [
+      {
+        "label": "BC Children’s Hospital",
+        "bn": "118852433RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.bcchf.ca/"
+      },
+      {
+        "label": "Alberta Children’s Hospital",
+        "bn": "130373244RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://childrenshospital.ab.ca/"
+      },
+      {
+        "label": "Stollery Children’s Hospital",
+        "bn": "122073158RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.stollerykids.com/"
+      },
+      {
+        "label": "Jim Pattison Children’s Hospital",
+        "bn": "135309342RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://pattisonchildrens.ca/"
+      },
+      {
+        "label": "Children’s Hospital Foundation of Manitoba",
+        "bn": "118852490RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://goodbear.ca/"
+      },
+      {
+        "label": "CHEO",
+        "bn": "118852474RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cheofoundation.com/",
+        "aliases": [
+          "Children’s Hospital of Eastern Ontario"
+        ]
+      },
+      {
+        "label": "Children’s Health Foundation, London",
+        "bn": "118852482RR0001",
+        "role": "chapter",
+        "note": "The foundation supports children’s health care and research across more than one institution.",
+        "url": "https://childhealth.ca/"
+      },
+      {
+        "label": "McMaster Children’s Hospital",
+        "bn": null,
+        "role": "unmatched",
+        "note": "Hamilton Health Sciences Foundation (131159543RR0001) also supports other hospitals. Search that number to see its full return separately.",
+        "url": "https://hamiltonhealth.ca/tax-policy/"
+      },
+      {
+        "label": "SickKids",
+        "bn": "108084419RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.sickkidsfoundation.com/",
+        "aliases": [
+          "Hospital for Sick Children"
+        ]
+      },
+      {
+        "label": "Montréal Children’s Hospital",
+        "bn": "118921543RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://fondationduchildren.com/"
+      },
+      {
+        "label": "Fondation CHU Sainte-Justine",
+        "bn": "118921667RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.fondationstejustine.org/"
+      },
+      {
+        "label": "IWK Foundation",
+        "bn": "867558090RR0001",
+        "role": "chapter",
+        "note": "The IWK also provides care for women and families in the Maritimes.",
+        "url": "https://iwkfoundation.org/"
+      },
+      {
+        "label": "Janeway Children’s Hospital",
+        "bn": "119239127RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://janewayfoundation.nf.ca/"
+      }
+    ],
+    "aliases": [
+      "CCHF",
+      "children’s hospitals",
+      "pediatric hospitals",
+      "paediatric hospitals",
+      "Canada’s Children’s Hospital Foundations"
+    ]
+  },
+  {
+    "id": "humane-canada",
+    "title": "Humane societies and SPCAs",
+    "description": "Compare members in Humane Canada’s provincial and territorial directory. A province-wide SPCA can file once for many shelters, while a city humane society can file on its own. The list includes rescue and advocacy groups and excludes the separate associate directory. Dawson appears twice in the directory and counts once here.",
+    "sources": [
+      {
+        "label": "Humane Canada member directory by province and territory",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Humane Canada national organization",
+        "url": "https://humanecanada.ca/"
+      }
+    ],
+    "members": [
+      {
+        "label": "Alberta Animal Rescue Crew Society",
+        "bn": "807188479RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates",
+        "aliases": [
+          "AARCS"
+        ]
+      },
+      {
+        "label": "Calgary Humane Society",
+        "bn": "118823632RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Central Alberta Humane Society",
+        "bn": "129867826RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Cochrane and Area Humane Society",
+        "bn": "898488226RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Edmonton Humane Society",
+        "bn": "119231066RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Fort McMurray SPCA",
+        "bn": "893333575RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Medicine Hat SPCA",
+        "bn": "898298252RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "BC SPCA",
+        "bn": "118819036RR0001",
+        "role": "chapter",
+        "note": "One return covers multiple branches.",
+        "url": "https://spca.bc.ca/",
+        "aliases": [
+          "British Columbia SPCA"
+        ]
+      },
+      {
+        "label": "Vancouver Humane Society",
+        "bn": "889713178RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Victoria Humane Society",
+        "bn": "847143179RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Winnipeg Humane Society",
+        "bn": "119647907RR0002",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Charlotte County SPCA",
+        "bn": "881802029RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Fredericton SPCA",
+        "bn": "837557479RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Miramichi SPCA",
+        "bn": "858187552RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "New Brunswick SPCA",
+        "bn": "888525268RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Oromocto and Area SPCA",
+        "bn": "119070282RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Burin Peninsula SPCA",
+        "bn": "874548779RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Exploits Valley SPCA",
+        "bn": "892395989RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Gander and Area SPCA",
+        "bn": "887860500RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Happy Valley–Goose Bay SPCA",
+        "bn": "838619328RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Southwest Coast SPCA",
+        "bn": "832750392RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "SPCA St. John’s",
+        "bn": "899365084RR0001",
+        "role": "chapter",
+        "note": "The registered name refers to Newfoundland and Labrador.",
+        "url": "https://spcastjohns.org/kennel-program/"
+      },
+      {
+        "label": "Nova Scotia SPCA",
+        "bn": "134704741RR0001",
+        "role": "chapter",
+        "note": "One return covers multiple branches.",
+        "url": "https://www.novascotiaspca.ca/"
+      },
+      {
+        "label": "Northwest Territories SPCA",
+        "bn": "886100791RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Alliston and District Humane Society",
+        "bn": "135298081RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Animal Shelter Professionals of Ontario",
+        "bn": null,
+        "role": "unmatched",
+        "note": "No separate T3010 account confirmed for this professional association.",
+        "url": "https://www.aspo.ca/"
+      },
+      {
+        "label": "Burlington Humane Society",
+        "bn": "119254498RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Canadian Association for Humane Trapping",
+        "bn": "118829043RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Georgian Triangle Humane Society",
+        "bn": "868004185RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Guelph Humane Society",
+        "bn": "119236305RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Hamilton/Burlington SPCA",
+        "bn": "119236750RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Humane Society Hastings Prince Edward",
+        "bn": "898381439RR0001",
+        "role": "chapter",
+        "note": "Filed under Quinte Humane Society.",
+        "url": "https://www.humanesocietyhpe.ca/our-team"
+      },
+      {
+        "label": "Humane Society London and Middlesex",
+        "bn": "119023869RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Humane Society of Greater Niagara",
+        "bn": "130115397RR0001",
+        "role": "chapter",
+        "note": "Filed under Lincoln County Humane Society.",
+        "url": "https://www.hsgn.ca/about-us"
+      },
+      {
+        "label": "Humane Society of Kawartha Lakes",
+        "bn": "886464239RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Humane Society of Oakville, Milton and Halton",
+        "bn": "119064350RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Humane Society of Kitchener Waterloo and Stratford Perth",
+        "bn": "118983550RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Northumberland Humane Society",
+        "bn": "870609443RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Ontario SPCA and Humane Society",
+        "bn": "889691044RR0002",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Ottawa Humane Society",
+        "bn": "123264715RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Peterborough Humane Society",
+        "bn": "119251056RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Sault Ste. Marie and District SPCA",
+        "bn": "119141703RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Toronto Humane Society",
+        "bn": "119259513RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Windsor/Essex County Humane Society",
+        "bn": "118902055RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Prince Edward Island Humane Society",
+        "bn": "119103133RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates",
+        "aliases": [
+          "PEI SPCA"
+        ]
+      },
+      {
+        "label": "Animatch",
+        "bn": "890621923RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "SPA de l’Estrie",
+        "bn": "119154086RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://spaestrie.qc.ca/donner/faire-un-don/"
+      },
+      {
+        "label": "SPCA de l’Outaouais",
+        "bn": "119008043RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "SPCA de Montréal",
+        "bn": "119219954RR0001",
+        "role": "chapter",
+        "note": "This is the operating charity. The separate Montréal SPCA foundation is outside the comparison.",
+        "url": "https://www.spca.com/donnez/",
+        "aliases": [
+          "Montreal SPCA"
+        ]
+      },
+      {
+        "label": "Moose Jaw Humane Society",
+        "bn": "132063330RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Regina Cat Rescue",
+        "bn": "899625990RR0001",
+        "role": "chapter",
+        "note": "Filed under People for Animals of Saskatchewan.",
+        "url": "https://www.reginacatrescue.com/contact"
+      },
+      {
+        "label": "Regina Humane Society",
+        "bn": "119114064RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Saskatchewan SPCA",
+        "bn": "119140440RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Saskatoon SPCA",
+        "bn": "119141331RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Humane Society Dawson",
+        "bn": "874876626RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://humanecanada.ca/en/members-and-associates"
+      },
+      {
+        "label": "Humane Canada",
+        "bn": "118830884RR0001",
+        "role": "national",
+        "note": "Filed under Canadian Federation of Humane Societies.",
+        "url": "https://humanecanada.ca/"
+      }
+    ],
+    "aliases": [
+      "Humane Canada",
+      "SPCA",
+      "animal shelters",
+      "animal welfare"
+    ]
+  },
+  {
+    "id": "cmha",
+    "title": "Canadian Mental Health Association (CMHA)",
+    "description": "Compare the 11 provincial and territorial divisions, with the national office available separately. Some divisions deliver local services themselves. Separately registered branches are outside this comparison, so the figures cannot tell you total mental health spending in a province.",
+    "sources": [
+      {
+        "label": "CMHA division and branch directory",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "How the CMHA federation works",
+        "url": "https://cmha.ca/who-we-are/the-cmha-federation/"
+      },
+      {
+        "label": "CMHA Across Manitoba",
+        "url": "https://www.cmhaacrossmb.ca/"
+      }
+    ],
+    "members": [
+      {
+        "label": "CMHA British Columbia",
+        "bn": "888441995RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA Alberta",
+        "bn": "106863491RR0001",
+        "role": "chapter",
+        "note": "The current return also covers the Centre for Suicide Prevention. Earlier years follow this same registration.",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA Saskatchewan",
+        "bn": "106864044RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA Across Manitoba",
+        "bn": "131801714RR0001",
+        "role": "chapter",
+        "note": "Earlier years follow this registration through changes in the Manitoba and Winnipeg organization. The former Manitoba Division account (130579188RR0001) is separate.",
+        "url": "https://www.cmhaacrossmb.ca/"
+      },
+      {
+        "label": "CMHA Ontario",
+        "bn": "106863665RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "ACSM Québec",
+        "bn": "722423712RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/",
+        "aliases": [
+          "CMHA Quebec",
+          "Association canadienne pour la santé mentale"
+        ]
+      },
+      {
+        "label": "CMHA New Brunswick",
+        "bn": "884414582RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA Nova Scotia",
+        "bn": "133465609RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA Prince Edward Island",
+        "bn": "106863590RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA Newfoundland and Labrador",
+        "bn": "106863780RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA Yukon",
+        "bn": "872075940RR0002",
+        "role": "chapter",
+        "note": "",
+        "url": "https://cmha.ca/find-help/find-cmha-in-your-area/"
+      },
+      {
+        "label": "CMHA national office",
+        "bn": "106863657RR0001",
+        "role": "national",
+        "note": "",
+        "url": "https://cmha.ca/"
+      }
+    ],
+    "aliases": [
+      "ACSM",
+      "Association canadienne pour la santé mentale",
+      "CMHA divisions"
+    ]
+  },
+  {
+    "id": "community-foundations",
+    "title": "Community foundations",
+    "description": "Community foundations pool gifts, invest funds and support local projects. Compare their assets alongside annual revenue and spending. This selection follows the 204 entries in the Community Foundations of Canada map when reviewed. The wider network can change, and a filing address may serve many communities.",
+    "sources": [
+      {
+        "label": "Community Foundations of Canada network map",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Registration numbers in the network map data",
+        "url": "https://services1.arcgis.com/pPu4hg8VDRhMJis2/arcgis/rest/services/networkmap_march2024/FeatureServer/0"
+      },
+      {
+        "label": "La Fondation Fransaskoise donation form with registration number (PDF)",
+        "url": "https://fondationfransaskoise.ca/uploads/images/PDFs/Trucs/Formulaire_generique_dons_F.pdf"
+      },
+      {
+        "label": "Corporations Canada record for Foundation for Black Communities",
+        "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=13236064&lang=eng"
+      }
+    ],
+    "members": [
+      {
+        "label": "Abbotsford Community Foundation",
+        "bn": "888499241RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Airdrie And District Community Foundation",
+        "bn": "844555789RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Alberni Valley Community Foundation",
+        "bn": "892601246RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Algoma Community Foundation",
+        "bn": "751516931RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Altona Community Foundation",
+        "bn": "892167677RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Annaumakkaijiit Community Foundation",
+        "bn": "722555331RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Aylmer Area Community Foundation",
+        "bn": "894150259RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "B.C. Interior Community Foundation",
+        "bn": "118977107RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Banff Canmore Foundation",
+        "bn": "874819410RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Barrie Community Foundation",
+        "bn": "844126276RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Battlefords And District Community Foundation",
+        "bn": "827628272RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Beautiful Plains Community Foundation",
+        "bn": "894809730RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Big Grass Community Foundation",
+        "bn": "854708476RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Birtle And District Foundation",
+        "bn": "818691875RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Boissevain And Morton Foundation",
+        "bn": "119216737RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Bowen Island Community Foundation",
+        "bn": "883618514RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Brampton And Caledon Community Foundation",
+        "bn": "861989465RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Brandon Area Community Foundation",
+        "bn": "896594884RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Brant Community Foundation",
+        "bn": "883564494RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Brockville and Area Community Foundation",
+        "bn": "889092284RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Brokenhead River Community Foundation",
+        "bn": "869509240RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Bulkley Valley Community Foundation",
+        "bn": "132091125RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Burlington Community Foundation",
+        "bn": "857812739RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Campbell River Community Foundation",
+        "bn": "870435161RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Carberry And Area Community Foundation",
+        "bn": "887096089RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Carleton North Community Foundation",
+        "bn": "837514223RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Carman Area Foundation",
+        "bn": "868184193RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Cartwright And Area Foundation",
+        "bn": "890669187RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Central Okanagan Foundation",
+        "bn": "118843481RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Centre Wellington Community Foundation",
+        "bn": "859545295RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Chatham Kent Community Foundation",
+        "bn": "132004177RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Clayoquot Biosphere Trust",
+        "bn": "870641727RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Clearwater Community Foundation",
+        "bn": "740518691RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Coldwell Community Foundation",
+        "bn": "862823374RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Columbia Valley Community Foundation",
+        "bn": "882618713RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation For Kingston & Area",
+        "bn": "891432395RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation Grey Bruce",
+        "bn": "141036228RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Campbellford-Seymour and Northumberland",
+        "bn": "898077912RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Central Alberta",
+        "bn": "891953143RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Greater Peterborough",
+        "bn": "876232315RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Halton North",
+        "bn": "861971257RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Kawartha Lakes",
+        "bn": "734092091RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Lennox and Addington",
+        "bn": "891521742RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Newfoundland And Labrador",
+        "bn": "853376531RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Nova Scotia",
+        "bn": "870389368RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Orillia And Area",
+        "bn": "868038951RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Prince Edward Island",
+        "bn": "890011190RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Southeastern Alberta",
+        "bn": "136030285RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of Swan Valley",
+        "bn": "867169708RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of the Kootenay Rockies",
+        "bn": "888751609RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of the North Okanagan",
+        "bn": "893197376RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundation of the South Okanagan | Similkameen",
+        "bn": "140150509RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Comox Valley Community Foundation",
+        "bn": "894354398RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Coquitlam Foundation",
+        "bn": "890762347RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Cortes Island Community Foundation",
+        "bn": "781957113RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Creston Valley Community Foundation",
+        "bn": "867050528RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Cypress River & Area Foundation",
+        "bn": "871715009RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Dauphin & District Community Foundation",
+        "bn": "898081757RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Deep River And District Community Foundation",
+        "bn": "862079258RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Delta Community Foundation",
+        "bn": "118884139RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Drayton Valley Community Foundation",
+        "bn": "891648040RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Dufferin Community Foundation",
+        "bn": "780219911RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Durham Community Foundation",
+        "bn": "898797931RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Edmonton Community Foundation",
+        "bn": "122437072RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Eenou-Eeyou Community Foundation",
+        "bn": "869042549RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Elgin-St. Thomas Community Foundation",
+        "bn": "865337109RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Elkhorn & Area Foundation",
+        "bn": "897951190RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Family & Friends Community Foundation",
+        "bn": "880167002RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation communautaire Bas-Saint-Laurent Gaspésie-Les Îles",
+        "bn": "881372726RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation Communautaire De L'Estrie",
+        "bn": "861419083RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation communautaire de la Péninsule acadienne",
+        "bn": "885446518RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation Communautaire du Saguenay-Lac-Saint-Jean",
+        "bn": "834782286RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation Communautaire du Saint-Maurice",
+        "bn": "870718780RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation Communautaire du Temiskaming",
+        "bn": "891450785RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation du Grand Montréal / Foundation of Greater Montreal",
+        "bn": "881979124RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation franco-albertaine",
+        "bn": "896912755RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation franco-ontarienne",
+        "bn": "107391724RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation Philanthropie Outaouais",
+        "bn": "765790944RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fondation Québec Philanthrope",
+        "bn": "132644006RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Forest Community Foundation",
+        "bn": "865366728RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Foundation for Black Communities (FFBC)",
+        "bn": null,
+        "role": "unmatched",
+        "note": "The map supplies no registration number. A similarly named corporation, For Black Communities, has a different federal corporation number and is excluded.",
+        "url": "https://www.forblackcommunities.org/"
+      },
+      {
+        "label": "Francofonds",
+        "bn": "118930502RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fredericton Community Foundation",
+        "bn": "118931203RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Fundy Community Foundation",
+        "bn": "893162438RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Glenboro Area Foundation",
+        "bn": "120653670RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Golden & District Community Foundation",
+        "bn": "881234116RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Grandview & District Community Foundation",
+        "bn": "872803598RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Greater Saint John Community Foundation",
+        "bn": "119257756RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Guelph Community Foundation",
+        "bn": "867278350RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Haida Gwaii Foundation",
+        "bn": "837319326RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Hamilton Community Foundation",
+        "bn": "130527427RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Hamiota Community Foundation",
+        "bn": "870786142RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Headingley Community Foundation",
+        "bn": "804891968RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Holland & Area Community Foundation",
+        "bn": "856514161RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Huronia Community Foundation / Fondation communautaire de la Huronie",
+        "bn": "890875727RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Icelandic River Community Foundation",
+        "bn": "834178428RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Innisfil Community Foundation",
+        "bn": "734400518RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Interlake Community Foundation",
+        "bn": "892930165RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Kenora & Lake Of The Woods Regional Community Foundation",
+        "bn": "872794904RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Killarney Foundation",
+        "bn": "119240463RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Kimberley & District Community Foundation",
+        "bn": "874671910RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Kitimat Community Foundation",
+        "bn": "118784750RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Kw'umut Lelum Foundation",
+        "bn": "709816276RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "La Fondation Fransaskoise",
+        "bn": "889360772RR0001",
+        "role": "chapter",
+        "note": "The foundation’s donation form supplies the registration number missing from the network map.",
+        "url": "https://fondationfransaskoise.ca/"
+      },
+      {
+        "label": "Lac Du Bonnet & District Charitable Foundation",
+        "bn": "823854559RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Le Roi Community Foundation",
+        "bn": "846714475RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Living Legacy Community Foundation",
+        "bn": "119129872RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "London Community Foundation",
+        "bn": "107641953RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Maple Ridge Community Foundation",
+        "bn": "119244051RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Miami And Area Foundation",
+        "bn": "836228296RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Minnedosa & District Foundation",
+        "bn": "119041788RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Mission Community Foundation",
+        "bn": "119042810RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Mississauga Foundation",
+        "bn": "892395112RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Morden Area Foundation",
+        "bn": "139636914RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Morris Area Foundation",
+        "bn": "880296413RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Muskoka Community Foundation",
+        "bn": "840597751RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Nakusp And Area Community Foundation",
+        "bn": "859435281RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Nanaimo Foundation",
+        "bn": "889098174RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Niagara Community Foundation",
+        "bn": "867105322RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Norfolk Community Foundation",
+        "bn": "119259794RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "North Bay and Area Community Foundation",
+        "bn": "839113941RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "North Norfolk Foundation",
+        "bn": "898285648RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "North Peace Community Foundation",
+        "bn": "790734107RR0001",
+        "role": "chapter",
+        "note": "The map shortens the registration suffix. CRA lists RR0001 under the same name in Fort St. John.",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "North Shore Community Foundation",
+        "bn": "891642043RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "North Thompson Communities Foundation",
+        "bn": "863184404RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Northeast Regional Community Foundation",
+        "bn": "824015556RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Northern Neighbours Foundation",
+        "bn": "891076341RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Northwestern Alberta Foundation",
+        "bn": "896544343RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Oak Lake & Area Foundation",
+        "bn": "891073124RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Oakville Community Foundation",
+        "bn": "891934374RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Onanole Foundation",
+        "bn": "119067171RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Osprey Community Foundation",
+        "bn": "874925928RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Ottawa Community Foundation / Fondation communautaire d'Ottawa",
+        "bn": "119227981RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Oxford Community Foundation",
+        "bn": "894818103RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Parksville-Qualicum Community Foundation",
+        "bn": "870059334RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Pembina-Manitou Area Foundation",
+        "bn": "882834740RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Pembroke Petawawa District Community Foundation",
+        "bn": "858125958RR0001",
+        "role": "chapter",
+        "note": "The network map uses the Pembroke Petawawa name. CRA lists Ottawa Valley Community Foundation under the same registration.",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Perth And District Community Foundation",
+        "bn": "874462112RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Philanthropie Abitibi-Témiscamingue",
+        "bn": "820431658RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Philanthropie Lanaudière",
+        "bn": "863742185RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Philanthropie Laurentides",
+        "bn": "832086375RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Phoenix Foundation Of The Boundary Communities",
+        "bn": "884969965RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Pilot Mound & District Foundation",
+        "bn": "893091355RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Pinawa Community Foundation",
+        "bn": "847132065RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Plum Coulee Community Foundation",
+        "bn": "865842462RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Port Coquitlam Community Foundation",
+        "bn": "846775088RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Port Moody Foundation",
+        "bn": "891314197RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Powell River Community Foundation",
+        "bn": "868776782RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Prince Albert And Area Community Foundation",
+        "bn": "869061275RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Prince Edward County Community Foundation",
+        "bn": "843496290RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Prince George Community Foundation",
+        "bn": "891160343RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Prince Rupert Regional Community Foundation",
+        "bn": "876149618RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Quadra Island Foundation",
+        "bn": "717284079RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Quesnel Community Foundation",
+        "bn": "889161717RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Reston and Area Foundation",
+        "bn": "865734917RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Revelstoke Community Foundation",
+        "bn": "790547723RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Richmond Community Foundation",
+        "bn": "897837258RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Rivers And Area Community Foundation",
+        "bn": "836349829RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Roblin District Community Foundation",
+        "bn": "870483609RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Rural Communities Foundation of Nova Scotia",
+        "bn": "863506655RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Saanich Peninsula Community Foundation",
+        "bn": "802445312RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Salt Spring Island Foundation",
+        "bn": "811053255RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Sarnia Community Foundation",
+        "bn": "119227452RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Saskatoon Community Foundation",
+        "bn": "119140911RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Selkirk & District Community Foundation",
+        "bn": "897470464RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Shoal Lake Community Foundation",
+        "bn": "876771676RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Shuswap Community Foundation",
+        "bn": "887836468RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Souris Glenwood Foundation",
+        "bn": "131970352RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "South Saskatchewan Community Foundation",
+        "bn": "890271448RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Southwest Manitoba Regional Foundation",
+        "bn": "890267198RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Squamish Community Foundation",
+        "bn": "882548902RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "St. Albert Community Foundation",
+        "bn": "868755646RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Steinbach Community Foundation",
+        "bn": "894322825RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Stratford Perth Community Foundation",
+        "bn": "884884305RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Sturgeon Community Foundation",
+        "bn": "884166760RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Sudbury Community Foundation / Fondation communautaire de Sudbury",
+        "bn": "892677543RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Sunset Community Foundation",
+        "bn": "865368526RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Sunshine Coast Foundation",
+        "bn": "896086105RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "SurreyCares Community Foundation",
+        "bn": "892378043RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Sussex Area Community Foundation",
+        "bn": "880033808RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Temagami Community Foundation",
+        "bn": "888898723RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Temiskaming Foundation",
+        "bn": "888535465RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "The Pas Tri-Community Foundation",
+        "bn": "875948226RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Thompson Community Foundation",
+        "bn": "898228374RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Thunder Bay Community Foundation",
+        "bn": "119264224RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Tiger Hills Community Foundation",
+        "bn": "893253583RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Toronto Foundation",
+        "bn": "136491875RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Ulnooweg Indigenous Communities Foundation",
+        "bn": "735637126RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Vancouver Foundation",
+        "bn": "119281640RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Victoria Foundation",
+        "bn": "130650898RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Virden Area Foundation",
+        "bn": "131848525RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Waterloo Region Community Foundation",
+        "bn": "132170994RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Wawanesa Community Foundation",
+        "bn": "890069461RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "West Vancouver Community Foundation",
+        "bn": "132171679RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Westlock Community Foundation",
+        "bn": "757881800RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Westshore Community Foundation",
+        "bn": "887517332RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Whistler Community Foundation",
+        "bn": "871748943RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "WindsorEssex Community Foundation",
+        "bn": "890653595RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Winkler Community Foundation",
+        "bn": "899032635RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Winnipeg Foundation",
+        "bn": "119300960RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Wood Buffalo Community Foundation",
+        "bn": "721278927RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Yellowknife Community Foundation",
+        "bn": "889101978RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Yorkton And District Community Foundation",
+        "bn": "771575495RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Yukon Foundation",
+        "bn": "119307916RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://communityfoundations.ca/find-a-community-foundation/"
+      },
+      {
+        "label": "Community Foundations of Canada",
+        "bn": "136535226RR0001",
+        "role": "national",
+        "note": "",
+        "url": "https://communityfoundations.ca/"
+      }
+    ],
+    "aliases": [
+      "CFC",
+      "Fondations communautaires du Canada",
+      "Community Foundations of Canada"
+    ]
+  },
+  {
+    "id": "u15",
+    "title": "U15 research universities",
+    "description": "McGill files under the Royal Institution for the Advancement of Learning. Compare its return with the other 14 U15 universities. Each figure covers the university’s own charity account. Revenue can include tuition and government funding. Separate foundations, affiliated colleges and hospitals are excluded. Assets include more than endowments.",
+    "sources": [
+      {
+        "label": "U15 Canada member universities",
+        "url": "https://u15.ca/about-us/our-members/"
+      },
+      {
+        "label": "U15 Canada membership list (PDF, page 11)",
+        "url": "https://u15.ca/wp-content/uploads/2025/05/U15-Canada-From-Discovery-to-Prosperity-A-Roadmap-for-Homegrown-Success-1.pdf#page=11"
+      },
+      {
+        "label": "McGill’s legal name and charity registration",
+        "url": "https://giving.mcgill.ca/ways-give/give-tomorrow/retirement-plan-assets"
+      }
+    ],
+    "members": [
+      {
+        "label": "University of Alberta",
+        "bn": "108102831RR0001",
+        "role": "chapter",
+        "note": "Filed by the university’s governors.",
+        "url": "https://www.ualberta.ca/",
+        "aliases": [
+          "UAlberta"
+        ]
+      },
+      {
+        "label": "University of British Columbia",
+        "bn": "108161779RR0001",
+        "role": "chapter",
+        "note": "One university registration covers multiple campuses.",
+        "url": "https://www.ubc.ca/",
+        "aliases": [
+          "UBC"
+        ]
+      },
+      {
+        "label": "University of Calgary",
+        "bn": "108102864RR0001",
+        "role": "chapter",
+        "note": "Filed by the university’s governors.",
+        "url": "https://www.ucalgary.ca/",
+        "aliases": [
+          "UCalgary"
+        ]
+      },
+      {
+        "label": "Dalhousie University",
+        "bn": "886806561RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.dal.ca/",
+        "aliases": [
+          "Dal"
+        ]
+      },
+      {
+        "label": "Université Laval",
+        "bn": "119278950RR0001",
+        "role": "chapter",
+        "note": "The Fondation de l’Université Laval files separately.",
+        "url": "https://www.ulaval.ca/",
+        "aliases": [
+          "ULaval"
+        ]
+      },
+      {
+        "label": "University of Manitoba",
+        "bn": "119260669RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://umanitoba.ca/",
+        "aliases": [
+          "UM"
+        ]
+      },
+      {
+        "label": "McGill University",
+        "bn": "119128981RR0001",
+        "role": "chapter",
+        "note": "Filed by the Royal Institution for the Advancement of Learning. The McGill University Health Centre has its own registration.",
+        "url": "https://giving.mcgill.ca/ways-give/give-tomorrow/retirement-plan-assets",
+        "aliases": [
+          "Université McGill"
+        ]
+      },
+      {
+        "label": "McMaster University",
+        "bn": "119035988RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.mcmaster.ca/",
+        "aliases": [
+          "Mac"
+        ]
+      },
+      {
+        "label": "Université de Montréal",
+        "bn": "108160995RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.umontreal.ca/",
+        "aliases": [
+          "UdeM"
+        ]
+      },
+      {
+        "label": "University of Ottawa",
+        "bn": "119278877RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.uottawa.ca/",
+        "aliases": [
+          "uOttawa",
+          "Université d’Ottawa"
+        ]
+      },
+      {
+        "label": "Queen’s University",
+        "bn": "107868705RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.queensu.ca/",
+        "aliases": [
+          "Queens University"
+        ]
+      },
+      {
+        "label": "University of Saskatchewan",
+        "bn": "119279313RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://www.usask.ca/",
+        "aliases": [
+          "USask"
+        ]
+      },
+      {
+        "label": "University of Toronto",
+        "bn": "108162330RR0001",
+        "role": "chapter",
+        "note": "Filed by the university’s Governing Council.",
+        "url": "https://www.utoronto.ca/",
+        "aliases": [
+          "U of T",
+          "UofT"
+        ]
+      },
+      {
+        "label": "University of Waterloo",
+        "bn": "119260685RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://uwaterloo.ca/",
+        "aliases": [
+          "UWaterloo"
+        ]
+      },
+      {
+        "label": "Western University",
+        "bn": "108162587RR0001",
+        "role": "chapter",
+        "note": "Filed under the University of Western Ontario.",
+        "url": "https://www.uwo.ca/",
+        "aliases": [
+          "UWO"
+        ]
+      }
+    ],
+    "aliases": [
+      "Canadian research universities",
+      "U15 Canada",
+      "universities"
     ]
   }
 ]

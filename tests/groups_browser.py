@@ -19,6 +19,42 @@ def fits(page):
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
 
 
+def check_sort(page, width):
+    labels = page.locator('#rows tr td:first-child a')
+    for order, column, direction in [
+            ('before', 'before', 'descending'), ('before-low', 'before', 'ascending'),
+            ('now', 'now', 'descending'), ('now-low', 'now', 'ascending'),
+            ('delta', 'change', 'descending'), ('fall', 'change', 'ascending')]:
+        header = page.locator('#' + column + '-col')
+        if width > 680:
+            header.locator('button').press('Enter')
+        else:
+            expect(header.locator('button')).to_be_hidden()
+            page.select_option('#order', order)
+        expect(page.locator('#order')).to_have_value(order)
+        expect(header).to_have_attribute('aria-sort', direction)
+        assert page.locator('.accounts [aria-sort]').count() == 1
+        assert parse_qs(urlsplit(page.url).query)['order'] == [order]
+        records = export(page)
+        assert [r['Label'] for r in records[::2]] == labels.all_text_contents()
+        values = []
+        for left, right in zip(records[::2], records[1::2]):
+            a = Decimal(left['CAD']) if left['CAD'] else None
+            b = Decimal(right['CAD']) if right['CAD'] else None
+            delta = b - a if a is not None and b is not None else None
+            values.append(dict(before=a, now=b, change=delta)[column])
+        available = [x for x in values if x is not None]
+        assert values == sorted(available, reverse=direction == 'descending') + [None] * (len(values) - len(available))
+    page.select_option('#order', 'before-low')
+    page.select_option('#from', '2018')
+    expect(page.locator('#order option:checked')).to_contain_text('2018')
+    page.reload(wait_until='domcontentloaded')
+    expect(page.locator('#before-col')).to_have_attribute('aria-sort', 'ascending', timeout=90000)
+    expect(page.locator('#order option:checked')).to_contain_text('2018')
+    page.select_option('#from', '2019')
+    fits(page)
+
+
 def check(browser, base, width):
     context = browser.new_context(ignore_https_errors=bool(os.environ.get('TEST_PROXY')),
                             viewport={'width': width, 'height': 850})
@@ -41,6 +77,7 @@ def check(browser, base, width):
     local = page.locator('#rows tr').count()
     assert local > 1
     fits(page)
+    check_sort(page, width)
     page.check('#national')
     assert page.locator('#rows tr').count() == local + 1
     page.select_option('#order', 'name')

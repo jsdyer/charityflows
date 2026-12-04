@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Canadian Charity Filings and Grant Search · CoolCode</title><meta name="description" content="Search 2003–2025 CRA charity filings by name or business number. Compare income, spending and assets, then see which organizations received gifts.">
-<link rel="stylesheet" href="./style.css?v=groups1"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="./style.css?v=reports"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/charityflows/">
 <meta property="og:title" content="Charity Flows · Canadian charity filings and gifts">
 <meta property="og:description" content="Compare reported finances across fiscal periods and follow gifts between Canadian charities using CRA T3010 filings.">
@@ -10,9 +10,10 @@
 </head><body>
 <a class="skip" href="#main">Skip to search</a>
 <header><nav class="wrap mast" aria-label="Site"><a href="https://coolcode.ca/#workbench"><span class="tag" aria-hidden="true">&gt;_</span>CoolCode.ca</a><a href="https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/bscSrch">Official charity search ↗</a></nav>
-<div class="hero"><div class="wrap"><h1>Charity Flows</h1><p>Look up a Canadian charity, compare its finances over time and see where its gifts went.</p><p class="stamp"><strong>Index last updated</strong> <time data-coolcode-data-date datetime="{{built}}">{{built}}</time> UTC · CRA files 2003–2025</p></div></div></header>
+<div class="hero"><div class="wrap"><h1>Charity Flows</h1><p>Look up a Canadian charity, compare local chapters and see where their gifts went.</p><p class="stamp"><strong>Index last updated</strong> <time data-coolcode-data-date datetime="{{built}}">{{built}}</time> UTC · CRA files 2003–2025</p></div></div></header>
 <main id="main" class="wrap">
-<section class="chapter-invite" aria-label="Compare charities"><strong>Compare chapters</strong> <a href="./groups/">RASC astronomy centres</a> · <a href="./groups/?group=ronald-mcdonald">Ronald McDonald House</a> · <a href="./groups/?group=food-banks">Food banks</a> · <a href="./groups/?group=alzheimer">Alzheimer societies</a> · <a href="./groups/?build=1#builder">Build your own comparison</a></section>
+<section class="chapter-invite" aria-label="Compare charities"><strong>Compare charity groups</strong> <a href="./groups/reports/">Browse group reports</a> · <a href="./groups/">Compare years and explore the map</a> · <a href="./groups/?build=1#builder">Build your own group</a>
+<details><summary>Find a familiar organization, from RASC to United Way</summary><div id="group-list"><!-- group shortcuts --></div></details></section>
 <section class="panel" aria-label="Data coverage"><div id="data-status" class="metadata" role="status">Opening filing directory…</div><p class="muted">Some charities have stopped filing. Check the latest date beside each name. The 2025 file can still grow. CRA’s 2011 package lists finances but omits the recipient file.</p></section>
 <div class="split" style="margin-top:1rem">
 <section aria-labelledby="directory" class="panel">
@@ -24,12 +25,12 @@
   <label>Designation<select id="designation" disabled><option value="">Any designation</option></select></label>
   <label>Sort<select id="sort" disabled><option value="name">Name</option><option value="revenue">Highest revenue in latest filing</option></select></label>
  </div>
- <p id="result-status" class="status" role="status">Loading the directory. You can enter a search now.</p><div id="results" class="list"></div><button id="more" type="button" hidden>More charities</button>
+ <div id="group-suggestions" hidden></div><p id="result-status" class="status" role="status">Loading the directory. You can enter a search now.</p><div id="results" class="list"></div><button id="more" type="button" hidden>More charities</button>
 </section>
 <section id="detail" class="panel" aria-label="Selected charity">
  <p class="empty" id="placeholder" role="status">Choose a charity to see its reported finances and gifts.</p>
  <div id="view" hidden>
-  <div id="designation-label" class="metadata"></div><h2 id="title" tabindex="-1"></h2>
+  <div id="designation-label" class="metadata"></div><h2 id="title" tabindex="-1"></h2><div id="related-groups" hidden></div>
   <div class="list"><label>Fiscal period ending<select id="period"></select></label></div>
   <div id="metrics" class="metrics"></div>
   <div class="actions"><a id="report-source" target="_blank" rel="noopener noreferrer">Official source dataset ↗</a><button id="copy" type="button">Copy link</button></div>
@@ -49,4 +50,4 @@
 </section>
 </div></main>
 <footer><div class="wrap">Names and designations use the latest available directory entry. Charities report their own figures. Check current registration with CRA. The archive begins in 2003, when the financial form changed. Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Original publisher is the Canada Revenue Agency. View the official annual datasets <span id="source-list"></span>. Organization identities and gift entries come from filed data. <a href="https://github.com/jsdyer/charityflows">Project source</a> <a href="https://coolcode.ca/report/?tool=charityflows" referrerpolicy="no-referrer">Report an issue</a></div></footer>
-<script type="module" src="./app.mjs?v=history3"></script></body></html>
+<script type="module" src="./app.mjs?v=reports"></script></body></html>
