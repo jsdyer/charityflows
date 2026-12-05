@@ -11,6 +11,16 @@ class History(unittest.TestCase):
         self.base = Path(temp.name)
         self.bn = "123456789RR0001"
 
+    def test_gift_example_retains_duplicate_filing_key_and_limits_preview(self):
+        missing = ["2024-06-30", 2024, 0, 0, 0, 0, 0, 0, []]
+        gifts = [[str(i), "Recipient", 100-i] for i in range(7)]
+        row = missing[:6] + [7, 679, gifts]
+        self.assertIsNone(build.gift_example(self.bn, [missing]))
+        example = build.gift_example(self.bn, [missing, row])
+        self.assertEqual(example["key"], "2024-06-30_2024_1")
+        self.assertEqual(example["row"][8], gifts[:5])
+        self.assertEqual(row[8], gifts)
+
     def source(self, year, kind, text):
         path = self.base / kind
         path.write_bytes(text.replace("DONOR", self.bn).encode("cp1252"))

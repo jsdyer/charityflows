@@ -40,7 +40,8 @@ def page(path, title, description, heading, body, built, article=True):
 <meta name="description" content="{esc(description)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{url}">
-<link rel="stylesheet" href="../../style.css?v=reports"><link rel="stylesheet" href="../reports.css?v=2">
+<link rel="icon" type="image/svg+xml" href="../../giving.svg"><meta name="theme-color" content="#30204a">
+<link rel="stylesheet" href="../../style.css?v=gifts"><link rel="stylesheet" href="../reports.css?v=2">
 <script type="application/ld+json">{schema}</script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
 <body><header><nav class="wrap mast"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="/">CoolCode.ca</a></nav>

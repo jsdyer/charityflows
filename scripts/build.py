@@ -195,6 +195,7 @@ def publish(files, scratch):
     data.mkdir()
     directory = []
     filings = 0
+    example = None
     for num, path in enumerate(paths):
         unique = {}
         with path.open("rb") as stream:
@@ -207,6 +208,8 @@ def publish(files, scratch):
             bucket[bn].append(row)
         for bn, history in bucket.items():
             history.sort(reverse=True, key=lambda r: (r[0], r[1]))
+            if bn == "896568417RR0001":
+                example = gift_example(bn, history)
             latest = history[0]
             directory.append([*identity[bn], latest[2], latest[0]])
         paired(data / f"{num}.json", bucket)
@@ -214,7 +217,7 @@ def publish(files, scratch):
     paired(dist / "index.json", directory)
     built = datetime.now(timezone.utc).date().isoformat()
     (dist / "manifest.json").write_bytes(encode({
-        "built": built, "charities": len(directory), "filings": filings, "covered": covered, "buckets": BUCKETS,
+        "example": example, "built": built, "charities": len(directory), "filings": filings, "covered": covered, "buckets": BUCKETS,
         "grantLimit": GRANT_LIMIT, "sources": {yr: CDN + src["dataset"] for yr, src in SOURCES.items()},
         "giftSources": {yr: source_url(yr, "gifts") for yr in SOURCES},
     }))
@@ -222,6 +225,15 @@ def publish(files, scratch):
     page.write_text(page.read_text().replace("{{built}}", built))
     write_groups(dist)
     print(f"Wrote {len(directory):,} charities and {filings:,} filings", flush=True)
+
+
+def gift_example(bn, history):
+    """Keep the first chart small. Match the dated link rules in filings.mjs."""
+    for i, row in enumerate(history):
+        if row[8]:
+            earlier = sum(r[:2] == row[:2] for r in history[:i])
+            key = f"{row[0]}_{row[1]}" + (f"_{earlier}" if earlier else "")
+            return dict(donor=bn, key=key, row=row[:8] + [row[8][:5]])
 
 
 def main():

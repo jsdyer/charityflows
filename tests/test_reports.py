@@ -31,6 +31,8 @@ class Reports(unittest.TestCase):
             html=(root/'groups/example/index.html').read_text()
             for token in ('A &amp; B','Test &lt;name&gt;','$250','2 of 3','+25.0%','$0','2024-06-30_2024'):
                 self.assertIn(token,html)
+            for path in ('groups/example/index.html', 'groups/reports/index.html'):
+                self.assertIn('href="../../giving.svg"', (root/path).read_text())
             article=json.loads(re.search(r'application/ld\+json">(.*?)</script>',html)[1])
             self.assertEqual(article['url'],reports.ROOT+'groups/example/')
             self.assertEqual(article['@type'],'Article')

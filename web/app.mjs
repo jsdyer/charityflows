@@ -135,6 +135,62 @@ function drawBars() {
     return item;
   }));
 }
+// Both views use the same ranked entries as the filing table. Amounts are cents.
+function giftChart(box, donor, row, example) {
+  box.replaceChildren();
+  const gifts = row?.[8]?.slice(0, 5) || [];
+  box.hidden = !gifts.length;
+  if (box.hidden) return;
+  const peak = Math.max(...gifts.map(g => g[2]));
+  const heading = element(example ? 'h2' : 'h3', example ? 'Follow a gift from CanadaHelps' : 'Largest reported gifts');
+  const label = element('p', (example ? 'Example filing' : 'Selected filing') + ' · ' + row[0], 'eyebrow');
+  const list = element('ol', undefined, 'gift-bars');
+  box.append(label, heading, element('p', 'Showing ' + gifts.length + ' of ' + integer.format(row[6]) +
+    ' recipient entries, ranked by reported Canadian dollars. Select an amount to see its table entry, then follow a linked recipient to its filings.'));
+  for (const [index, [bn, name, amount]] of gifts.entries()) {
+    const li = element('li'), button = element('button');
+    button.type = 'button';
+    const recipient = name || lookup.get(bn)?.[1] || 'Unnamed recipient';
+    const track = element('span', undefined, 'gift-track'), fill = element('span');
+    fill.style.width = (100 * amount / peak) + '%';
+    track.setAttribute('aria-hidden','true');
+    track.append(fill);
+    button.append(element('span', recipient), element('strong', money(amount)), track);
+    button.onclick = () => {
+      if (example) {
+        history.pushState(null, '', location.href);
+        open(donor, manifest.example.key, false).then(() => focusGift(index, row));
+      } else focusGift(index, row);
+    };
+    li.append(button);
+    list.append(li);
+  }
+  const source = element('a', 'CRA ' + row[1] + ' source file ↗');
+  source.href = manifest.sources[row[1]];
+  source.target = '_blank';
+  source.rel = 'noopener noreferrer';
+  box.append(list, element('p', 'Bars start at zero and scale to the largest entry. Rows with the same registered recipient number are combined. Donor ' + donor[0] + '.', 'muted'), source);
+  if (manifest.giftSources?.[row[1]]) {
+    const file = element('a', 'CRA recipient file ↗');
+    file.href = manifest.giftSources[row[1]];
+    box.append(' · ', file);
+  }
+}
+function focusGift(index, row) {
+  const active = historyRows[Number($('period').value)];
+  if (!active || active[0] !== row[0] || active[1] !== row[1] ||
+      JSON.stringify(active[8][index]) !== JSON.stringify(row[8][index])) return;
+  const tr = $('grants').rows[index];
+  tr.tabIndex = -1;
+  tr.focus({preventScroll:true});
+  tr.scrollIntoView({block:'center'});
+}
+function showExample() {
+  const donor = lookup.get(manifest.example?.donor);
+  if (!donor || charity) return;
+  giftChart($('example-flow'), donor, manifest.example.row, true);
+  $('see-example').hidden = false;
+}
 function drawPeriod() {
   const row = historyRows[Number($('period').value)];
   if (!row) return;
@@ -147,6 +203,7 @@ function drawPeriod() {
     `${integer.format(row[6])} recipient entries · ${money(row[7])} reported total · ${integer.format(row[8].length)} largest displayed` :
     'The selected filing has no matched positive qualified-donee gift entries in this source.';
   grantTable = row[8];
+  giftChart($('gift-flow'), charity, row, false);
   $('grants').replaceChildren(...grantTable.map(([bn, name, total]) => {
     const tr = element('tr'), recipient = element('td');
     const charity = lookup.get(bn);
@@ -170,6 +227,7 @@ function navigate(row) {
   open(row);
 }
 async function open(row, savedPeriod, jump = true) {
+  $('example-flow').hidden = $('see-example').hidden = true;
   charity = row; historyRows = []; grantTable = [];
   const ticket = ++request;
   $('view').hidden = true;
@@ -226,6 +284,7 @@ async function init() {
     timer = setTimeout(() => drawList(), 120);
   }
   $('query').addEventListener('input', search);
+  $('see-example').onclick = () => $('example-flow').focus();
   for (const button of document.querySelectorAll('[data-query]')) {
     button.disabled = false;
     button.addEventListener('click', () => {
@@ -274,10 +333,17 @@ async function init() {
       $('placeholder').hidden = false;
       $('placeholder').textContent = hash.has('charity') ? 'The linked charity is unavailable in this directory. Try searching by name.' : 'Choose a charity to see its reported finances and gifts.';
       drawList();
+      showExample();
     }
   }
   for (const field of ['region','designation','sort']) $(field).addEventListener('change', () => { perPage = 15; drawList(); });
   $('jump-gifts').addEventListener('click', () => $('gift-title').focus());
+  $('query').addEventListener('keydown', event => {
+    if (event.key !== 'Enter' || event.isComposing) return;
+    clearTimeout(timer);
+    drawList();
+    $('results').querySelector('button')?.focus();
+  });
   $('more').addEventListener('click', () => { perPage += 15; drawList(); });
   $('period').addEventListener('change', () => { drawPeriod(); $('action-status').textContent = ''; });
   $('measure').addEventListener('change', () => { drawBars(); save(); $('action-status').textContent = ''; });

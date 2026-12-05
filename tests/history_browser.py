@@ -15,6 +15,14 @@ with sync_playwright() as pw:
         page.route('**/tool-metrics.js*', lambda r: r.fulfill(status=204))
         if width == 1280:
             page.route('**/*.gz', lambda r: r.abort())
+        page.goto(base, wait_until='domcontentloaded')
+        example = page.locator('#example-flow button')
+        expect(example.first).to_be_visible(timeout=90000)
+        amount = example.first.locator('strong').inner_text()
+        example.first.press('Enter')
+        expect(page.locator('#grants tr').first).to_be_focused(timeout=90000)
+        assert amount in page.locator('#grants tr').first.inner_text()
+        assert 'charity=896568417RR0001' in page.url
         page.goto(base + '#charity=896568417RR0001&period=2003-06-30_2003', wait_until='domcontentloaded')
         expect(page.locator('#view')).to_be_visible(timeout=90000)
         expect(page.locator('#gift-title')).to_contain_text('2003-06-30')
@@ -23,6 +31,7 @@ with sync_playwright() as pw:
         page.locator('.bar-item', has_text='2011-06-30').click()
         expect(page.locator('#grants-summary')).to_contain_text('unknown')
         expect(page.locator('#grant-export')).to_be_disabled()
+        expect(page.locator('#gift-flow')).to_be_hidden()
         page.locator('.bar-item', has_text='2025-06-30').click()
         expect(page.locator('#grant-export')).to_be_enabled()
         page.click('#jump-gifts')

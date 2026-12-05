@@ -1,7 +1,7 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
-Try Halifax in the group reports. Compare matching charities across groups, or open one report and explore its map. Sort either year and follow any amount to its filing.
+Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Compare matching charities across groups, or open one report and explore its map. Sort either year and follow any amount to its filing.
 <!-- /coolcode:guide -->
 
 [Open Charity Flows](https://coolcode.ca/charityflows/). Explore registered Canadian charities by name, business number, city, province, designation or recent reported revenue. Compare available fiscal periods, inspect qualified-donee gift values, and follow recipients where their reported charity business number exactly matches the index.
@@ -19,6 +19,8 @@ The Canada Revenue Agency publishes annual T3010 packages on the Open Government
 The [2011 package](https://open.canada.ca/data/en/dataset/8e4fbdda-f73e-4c49-b0f3-79b86d4a81fb) has no published recipient table in the catalogue checked December 4, 2026. The chart includes those finances and leaves gift count and total unknown. For the other years the build matches donor business number and fiscal period end within one annual package, plus form ID from 2009 onward. If the same filing key occurs in multiple packages, the later package takes precedence. Names, locations and designations use the latest identification entry. Reporting periods use the original dates. Financial metrics use CRA form lines 4700, 5100, 4200 and 4350. The gifts panel uses positive `Total Gifts` amounts and combines rows sharing an exact recipient account number. Other recipient rows remain separate. Counts and totals cover all matched gifts in the selected filing. The table and its CSV present the 40 largest entries per period. Fields for addresses, directors and non-qualified donees are outside the index. Filings are self-reported and names may change.
 
 You can type a search or choose an example while the directory downloads. Province, designation and sort become available once it opens. With Python Playwright and Chromium installed, run `python3 tests/slow_directory.py` for the delayed-load regression check.
+
+The opening chart takes the five largest entries from the latest CanadaHelps filing with matched gifts. The build includes this small preview in the manifest. Selected profiles use the same chart and ranking, with bar length relative to the largest entry in that filing.
 
 The directory uses CRA designation A for public foundations, B for private foundations and C for charitable organizations. Profile links preserve the fiscal date, dataset year and selected chart measure. Older numeric period links use their original positions within the 2022–2024 packages. Both CSV exports identify the charity and source dataset. Run `node --test tests/*.test.mjs` for regression checks.
 
