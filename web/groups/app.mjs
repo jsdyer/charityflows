@@ -45,7 +45,10 @@ function roster(){
   if(current===custom)return;
   const local=current.members.filter(m=>m.role==='chapter');
   const gaps=current.members.filter(m=>!m.bn);
-  $('scope').textContent=local.length+' matched accounts. '+gaps.length+' listed without a separate match. Follow the links to check membership.';
+  $('reviewed').textContent='Selection reviewed '+(current.reviewed||'December 4, 2026');
+  $('scope').textContent=current.theme
+    ? local.length+' accounts selected by subject from CRA returns. Follow each registration number to its filing history.'
+    : local.length+' matched accounts. '+gaps.length+' listed without a separate match. Follow the links to check membership.';
   const missing=$('gaps');missing.replaceChildren();
   if(gaps.length){
     missing.append(el('h3','No separate match in this comparison'));
@@ -57,6 +60,10 @@ function roster(){
   }
   $('matches').replaceChildren(...current.members.filter(m=>m.bn).map(m=>{
     const item=el('li');
+    if(current.theme){
+      item.append(link(m.bn,profile(m.bn)),' · '+data.accounts[m.bn].name);
+      return item;
+    }
     item.append(link(m.label,m.url),' · ',link(data.accounts[m.bn].name,profile(m.bn)),' · '+m.bn+(m.note?' · '+m.note:''));
     return item;
   }));
@@ -196,7 +203,7 @@ function render(){
     'These sums can count transfers twice. Amounts are unadjusted for inflation.',
     metric==='gifts'?'The 2011 recipient file is unavailable. Gifts cover matched positive entries only.':''
   ].filter(Boolean).join(' ');
-  if(current!==custom)$('caution').append(' ',link('Check membership and gaps','#roster'),'.');
+  if(current!==custom)$('caution').append(' ',link('Check the selection and sources','#roster'),'.');
   if(current.id==='rasc')$('caution').append(' Sunshine Coast uses the CRA number. Its donation page lists a different one.');
   const map=$('chapter-map');
   renderMap(map,r.rows,{year,from,metric,profile,money});
@@ -260,7 +267,7 @@ function download(){
   const metric=$('metric').value;
   const out=[['Group','Registration','Label','CRA name','Role','Metric','Fiscal year ending','Period end','CAD','Status','CRA package','Filing']];
   for(const r of rows)for(const [year,p] of [[$('from').value,r.before],[$('year').value,r.now]]){
-    out.push([current.title,r.bn,r.label,r.name,r.role==='national'?'National':current===custom?'Selected':'Group member',metrics[metric],year,p.end,p.amount==null?'':p.amount/100,p.reason||'Reported',data.sources[p.edition],new URL(profile(r.bn,p),location.href).href]);
+    out.push([current.title,r.bn,r.label,r.name,r.role==='national'?'National':current===custom||current.theme?'Selected':'Group member',metrics[metric],year,p.end,p.amount==null?'':p.amount/100,p.reason||'Reported',data.sources[p.edition],new URL(profile(r.bn,p),location.href).href]);
   }
   const a=el('a');a.download='charityflows-'+current.id+'-'+metric+'.csv';
   a.href=URL.createObjectURL(new Blob([csv(out)],{type:'text/csv;charset=utf-8'}));a.click();

@@ -148,7 +148,7 @@ def report(g, accounts, manifest, start, end):
     for y in editions:
         body.append('<li>'+link('Canada Revenue Agency · T3010 package '+y,manifest['sources'][y])+'</li>')
     latest=max(manifest['sources'])
-    body.append(f'</ul><p>The {latest} package can still gain returns, so this report uses {end} for the comparison. Explore other years in the interactive view. Membership reviewed December 4, 2026.</p><nav class="links">'+link('Explore this group',query,'go')+link('Browse all reports','../reports/')+link('Make a custom group','../?build=1#builder')+'</nav></article>')
+    body.append(f'</ul><p>The {latest} package can still gain returns, so this report uses {end} for the comparison. Explore other years in the interactive view. Selection reviewed {esc(g.get("reviewed","December 4, 2026"))}.</p><nav class="links">'+link('Explore this group',query,'go')+link('Browse all reports','../reports/')+link('Make a custom group','../?build=1#builder')+'</nav></article>')
     return page('groups/'+key+'/',title,desc,name+' finances',''.join(body),manifest['built']),len(local),len(usable),total
 
 
@@ -189,14 +189,14 @@ def write(dist, groups, accounts, manifest):
         labels=esc(json.dumps(names,ensure_ascii=False,separators=(',',':')))
         shortcuts.append(f'<a data-labels="{labels}" href="./groups/{slug}/" data-numbers="{numbers}" data-group="{esc(group_names)}" data-aliases="{esc(aliases)}">{esc(g["title"])}</a>')
     index=json.dumps(directory,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    intro=f'''<p class="lead">Choose a group to open its map. Pick a province or territory to see local accounts, or read the report for a five-year comparison. Search your city to find charities across groups.</p>
+    intro=f'''<p class="lead">Choose a group to open its map. Some groups share a national organization. Others bring together independent charities working on the same subject. Pick a province or territory to see local accounts, or read the report for a five-year comparison. Search your city to find charities across groups.</p>
 <noscript><p>The maps need JavaScript. Each Read report link opens the figures and individual returns without it.</p></noscript>
 <section class="finder panel" hidden aria-label="Find charity groups">
 <div class="fields"><label>Group, charity, city or registration number<input type="search" id="find" placeholder="Try Halifax, McGill or SPCA"></label>
 <label>Filing province or territory<select id="area"><option value="">Anywhere</option></select></label><button type="button" id="clear">Clear</button></div>
-<div class="samples">Try <button type="button">Halifax</button><button type="button">Vancouver</button><button type="button">RASC</button><button type="button">Hospital</button></div>
+<div class="samples">Try <button type="button">Halifax</button><button type="button">Vancouver</button><button type="button">RASC</button><button type="button">Hospital</button><button type="button">Lighthouse</button><button type="button">Free-Net</button><button type="button">Aviation</button><button type="button">Railway</button><button type="button">Symphony</button><button type="button">Science</button></div>
 <p id="found" role="status"></p><a class="go" id="combine" hidden></a>
-<p id="limits" hidden>Amounts show {end} revenue. A dash means no single figure. Compare includes each matched member once and skips national offices. Locations use the latest filing address.</p>
+<p id="limits" hidden>Amounts show {end} revenue. A dash means no single figure. Compare includes each matched account once and skips national offices. Locations use the latest filing address.</p>
 </section>
 <nav class="links">{link('Explore the map','../#chapter-map')}{link('Choose your own charities','../?build=1#builder')}</nav>
 <script id="directory" type="application/json">{index}</script><script type="module" src="../finder.mjs?v=2"></script>'''

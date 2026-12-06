@@ -7,6 +7,15 @@ from scripts.groups import validate
 
 
 class GroupTests(unittest.TestCase):
+    def test_subject_selections_link_exact_profiles(self):
+        groups = json.loads((Path(__file__).parents[1] / 'scripts/groups.json').read_text())
+        themes = {g['id']:g for g in groups if g.get('theme')}
+        self.assertIn('community-internet', themes)
+        for group in themes.values():
+            self.assertTrue(group['reviewed'])
+            for member in group['members']:
+                self.assertEqual(member['url'], 'https://coolcode.ca/charityflows/#charity='+member['bn'])
+
     def test_roster(self):
         groups = json.loads((Path(__file__).parents[1] / 'scripts/groups.json').read_text())
         validate(groups)

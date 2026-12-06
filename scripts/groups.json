@@ -7524,5 +7524,861 @@
         "note": ""
       }
     ]
+  },
+  {
+    "id": "community-internet",
+    "title": "Community internet and Free-Nets",
+    "description": "Compare the Vancouver Community Network and Halifax’s Chebucto Community Net with other community access projects. Try 2005 to see older Free-Net returns. A missing recent return says nothing on its own about service availability. This selection groups accounts by subject. The organizations may be independent and the list is incomplete.",
+    "theme": true,
+    "reviewed": "December 6, 2026",
+    "sources": [
+      {
+        "label": "CRA charity listings and registration status",
+        "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/list-charities.html"
+      },
+      {
+        "label": "Annual CRA filing packages used for these profiles",
+        "url": "https://coolcode.ca/charityflows/manifest.json"
+      }
+    ],
+    "members": [
+      {
+        "label": "Calgary Community Network Association",
+        "bn": "889282067RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=889282067RR0001"
+      },
+      {
+        "label": "Chebucto Community Net Society",
+        "bn": "872879697RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=872879697RR0001"
+      },
+      {
+        "label": "Great Plains Free-Net Inc",
+        "bn": "897072187RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=897072187RR0001"
+      },
+      {
+        "label": "Millbrook and District Community Access Program",
+        "bn": "863748356RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=863748356RR0001"
+      },
+      {
+        "label": "Nipissing Community Access Program Site Network",
+        "bn": "866558430RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=866558430RR0001"
+      },
+      {
+        "label": "Saskatoon Free-Net Association Inc.",
+        "bn": "896392966RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=896392966RR0001"
+      },
+      {
+        "label": "Scotsburn Community Access Program (CAP) Society",
+        "bn": "866877368RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=866877368RR0001"
+      },
+      {
+        "label": "Sea To Sky FreeNet Association",
+        "bn": "886165497RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=886165497RR0001"
+      },
+      {
+        "label": "St-AlbertCAP.com Society (Community Access Program)",
+        "bn": "862625522RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=862625522RR0001"
+      },
+      {
+        "label": "The Vancouver Community Network",
+        "bn": "141017152RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=141017152RR0001"
+      },
+      {
+        "label": "Victoria Free-Net Association",
+        "bn": "899778997RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=899778997RR0001"
+      }
+    ],
+    "aliases": [
+      "dial-up",
+      "dial up",
+      "freenet",
+      "free net",
+      "VCN",
+      "Chebucto",
+      "community access program",
+      "internet providers"
+    ]
+  },
+  {
+    "id": "lighthouses",
+    "title": "Lighthouse preservation",
+    "description": "Follow lighthouse societies from Sheringham Point to Cape Bear. The map puts each charity at its filing province. A society may support several lights or other heritage work, so its revenue cannot be assigned to a single tower. This selection groups accounts by subject. The organizations may be independent and the list is incomplete.",
+    "theme": true,
+    "reviewed": "December 6, 2026",
+    "sources": [
+      {
+        "label": "CRA charity listings and registration status",
+        "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/list-charities.html"
+      },
+      {
+        "label": "Annual CRA filing packages used for these profiles",
+        "url": "https://coolcode.ca/charityflows/manifest.json"
+      }
+    ],
+    "members": [
+      {
+        "label": "Canadian Lighthouses of Lake Superior",
+        "bn": "822004974RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=822004974RR0001"
+      },
+      {
+        "label": "Cape Bear Lighthouse & Marconi Station Incorporated",
+        "bn": "808813737RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=808813737RR0001"
+      },
+      {
+        "label": "Coffin Island Lighthouse Heritage Society",
+        "bn": "870905338RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=870905338RR0001"
+      },
+      {
+        "label": "Fort Rodd Hill and Fisgard Lighthouse Preservation Society",
+        "bn": "873038442RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=873038442RR0001"
+      },
+      {
+        "label": "Friends of the Margaretsville Lighthouse Society",
+        "bn": "804282739RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=804282739RR0001"
+      },
+      {
+        "label": "Hampton Lighthouse and Historical Society",
+        "bn": "863251013RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=863251013RR0001"
+      },
+      {
+        "label": "Medway Head Lighthouse Society",
+        "bn": "824463046RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=824463046RR0001"
+      },
+      {
+        "label": "Nottawasaga Lighthouse Preservation Society",
+        "bn": "805224599RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=805224599RR0001"
+      },
+      {
+        "label": "Nova Scotia Lighthouse Preservation Society",
+        "bn": "873152474RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=873152474RR0001"
+      },
+      {
+        "label": "Point Abino Lighthouse Preservation Society of Fort Erie",
+        "bn": "856191788RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=856191788RR0001"
+      },
+      {
+        "label": "Port George District Lighthouse Society",
+        "bn": "895094720RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=895094720RR0001"
+      },
+      {
+        "label": "Presqu'Ile Point Lighthouse Preservation Society",
+        "bn": "834494437RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=834494437RR0001"
+      },
+      {
+        "label": "Sheringham Point Lighthouse Preservation Society",
+        "bn": "858885940RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=858885940RR0001"
+      },
+      {
+        "label": "The Friends of Battle Island Lighthouse",
+        "bn": "835441197RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=835441197RR0001"
+      },
+      {
+        "label": "The Friends of Seacow Head Lighthouse Inc.",
+        "bn": "830374237RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=830374237RR0001"
+      }
+    ],
+    "aliases": [
+      "lighthouses",
+      "beacons",
+      "light stations",
+      "Marconi",
+      "coastal heritage"
+    ]
+  },
+  {
+    "id": "aviation-museums",
+    "title": "Aviation museums and heritage",
+    "description": "Compare the Canadian Museum of Flight in Langley with aviation heritage accounts from Gander to Yellowknife. Museum societies and supporting foundations file separately. Gifts between them can appear in both sets of accounts. This selection groups accounts by subject. The organizations may be independent and the list is incomplete.",
+    "theme": true,
+    "reviewed": "December 6, 2026",
+    "sources": [
+      {
+        "label": "CRA charity listings and registration status",
+        "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/list-charities.html"
+      },
+      {
+        "label": "Annual CRA filing packages used for these profiles",
+        "url": "https://coolcode.ca/charityflows/manifest.json"
+      }
+    ],
+    "members": [
+      {
+        "label": "A.V. Roe Canada Aviation Museum Association",
+        "bn": "888759941RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=888759941RR0001"
+      },
+      {
+        "label": "Alberta Aviation Museum Association",
+        "bn": "118780360RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=118780360RR0001"
+      },
+      {
+        "label": "Atlantic Canada Aviation Museum",
+        "bn": "130750862RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=130750862RR0001"
+      },
+      {
+        "label": "Aviation Heritage Museum",
+        "bn": "890460660RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=890460660RR0001"
+      },
+      {
+        "label": "Aviation Heritage Society (PEI) Inc.",
+        "bn": "805615861RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=805615861RR0001"
+      },
+      {
+        "label": "British Columbia Aviation Museum",
+        "bn": "131789398RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=131789398RR0001"
+      },
+      {
+        "label": "Canadian Bushplane Heritage Centre",
+        "bn": "118549286RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=118549286RR0001"
+      },
+      {
+        "label": "Canadian Museum of Flight Association",
+        "bn": "106864358RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=106864358RR0001"
+      },
+      {
+        "label": "Jet Aircraft Museum",
+        "bn": "832549356RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=832549356RR0001"
+      },
+      {
+        "label": "Jet Aircraft Museum Foundation",
+        "bn": "804438554RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=804438554RR0001"
+      },
+      {
+        "label": "New Brunswick Aviation Museum Inc.",
+        "bn": "803212737RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=803212737RR0001"
+      },
+      {
+        "label": "North Atlantic Aviation Museum",
+        "bn": "132585597RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=132585597RR0001"
+      },
+      {
+        "label": "Northern Aviation Heritage Foundation",
+        "bn": "865122212RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=865122212RR0001"
+      },
+      {
+        "label": "Northwestern Ontario Aviation Heritage Centre Inc.",
+        "bn": "816748214RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=816748214RR0001"
+      },
+      {
+        "label": "Royal Aviation Museum of Western Canada Inc.",
+        "bn": "108199522RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=108199522RR0001"
+      },
+      {
+        "label": "Shearwater Aviation Museum",
+        "bn": "119147973RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119147973RR0001"
+      },
+      {
+        "label": "The Canadian Aviation Heritage Centre/Centre Canadien du Patrimoine Aeronautique",
+        "bn": "876872128RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=876872128RR0001"
+      },
+      {
+        "label": "The Shearwater Aviation Museum Foundation",
+        "bn": "119253904RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119253904RR0001"
+      }
+    ],
+    "aliases": [
+      "aircraft",
+      "flight museums",
+      "planes",
+      "aeronautics",
+      "air museums",
+      "bushplanes"
+    ]
+  },
+  {
+    "id": "railway-heritage",
+    "title": "Railway museums and heritage",
+    "description": "Trace railway preservation through local museums and historical societies. Compare Squamish, Wetaskiwin and Smiths Falls, or move back to see earlier museum returns. The filing city can differ from the railway site. This selection groups accounts by subject. The organizations may be independent and the list is incomplete.",
+    "theme": true,
+    "reviewed": "December 6, 2026",
+    "sources": [
+      {
+        "label": "CRA charity listings and registration status",
+        "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/list-charities.html"
+      },
+      {
+        "label": "Annual CRA filing packages used for these profiles",
+        "url": "https://coolcode.ca/charityflows/manifest.json"
+      }
+    ],
+    "members": [
+      {
+        "label": "Alberta Central Railway Museum Society",
+        "bn": "127344240RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=127344240RR0001"
+      },
+      {
+        "label": "Alberta Pioneer Railway Association",
+        "bn": "118781004RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=118781004RR0001"
+      },
+      {
+        "label": "British Columbia Railway Historical Association",
+        "bn": "122643802RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=122643802RR0001"
+      },
+      {
+        "label": "Central Frontenac Railway Museum",
+        "bn": "858833445RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=858833445RR0001"
+      },
+      {
+        "label": "Elgin County Railway Museum Inc",
+        "bn": "892669565RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=892669565RR0001"
+      },
+      {
+        "label": "Guelph Historical Railway Association",
+        "bn": "891314973RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=891314973RR0001"
+      },
+      {
+        "label": "Komoka Railway Museum",
+        "bn": "129588570RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=129588570RR0001"
+      },
+      {
+        "label": "Middleton Railway Museum Society",
+        "bn": "704856491RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=704856491RR0001"
+      },
+      {
+        "label": "Musquodoboit Railway Museum",
+        "bn": "891662645RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=891662645RR0001"
+      },
+      {
+        "label": "Niagara Railway Museum",
+        "bn": "858981723RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=858981723RR0001"
+      },
+      {
+        "label": "Northern Ontario Railroad Museum & Heritage Centre",
+        "bn": "892929167RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=892929167RR0001"
+      },
+      {
+        "label": "Ogema Heritage Railway Association Inc.",
+        "bn": "840238802RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=840238802RR0001"
+      },
+      {
+        "label": "Smiths Falls Railway Museum Corporation",
+        "bn": "124262759RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=124262759RR0001"
+      },
+      {
+        "label": "The Ontario Electric Railway Historical Association",
+        "bn": "107801169RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=107801169RR0001"
+      },
+      {
+        "label": "Thunder Bay Railway Historical Society",
+        "bn": "797212925RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=797212925RR0001"
+      },
+      {
+        "label": "Toronto Railway Historical Association",
+        "bn": "838626943RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=838626943RR0001"
+      },
+      {
+        "label": "West Coast Railway Association",
+        "bn": "119292480RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119292480RR0001"
+      }
+    ],
+    "aliases": [
+      "railroads",
+      "trains",
+      "rail museums",
+      "rail history",
+      "railways",
+      "streetcars"
+    ]
+  },
+  {
+    "id": "science-centres",
+    "title": "Science and discovery centres",
+    "description": "Compare science education charities including Vancouver’s Science World, Science North in Sudbury and the Discovery Centre in Halifax. Some accounts support a centre through a foundation. A return can include outreach and other programs as well as exhibits. This selection groups accounts by subject. The organizations may be independent and the list is incomplete.",
+    "theme": true,
+    "reviewed": "December 6, 2026",
+    "sources": [
+      {
+        "label": "CRA charity listings and registration status",
+        "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/list-charities.html"
+      },
+      {
+        "label": "Annual CRA filing packages used for these profiles",
+        "url": "https://coolcode.ca/charityflows/manifest.json"
+      }
+    ],
+    "members": [
+      {
+        "label": "A.S.T.C. Science World Society",
+        "bn": "106734809RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=106734809RR0001"
+      },
+      {
+        "label": "Big Little Science Centre Society",
+        "bn": "856680640RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=856680640RR0001"
+      },
+      {
+        "label": "Calgary Science Centre Society",
+        "bn": "118781079RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=118781079RR0001"
+      },
+      {
+        "label": "Canadian Fossil Discovery Centre Inc.",
+        "bn": "119045953RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119045953RR0001"
+      },
+      {
+        "label": "Community Science Centre Association",
+        "bn": "861659498RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=861659498RR0001"
+      },
+      {
+        "label": "Fondation du Centre des Sciences de Montreal / Montreal Science Centre Foundation",
+        "bn": "888380722RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=888380722RR0001"
+      },
+      {
+        "label": "Heaven's Lighthouse Ministries International",
+        "bn": "761866276RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=761866276RR0001"
+      },
+      {
+        "label": "Royal City Science Centre",
+        "bn": "709356471RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=709356471RR0001"
+      },
+      {
+        "label": "Saskatchewan Science Centre Inc.",
+        "bn": "107956310RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=107956310RR0001"
+      },
+      {
+        "label": "Science North",
+        "bn": "107962979RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=107962979RR0001"
+      },
+      {
+        "label": "Space Place Planetarium Canada (Toronto)",
+        "bn": "702874512RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=702874512RR0001"
+      },
+      {
+        "label": "The Discovery Centre",
+        "bn": "108076662RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=108076662RR0001"
+      },
+      {
+        "label": "The Huntsman Marine Science Centre",
+        "bn": "118965557RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=118965557RR0001"
+      },
+      {
+        "label": "The Science East Association Inc.",
+        "bn": "897197943RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=897197943RR0001"
+      }
+    ],
+    "aliases": [
+      "science museums",
+      "planetarium",
+      "STEM",
+      "discovery centres",
+      "science centers"
+    ]
+  },
+  {
+    "id": "symphony-orchestras",
+    "title": "Symphony orchestras",
+    "description": "Compare selected orchestras across Canada, including Symphony Nova Scotia, the Orchestre symphonique de Montréal and the Vancouver Symphony Society. These are whole charity returns. Revenue can include gifts, grants and investment income alongside ticket sales. This selection groups accounts by subject. The organizations may be independent and the list is incomplete.",
+    "theme": true,
+    "reviewed": "December 6, 2026",
+    "sources": [
+      {
+        "label": "CRA charity listings and registration status",
+        "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/list-charities.html"
+      },
+      {
+        "label": "Annual CRA filing packages used for these profiles",
+        "url": "https://coolcode.ca/charityflows/manifest.json"
+      }
+    ],
+    "members": [
+      {
+        "label": "Calgary Philharmonic Society",
+        "bn": "118823863RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=118823863RR0001"
+      },
+      {
+        "label": "Chilliwack Symphony Orchestra",
+        "bn": "868586546RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=868586546RR0001"
+      },
+      {
+        "label": "Edmonton Symphony Orchestra Association",
+        "bn": "130509177RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=130509177RR0001"
+      },
+      {
+        "label": "Fredericton Symphony Orchestra",
+        "bn": "890804594RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=890804594RR0001"
+      },
+      {
+        "label": "Kamloops Symphony Society",
+        "bn": "118977305RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=118977305RR0001"
+      },
+      {
+        "label": "L'Orchestre Symphonique de Laval 1984 Inc.",
+        "bn": "103386140RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=103386140RR0001"
+      },
+      {
+        "label": "L'Orchestre Symphonique de Quebec",
+        "bn": "119069532RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119069532RR0001"
+      },
+      {
+        "label": "L'Orchestre Symphonique de Trois-Rivieres Inc.",
+        "bn": "119024438RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119024438RR0001"
+      },
+      {
+        "label": "Newfoundland Symphony Orchestra Association",
+        "bn": "122076227RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=122076227RR0001"
+      },
+      {
+        "label": "Okanagan Symphony Society",
+        "bn": "119066215RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119066215RR0001"
+      },
+      {
+        "label": "Orchestre Symphonique de Montreal/Montreal Symphony Orchestra",
+        "bn": "119069524RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119069524RR0001"
+      },
+      {
+        "label": "Ottawa Symphony Orchestra-L'Orchestre Symphonique D'Ottawa",
+        "bn": "119071876RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119071876RR0001"
+      },
+      {
+        "label": "Peterborough Symphony Orchestra",
+        "bn": "119092062RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119092062RR0001"
+      },
+      {
+        "label": "Prince Edward Island Symphony Society",
+        "bn": "119103216RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119103216RR0001"
+      },
+      {
+        "label": "Red Deer Symphony Orchestra Association",
+        "bn": "119112506RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119112506RR0001"
+      },
+      {
+        "label": "Regina Symphony Orchestra Inc.",
+        "bn": "119114353RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119114353RR0001"
+      },
+      {
+        "label": "Saskatoon Symphony Society",
+        "bn": "119141380RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119141380RR0001"
+      },
+      {
+        "label": "Surrey Symphony Society",
+        "bn": "119206738RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119206738RR0001"
+      },
+      {
+        "label": "Symphony Nova Scotia Society",
+        "bn": "119207900RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119207900RR0001"
+      },
+      {
+        "label": "The Toronto Symphony",
+        "bn": "105255335RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=105255335RR0001"
+      },
+      {
+        "label": "The Winnipeg Symphony Orchestra Inc.",
+        "bn": "105260673RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=105260673RR0001"
+      },
+      {
+        "label": "Thunder Bay Symphony Orchestra Association Inc.",
+        "bn": "119264331RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119264331RR0001"
+      },
+      {
+        "label": "Vancouver Symphony Society",
+        "bn": "119282283RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119282283RR0001"
+      },
+      {
+        "label": "Victoria Symphony Society",
+        "bn": "119285286RR0001",
+        "role": "chapter",
+        "note": "",
+        "url": "https://coolcode.ca/charityflows/#charity=119285286RR0001"
+      }
+    ],
+    "aliases": [
+      "classical music",
+      "orchestra",
+      "symphonies",
+      "orchestre symphonique",
+      "philharmonic",
+      "concerts",
+      "symphony"
+    ]
   }
 ]

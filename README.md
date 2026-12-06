@@ -16,6 +16,14 @@ The monthly build generates a static article for each group, a report directory,
 
 Review affiliations and unmatched entries in `scripts/groups.json` against the linked directories and CRA records. Update the roster review date on the comparison page when checking membership. The regular build validates distinct registration numbers and extracts the same filing histories for the presets. Custom groups load the full directory on demand.
 
+## Comparisons by subject
+
+The [community internet map](https://coolcode.ca/charityflows/groups/?group=community-internet#chapter-map) includes historical Free-Net filings. Compare 2005 with 2024 and check which accounts filed in each year. The report directory also covers lighthouse preservation, aviation museums, railway heritage, science centres and symphony orchestras.
+
+These six selections use named charity accounts in the CRA identification files, checked by registration number on December 6, 2026. They are incomplete and imply no shared governance. A filing address may differ from an exhibit, tower or service area. The same charity can fit multiple subjects. Older returns remain useful even when an account has no recent filing.
+
+For a new subject selection in `scripts/groups.json`, set `theme` to true and `reviewed` to the actual review date. Check each registration number, name and filing history. Use the existing local account role for included records and link each to its profile. The source package for each year is available from the report. Add aliases for common search terms and keep the scope visible in the description.
+
 ## Annual spending examples
 
 [Try the CRA disbursement quota calculator](https://coolcode.ca/charityflows/disbursement-quota/). It applies the ordinary full-year thresholds and rates for fiscal years beginning from January 2023. It does not establish compliance. It ignores credits, exceptional adjustments and short periods. Each annual package from 2024 onward supplies line 5900 and its own designation code. Where both are usable, the detail row appends a pair at index 9 containing the reported average in cents and the code. Earlier or missing amounts stay unavailable. Named examples use an exact dated filing key. The browser reads the same public shard as the profile. It does not send typed amounts to a server.
