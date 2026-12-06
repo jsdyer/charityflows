@@ -11,6 +11,9 @@ class GroupTests(unittest.TestCase):
         groups = json.loads((Path(__file__).parents[1] / 'scripts/groups.json').read_text())
         themes = {g['id']:g for g in groups if g.get('theme')}
         self.assertIn('community-internet', themes)
+        science = {m['bn']:m['label'] for m in themes['science-centres']['members']}
+        self.assertEqual(science['761560341RR0001'], 'The Prince Albert Science Centre Inc.')
+        self.assertNotIn('761866276RR0001', science)
         for group in themes.values():
             self.assertTrue(group['reviewed'])
             for member in group['members']:
