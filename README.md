@@ -1,12 +1,14 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
-Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Compare matching charities across groups, or open one report and explore its map. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
+Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
 <!-- /coolcode:guide -->
 
 [Open Charity Flows](https://coolcode.ca/charityflows/). Explore registered Canadian charities by name, business number, city, province, designation or recent reported revenue. Compare available fiscal periods, inspect qualified-donee gift values, and follow recipients where their reported charity business number exactly matches the index.
 
 [Group reports](https://coolcode.ca/charityflows/groups/reports/) link to [interactive comparisons](https://coolcode.ca/charityflows/groups/). Search the directory by familiar names as well as registered names. Sort either year or the change column in either direction. The CSV follows that order. The map uses the latest CRA province or territory for all years, and lists the filing cities. Service areas can differ. Shared links retain the selected region. The current roster is applied across years. National offices are optional. Each annual sum counts accounts with one return ending that year and an available figure. Change uses only accounts present in both years. These are nominal sums and transfers can appear twice. Missing matches are listed separately. Shared custom links include registration numbers.
+
+Group names and Open map go straight to the interactive map in the same tab. The selected province carries over. Use Back to return to filtered results. Map links keep the selected region when shared. Read report also works without JavaScript.
 
 The report finder searches group names, local aliases, registration numbers and filing locations. Its combined selection counts a registration once even when it belongs to several groups. National offices are optional in their own groups. The finder leaves them and unmatched entries out of combined selections. The filing address can differ from the service area. Custom groups support up to 250 accounts.
 

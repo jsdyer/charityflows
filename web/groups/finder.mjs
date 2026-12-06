@@ -11,7 +11,8 @@ const groups = Array.from(document.querySelectorAll('article[data-group]'),card=
     label,bn,role,province,city,revenue,period,
     text:fold([group.names,label,bn,province,provinces[province],city,name,...aliases].join(' '))
   }));
-  return {card,id,members};
+  const links=card.querySelectorAll('.map-link');
+  return {card,id,members,links,mapURL:links[0].href};
 });
 for(const [code,name] of Object.entries(provinces))area.add(new Option(name,code));
 function memberLink(m,id){
@@ -30,7 +31,7 @@ function update(){
   const accounts=new Set();
   let visible=0;
   const primary=[],others=[];
-  for(const {card,id,members} of groups){
+  for(const {card,id,members,links,mapURL} of groups){
     const matches=members.filter(m=>(!area.value||m.province===area.value)&&words.every(w=>m.text.includes(w)));
     card.hidden=!matches.length;
     if(card.hidden)continue;
@@ -41,14 +42,12 @@ function update(){
     (filtered&&!matches.some(m=>m.role==='chapter')?others:primary).push(card);
     box.hidden=!filtered;
     box.replaceChildren();
-    const map=new URL('../',location.href);
-    map.searchParams.set('group',id);
+    const map=new URL(mapURL);
     if(area.value){
       map.searchParams.set('region',area.value);
       if(!matches.some(m=>m.role==='chapter')&&matches.some(m=>m.role==='national'))map.searchParams.set('national','1');
-      map.hash='chapter-map';
     }
-    card.querySelector('.map-link').href=map;
+    for(const link of links)link.href=map;
     if(!filtered)continue;
     for(const m of matches)if(m.role==='chapter')accounts.add(m.bn);
     const list=document.createElement('ul');

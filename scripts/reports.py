@@ -41,13 +41,17 @@ def page(path, title, description, heading, body, built, article=True):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{url}">
 <link rel="icon" type="image/svg+xml" href="../../giving.svg"><meta name="theme-color" content="#30204a">
-<link rel="stylesheet" href="../../style.css?v=gifts"><link rel="stylesheet" href="../reports.css?v=2">
+<link rel="stylesheet" href="../../style.css?v=gifts"><link rel="stylesheet" href="../reports.css?v=3">
 <script type="application/ld+json">{schema}</script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
 <body><header><nav class="wrap mast"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="../../disbursement-quota/">Spending rules</a><a href="/">CoolCode.ca</a></nav>
 <div class="hero"><div class="wrap"><p>CHARITY FLOWS / CANADA</p><h1>{esc(heading)}</h1>
 <p>By Jeffrey Dyer · Data last updated <time data-coolcode-data-date datetime="{built}">{built}</time> UTC</p></div></div></header>
 <main class="wrap">{body}</main></body></html>'''
+
+
+def comparison(key, start, end):
+    return '../?' + urlencode(dict(group=key, year=end, **{'from':start}))
 
 
 def report(g, accounts, manifest, start, end):
@@ -63,7 +67,7 @@ def report(g, accounts, manifest, start, end):
     total = sum(amount(m,end) for m in usable) if usable else None
     title = f'{name} revenue, spending and assets, {start}–{end}'
     desc = f'Compare {len(local)} Canadian charity accounts for {name}. See revenue, spending and assets, check which returns are missing and open individual CRA filings.'
-    query = '../?' + urlencode(dict(group=key,year=end,**{'from':start}))
+    query = comparison(key, start, end)
     body = [f'<article><p class="lead">{esc(g["description"])}</p>',
             '<nav class="links">'+link('Compare years →',query,'go')+link('View map',query+'#chapter-map')+link('See individual returns','#returns')+'</nav>',
             f'<section class="numbers"><div><small>{end} reported revenue</small><strong>{money(total)}</strong>{len(usable)} of {len(local)} selected accounts</div>']
@@ -174,17 +178,19 @@ def write(dist, groups, accounts, manifest):
                 money(row[2]) if row else '—',f'{row[0]}_{row[1]}' if row else '',
                 account.get('name'),*m.get('aliases',[])
             ])
+        map_url = comparison(slug, start, end) + '#chapter-map'
         cards.append(f'''<article class="card" data-group="{slug}">
-<h2>{link(g["title"],"../"+slug+"/")}</h2><p class="scope-description">{esc(g["description"])}</p>
+<h2><a class="map-link" href="{esc(map_url)}" aria-label="{esc(g['title'])} map">{esc(g["title"])}</a></h2><p class="scope-description">{esc(g["description"])}</p>
 <p class="group-total"><b>{money(total)}</b> in {end} group revenue · {usable} of {count} accounts</p>
-<div class="matches" hidden></div><div class="links">{link("Read report","../"+slug+"/")}{link("Compare and map","../?group="+slug,"map-link")}</div></article>''')
+<div class="matches" hidden></div><div class="links"><a class="map-link go" href="{esc(map_url)}" aria-label="Open map for {esc(g['title'])}">Open map →</a><a href="../{slug}/" aria-label="Read report for {esc(g['title'])}">Read report</a></div></article>''')
         numbers=' '.join(m['bn'] for m in g['members'] if m['bn'])
         aliases=' '.join([g['title'],slug,*g.get('aliases',[]),*(word for m in g['members'] for word in [m['label'],*m.get('aliases',[])])])
         names={m['bn']:[m['label'],*m.get('aliases',[])] for m in g['members'] if m['bn']}
         labels=esc(json.dumps(names,ensure_ascii=False,separators=(',',':')))
         shortcuts.append(f'<a data-labels="{labels}" href="./groups/{slug}/" data-numbers="{numbers}" data-group="{esc(group_names)}" data-aliases="{esc(aliases)}">{esc(g["title"])}</a>')
     index=json.dumps(directory,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    intro=f'''<p class="lead">Try your city to compare local charities across groups, or open a report to see how one group changed over time.</p>
+    intro=f'''<p class="lead">Choose a group to open its map. Pick a province or territory to see local accounts, or read the report for a five-year comparison. Search your city to find charities across groups.</p>
+<noscript><p>The maps need JavaScript. Each Read report link opens the figures and individual returns without it.</p></noscript>
 <section class="finder panel" hidden aria-label="Find charity groups">
 <div class="fields"><label>Group, charity, city or registration number<input type="search" id="find" placeholder="Try Halifax, McGill or SPCA"></label>
 <label>Filing province or territory<select id="area"><option value="">Anywhere</option></select></label><button type="button" id="clear">Clear</button></div>
@@ -192,8 +198,8 @@ def write(dist, groups, accounts, manifest):
 <p id="found" role="status"></p><a class="go" id="combine" hidden></a>
 <p id="limits" hidden>Amounts show {end} revenue. A dash means no single figure. Compare includes each matched member once and skips national offices. Locations use the latest filing address.</p>
 </section>
-<nav class="links">{link('Explore the map','../')}{link('Choose your own charities','../?build=1#builder')}</nav>
-<script id="directory" type="application/json">{index}</script><script type="module" src="../finder.mjs"></script>'''
+<nav class="links">{link('Explore the map','../#chapter-map')}{link('Choose your own charities','../?build=1#builder')}</nav>
+<script id="directory" type="application/json">{index}</script><script type="module" src="../finder.mjs?v=2"></script>'''
     folder=dist/'groups/reports'
     folder.mkdir(exist_ok=True)
     (folder/'index.html').write_text(page(paths[2],'Canadian charity groups and chapter finances','Explore Canadian charity networks by local registration. Compare revenue, spending and assets across years with links to CRA returns.','Canadian charity groups',intro+'<div class="cards">'+''.join(cards)+'</div>',manifest['built'],False))

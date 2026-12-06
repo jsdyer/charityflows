@@ -24,3 +24,7 @@
 .cm-amounts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.35rem;font-variant-numeric:tabular-nums}
 @media(max-width:730px){.cm-layout{grid-template-columns:minmax(0,1fr)}}
 @media print{.cm-list{max-height:none;overflow:visible}.cm-figure{print-color-adjust:exact}}
+#map-group{margin:0;font-size:clamp(1.25rem,3vw,1.85rem);line-height:1.18;overflow-wrap:anywhere}
+.map-actions{display:flex;flex-wrap:wrap;gap:0 1rem;margin:.2rem 0 .75rem}
+.map-actions a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+#comparison-controls{scroll-margin-top:1rem}

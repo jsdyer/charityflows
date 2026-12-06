@@ -28,7 +28,8 @@ function profile(bn,p){
 }
 function save(){
   const url=new URL(location.href);
-  url.search='';url.hash='';
+  url.search='';
+  if(url.hash!=='#chapter-map')url.hash='';
   const q=url.searchParams;
   if(current===custom)q.set('accounts',members().map(m=>m.bn).join(','));
   else q.set('group',current.id);
@@ -197,7 +198,15 @@ function render(){
   ].filter(Boolean).join(' ');
   if(current!==custom)$('caution').append(' ',link('Check membership and gaps','#roster'),'.');
   if(current.id==='rasc')$('caution').append(' Sunshine Coast uses the CRA number. Its donation page lists a different one.');
-  renderMap($('chapter-map'),r.rows,{year,from,metric,profile,money});
+  const map=$('chapter-map');
+  renderMap(map,r.rows,{year,from,metric,profile,money});
+  const name=el('h2',current.title);
+  name.id='map-group';
+  const actions=el('nav',null,'map-actions');
+  actions.setAttribute('aria-label','Group map');
+  if(current!==custom)actions.append(link('Read report',$('story').href));
+  actions.append(link('Change group or years','#comparison-controls'),link('All groups','./reports/'));
+  map.prepend(name,actions);
   historyChart(list,metric,year);table(r,year,from);save();
 }
 
@@ -296,7 +305,11 @@ async function start(){
     catch{render();$('status').textContent='The shared group could not load. Showing the named group below instead.';}
   }else render();
   $('ready').hidden=false;
-  if(anchor==='#chapter-map')$('chapter-map').scrollIntoView();
+  if(anchor==='#chapter-map'){
+    const map=$('chapter-map');
+    map.focus({preventScroll:true});
+    map.scrollIntoView();
+  }
   if(params.get('build')==='1'){$('builder').open=true;$('builder').scrollIntoView();}
 }
 start().catch(()=>{$('status').textContent='The comparison could not open. Reload or return to Charity Flows.';});

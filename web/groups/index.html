@@ -5,8 +5,8 @@
 <meta name="description" content="Compare RASC astronomy centres and other Canadian charity groups by revenue, spending, assets and gifts. Map the accounts and open the filings behind each figure.">
 <link rel="canonical" href="https://coolcode.ca/charityflows/groups/">
 <link rel="icon" type="image/svg+xml" href="../giving.svg"><meta name="theme-color" content="#30204a">
-<link rel="stylesheet" href="../style.css?v=gifts"><link rel="stylesheet" href="groups.css?v=2"><link rel="stylesheet" href="map.css"><link rel="stylesheet" href="picker.css">
-<script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script><script type="module" src="app.mjs?v=3"></script>
+<link rel="stylesheet" href="../style.css?v=gifts"><link rel="stylesheet" href="groups.css?v=2"><link rel="stylesheet" href="map.css?v=2"><link rel="stylesheet" href="picker.css">
+<script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script><script type="module" src="app.mjs?v=4"></script>
 </head><body>
 <header><nav class="wrap mast"><a href="../">← Charity Flows</a><a href="/">CoolCode.ca</a></nav>
 <div class="hero"><div class="wrap"><h1>Compare charity groups</h1><p>Compare local chapters, foundations and other charities, even when they file under different names. Pick a group or build your own.</p>
@@ -15,7 +15,7 @@
 <p id="status" role="status">Opening the comparison…</p>
 <noscript><a href="./reports/">Read the group reports without JavaScript</a>. Enable JavaScript to compare accounts. <a href="../">Return to Charity Flows</a>.</noscript>
 <div id="ready" hidden>
-<div class="controls">
+<div class="controls" id="comparison-controls" tabindex="-1">
 <label>Charity group<select id="group"></select></label>
 <label>Measure<select id="metric"></select></label>
 <label>Starting year<select id="from"></select></label>
@@ -34,7 +34,7 @@
 <p class="hint">Choose a bar to change the selected year. The number of reporting accounts can change. A dash means no usable figures.</p>
 <div id="history" aria-labelledby="history-title" role="group"></div>
 <p id="year-note" class="hint"></p>
-<section id="chapter-map" aria-label="Accounts by province and territory"></section>
+<section id="chapter-map" tabindex="-1" aria-labelledby="map-group"></section>
 <div class="heading"><h3>Which accounts reported?</h3><label class="order-label">Order by<select id="order">
 <option value="now">Selected year · highest first</option><option value="now-low">Selected year · lowest first</option>
 <option value="before">Starting year · highest first</option><option value="before-low">Starting year · lowest first</option>

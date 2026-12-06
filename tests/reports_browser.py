@@ -38,6 +38,10 @@ with sync_playwright() as pw:
     page.set_default_timeout(90000)
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
+    from map_entry import check
+    for width in [320,1280]:
+        check(page,base,width)
+    page.set_viewport_size(dict(width=390,height=844))
     page.goto(base+'groups/reports/')
     page.get_by_role('button',name='Halifax',exact=True).click()
     page.select_option('#area','NS')

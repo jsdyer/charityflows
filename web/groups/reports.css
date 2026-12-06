@@ -23,3 +23,6 @@ details{margin:1rem 0}summary{cursor:pointer;font-weight:650}
 .matches ul{list-style:none;margin:0;padding:0}.matches li{margin:.2rem 0}.matches details{margin:.4rem 0}
 @media(max-width:680px){.finder .fields{grid-template-columns:1fr auto}.finder label:first-child{grid-column:1/-1}}
 .finder #limits{font-size:.88rem;max-width:90ch}.matches li+li{border-top:1px solid #c8d4bc;padding-top:.38rem;margin-top:.38rem}.matches b{white-space:nowrap}
+.card .links a{display:inline-flex;align-items:center;min-height:44px}
+.card .map-link.go{background:#30204a;color:white}
+.card .map-link.go:hover{background:#513676}
