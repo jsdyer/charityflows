@@ -44,7 +44,7 @@ def page(path, title, description, heading, body, built, article=True):
 <link rel="stylesheet" href="../../style.css?v=gifts"><link rel="stylesheet" href="../reports.css?v=2">
 <script type="application/ld+json">{schema}</script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
-<body><header><nav class="wrap mast"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="/">CoolCode.ca</a></nav>
+<body><header><nav class="wrap mast"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="../../disbursement-quota/">Spending rules</a><a href="/">CoolCode.ca</a></nav>
 <div class="hero"><div class="wrap"><p>CHARITY FLOWS / CANADA</p><h1>{esc(heading)}</h1>
 <p>By Jeffrey Dyer · Data last updated <time data-coolcode-data-date datetime="{built}">{built}</time> UTC</p></div></div></header>
 <main class="wrap">{body}</main></body></html>'''
@@ -151,7 +151,7 @@ def report(g, accounts, manifest, start, end):
 def write(dist, groups, accounts, manifest):
     end=int(max(manifest['sources']))-1
     start=end-5
-    paths=['','groups/','groups/reports/']
+    paths=['','groups/','groups/reports/','disbursement-quota/']
     cards=[]
     directory={}
     shortcuts=[]

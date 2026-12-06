@@ -1,7 +1,7 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
-Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Compare matching charities across groups, or open one report and explore its map. Sort either year and follow any amount to its filing.
+Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Compare matching charities across groups, or open one report and explore its map. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
 <!-- /coolcode:guide -->
 
 [Open Charity Flows](https://coolcode.ca/charityflows/). Explore registered Canadian charities by name, business number, city, province, designation or recent reported revenue. Compare available fiscal periods, inspect qualified-donee gift values, and follow recipients where their reported charity business number exactly matches the index.
@@ -13,6 +13,14 @@ The report finder searches group names, local aliases, registration numbers and 
 The monthly build generates a static article for each group, a report directory, search aliases and a project sitemap. Articles compare the penultimate package year with five years earlier to allow time for filings. The CoolCode sitemap index links to this project sitemap. Keep group IDs stable for article links. Run the Python and Node tests and serve the built output to `tests/reports_browser.py`, `tests/groups_browser.py`, `tests/map_browser.py` and `tests/history_browser.py`. Each accepts the site root URL as its argument. Push to main to build and deploy. Province outlines are generalized public-domain Natural Earth boundaries. The optional offline regeneration procedure is in `scripts/map_paths.py`.
 
 Review affiliations and unmatched entries in `scripts/groups.json` against the linked directories and CRA records. Update the roster review date on the comparison page when checking membership. The regular build validates distinct registration numbers and extracts the same filing histories for the presets. Custom groups load the full directory on demand.
+
+## Annual spending examples
+
+[Try the CRA disbursement quota calculator](https://coolcode.ca/charityflows/disbursement-quota/). It applies the ordinary full-year thresholds and rates for fiscal years beginning from January 2023. It does not establish compliance. It ignores credits, exceptional adjustments and short periods. Each annual package from 2024 onward supplies line 5900 and its own designation code. Where both are usable, the detail row appends a pair at index 9 containing the reported average in cents and the code. Earlier or missing amounts stay unavailable. Named examples use an exact dated filing key. The browser reads the same public shard as the profile. It does not send typed amounts to a server.
+
+An online build runs `scripts/quota_check.py` after indexing. A changed or unavailable CRA page or a due annual review raises a warning and marks the dated guide for review. Compare both guidance links and the CRA webinar, check the dates, thresholds, example values, exclusions and tax-year rules. Update the page, model, tests, reviewed text digests and review deadline after verification. The offline build skips remote comparisons. After building, serve dist and run `python3 tests/quota_browser.py http://localhost:8000/` to verify all five examples and the profile round trip.
+
+## Filing sources
 
 The Canada Revenue Agency publishes annual T3010 packages on the Open Government Portal. The archive uses 23 packages from [2003](https://open.canada.ca/data/en/dataset/2fd1ba9b-ef22-4454-b652-c3b8b522dfc3) through [2025](https://open.canada.ca/data/en/dataset/4b60228a-2b78-45d3-8e05-f7150b8fe8d8). Earlier forms use different line numbers. Newer files may gain filings or corrections. The index date records when CoolCode built this edition in UTC. Check each charity’s fiscal dates and current registration separately.
 

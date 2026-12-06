@@ -114,7 +114,13 @@ def annual(files, year):
         if BN.fullmatch(bn) and (name or account):
             names[bn] = [bn, name or account, province, city, status]
     financials = {}
-    for key, values in keyed_rows(files[year, "financial"], year, ("4700", "5100", "4200", "4350")):
+    fields = ("4700", "5100", "4200", "4350")
+    # Keep the designation from the same annual package as the reported average.
+    # A blank line 5900 must never fall back to total assets or an assumed zero.
+    averages = {}
+    if year >= 2024:
+        fields += ("5900",)
+    for key, values in keyed_rows(files[year, "financial"], year, fields):
         bn, end, _ = key
         if bn not in names:
             continue
@@ -123,7 +129,9 @@ def annual(files, year):
                 continue
         except ValueError:
             continue
-        financials[key] = [end, year, *map(number, values)]
+        financials[key] = [end, year, *map(number, values[:4])]
+        if year >= 2024:
+            averages[key] = number(values[4])
 
     gifts = defaultdict(dict)
     count = None
@@ -150,6 +158,9 @@ def annual(files, year):
             grant[2] += value
         grants = sorted(grouped.values(), key=lambda r: (-r[2], r[1]))
         finance.extend([len(grants), sum(r[2] for r in grants), grants[:GRANT_LIMIT]])
+    for key, value in averages.items():
+        if value is not None and value >= 0 and names[key[0]][4] in ("A", "B", "C"):
+            financials[key].append([value, names[key[0]][4]])
     return names, financials, count
 
 
@@ -246,6 +257,12 @@ def main():
         with ThreadPoolExecutor(max_workers=4) as pool:
             files = dict(pool.map(lambda work: acquire(work, base, args.input_dir is not None), jobs))
         publish(files, Path(scratch))
+    if args.input_dir is None:
+        if __package__:
+            from .quota_check import check
+        else:
+            from quota_check import check
+        check()
 
 
 if __name__ == "__main__":

@@ -1,11 +1,14 @@
 {
   "id": "charityflows",
   "title": "Charity Flows",
-  "description": "Find Canadian charities by familiar or registered names. Map charity groups, compare annual filings and follow gifts from 2003 to 2025.",
+  "description": "Find Canadian charities by familiar or registered names. Compare filings, follow gifts from 2003 to 2025 and try the CRA disbursement quota calculator.",
   "category": "disclosures",
   "tags": [
     "cra",
     "t3010",
+    "disbursement quota",
+    "charity spending requirements",
+    "line 5900",
     "charity",
     "donation",
     "qualified",
@@ -51,7 +54,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file.",
+    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file. The spending example uses separately reviewed CRA rules.",
     "cadence": "Monthly"
   }
 }

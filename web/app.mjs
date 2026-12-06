@@ -196,6 +196,14 @@ function drawPeriod() {
   if (!row) return;
   $('metrics').replaceChildren(...['Revenue','Expenditures','Assets','Liabilities'].map((label, i) => metric(label, row[2 + i])));
   $('report-source').href = manifest.sources[row[1]];
+  const basis = row[9];
+  $('quota-basis').textContent = basis
+    ? 'The 24-month property average on line 5900 was ' + money(basis[0]) + '.'
+    : 'Total assets alone cannot tell you how much a charity must spend.';
+  $('quota-link').textContent = basis ? 'Try this filing in the spending calculator' : 'Explore the annual spending rule';
+  $('quota-link').href = './disbursement-quota/' + (basis ? '#'+new URLSearchParams({
+    charity:charity[0], period:filingKey(historyRows,Number($('period').value))
+  }) : '');
   $('gift-title').textContent = 'Gifts to qualified donees · ' + row[0];
   $('grants-summary').textContent = row[6] == null
     ? 'CRA’s ' + row[1] + ' package has no recipient file. Gift amounts are unknown.'

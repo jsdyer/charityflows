@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canadian charity disbursement quota calculator | Charity Flows</title>
+<meta name="description" content="How much must a Canadian charity spend each year? Try the CRA’s 3.5% and 5% rules with real foundation filings. See why two charities with $50,000 can face different spending requirements.">
+<link rel="canonical" href="https://coolcode.ca/charityflows/disbursement-quota/">
+<meta property="og:title" content="How much must a Canadian charity spend each year?">
+<meta property="og:description" content="Try the annual spending rule with a real filing. Move across the $1 million mark and compare foundations with charitable organizations.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://coolcode.ca/charityflows/disbursement-quota/">
+<link rel="icon" href="../giving.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="./quota.css">
+<script type="module" src="./quota.mjs"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
+</head>
+<body data-tool="charityflows">
+<header><nav class="wrap mast"><a href="../">← Charity Flows</a><a href="../groups/reports/">Group reports</a><a href="https://coolcode.ca/">CoolCode</a></nav>
+<div class="hero"><div class="wrap"><div class="tag">CRA · Annual spending rules</div>
+<h1>How much must a Canadian charity spend each year?</h1>
+<p>For a foundation with a $10 million average investment portfolio, the basic annual spending requirement can be <strong>$485,000</strong>. Put the same value into a building it uses entirely for charitable programs and that building adds nothing to the calculation.</p>
+</div></div></header>
+<main class="wrap">
+<section class="panel" id="calculator" hidden>
+<h2 tabindex="-1" id="heading">Try the disbursement quota</h2>
+<p>Start with the average value of property outside direct program and administrative use over the preceding 24 months. All amounts are Canadian dollars. <button id="jump" type="button">Try a real filing ↓</button></p>
+<div class="samples" aria-label="Example property averages" role="group">
+<button type="button" data-value="25000">$25,000</button><button type="button" data-value="25001">$25,001</button><button type="button" data-value="50000">$50,000</button><button type="button" data-value="1000000">$1 million</button><button type="button" data-value="10000000">$10 million</button>
+</div>
+<div class="fields">
+<label>Average property value (CAD)<input id="amount" inputmode="decimal" value="10,000,000" autocomplete="off"></label>
+<label>CRA designation<select id="type"><option value="foundation">Public or private foundation</option><option value="organization">Charitable organization</option></select></label>
+</div>
+<p id="context" role="status">Illustrative amount. Choose a filing below to use a reported average.</p>
+<div aria-live="polite" aria-atomic="true">
+<p id="error" hidden></p>
+<div id="result">
+<div class="balance"><span>Base quota for one full year</span><strong id="total"></strong><span>Before adjustments or credits</span></div>
+<div class="breakdown"><div class="rail" aria-hidden="true"><i id="low"></i><i id="high"></i></div>
+<p id="first"></p><p id="upper"></p></div>
+<p id="comparison"></p>
+</div></div>
+<h3 id="examples" tabindex="-1">Try a real charity filing</h3>
+<p>The buttons load the charity’s reported property average from T3010 line 5900. We apply the ordinary full-year formula. A charity’s final requirement and whether it met that requirement depend on more information.</p>
+<div class="choices">
+<a href="#charity=108099979RR0001&amp;period=2025-03-31_2025">Terry Fox Foundation</a>
+<a href="#charity=108084419RR0001&amp;period=2025-03-31_2025">SickKids Foundation</a>
+<a href="#charity=119219814RR0001&amp;period=2025-03-31_2025">Canadian Red Cross</a>
+<a href="#charity=119281640RR0001&amp;period=2024-12-31_2024">Vancouver Foundation</a>
+<a href="#charity=817387277RR0001&amp;period=2024-12-31_2024">Mastercard Foundation</a>
+</div>
+<p><a href="../">Find another charity and open its filing</a>. The calculator link beside its assets uses line 5900 when available in packages from 2024 onward.</p>
+</section>
+<noscript><p>Enable JavaScript to change the amounts or load a filing. The examples below explain the same calculation.</p></noscript>
+<section class="panel"><h2>Why can one extra dollar change the answer?</h2>
+<p>A foundation crosses the threshold only when its average exceeds $25,000. A charitable organization must exceed $100,000. Once across, the rate applies from the first dollar. That makes the designation especially important for smaller charities.</p>
+<table><caption>Base annual quota on the same property average</caption>
+<thead><tr><th scope="col">Average</th><th scope="col">Foundation</th><th scope="col">Charitable organization</th></tr></thead>
+<tbody><tr><th scope="row">$25,000</th><td>$0</td><td>$0</td></tr>
+<tr><th scope="row">$50,000</th><td>$1,750</td><td>$0</td></tr>
+<tr><th scope="row">$1 million</th><td>$35,000</td><td>$35,000</td></tr>
+<tr><th scope="row">$10 million</th><td>$485,000</td><td>$485,000</td></tr></tbody></table>
+<p>The $1 million boundary works differently. Only the portion above it attracts 5%. In the $10 million example the first million contributes $35,000 at 3.5%, then the other nine million contribute $450,000.</p></section>
+<section class="panel"><h2>What counts toward the quota?</h2>
+<p>A charity can run its own programs, give to qualified donees or make qualifying grants to other recipients. A foundation can therefore meet part of its quota without a corresponding gift in the recipient table. Neither total expenses nor gifts alone establish compliance.</p>
+<h3>Why use a two-year average?</h3>
+<p>CRA uses values at the ends of two to eight equal periods spanning the 24 months before the fiscal year. Changing the number of periods requires written permission. A year-end balance sheet alone misses both the timing and the way a charity uses its assets. For example, a building with mixed uses may count only in part.</p>
+<h3>Can extra spending count in another year?</h3>
+<p>Yes. An excess may carry forward five years or back one year. The examples leave out these amounts, short fiscal periods, special transfers, approved reductions and older permissions to accumulate property. They assume the reported amount needs no adjustment. A zero base here says nothing about other obligations.</p>
+<h3>Sources and scope</h3>
+<!-- source check -->
+<p>Rules reviewed 6 December 2026 for fiscal years starting on or after 1 January 2023. Figures round to cents. Filing links use the designation from that annual CRA package. Check the original return and current guidance for an actual charity.</p>
+<ul><li><a href="https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/operating-a-registered-charity/annual-spending-requirement-disbursement-quota/disbursement-quota-calculation.html">CRA calculation, valuation periods and property exclusions</a></li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/operating-a-registered-charity/annual-spending-requirement-disbursement-quota/disbursement-quota-shortfalls-excesses.html">CRA rules for shortfalls and excess spending</a></li>
+<li><a href="https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/charities-video-gallery/webinar-disbursement-quota.html">CRA walkthrough of exceptions and reporting</a></li>
+<li>Open Government annual T3010 files for <a href="https://open.canada.ca/data/en/dataset/80c00cdb-1358-415c-bb8b-0de7f12675b8">2024</a> and <a href="https://open.canada.ca/data/en/dataset/4b60228a-2b78-45d3-8e05-f7150b8fe8d8">2025</a>. Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>.</li></ul>
+<p>Amounts you enter stay in this page. Opening an example downloads public filing data from CoolCode.</p>
+<a href="../">Explore actual gifts and expenses</a> · <a href="/connections/company-costs/">Try more financial questions</a>
+</section></main></body></html>

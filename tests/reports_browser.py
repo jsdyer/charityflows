@@ -13,7 +13,8 @@ with sync_playwright() as pw:
     ctx=browser.new_context(java_script_enabled=False,ignore_https_errors=bool(proxy))
     groups=ctx.request.get(base+'groups/data.json').json()['groups']
     urls=[n.text for n in ET.fromstring(ctx.request.get(base+'sitemap.xml').body()).findall('.//{*}loc')]
-    assert len(urls)==len(set(urls))==len(groups)+3
+    assert len(urls)==len(set(urls))==len(groups)+4
+    assert public+'disbursement-quota/' in urls
     page=ctx.new_page()
     def fits():
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),page.url

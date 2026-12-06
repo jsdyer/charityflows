@@ -12,6 +12,7 @@
 <a class="skip" href="#main">Skip to search</a>
 <header><nav class="wrap mast" aria-label="Site"><a href="https://coolcode.ca/#workbench">CoolCode.ca</a><a href="https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/bscSrch">Official charity search ↗</a></nav>
 <div class="hero home"><div class="wrap"><div class="identity"><h1>Charity Flows</h1><p>Look up a Canadian charity, compare local chapters and see where their gifts went.</p><p class="stamp"><strong>Index last updated</strong> <time data-coolcode-data-date datetime="{{built}}">{{built}}</time> UTC · CRA files 2003–2025</p></div><section class="chapter-invite" aria-label="Compare charities"><strong>Compare charity groups</strong> <a href="./groups/reports/">Find groups by name or city</a> <a href="./groups/">Compare years and explore the map</a> <a href="./groups/?build=1#builder">Build your own group</a>
+<a href="./disbursement-quota/">How much must a charity spend each year?</a>
 <details><summary>Find a familiar organization, from RASC to United Way</summary><div id="group-list"><!-- group shortcuts --></div></details></section>
 </div></div></header>
 <main id="main" class="wrap">
@@ -36,6 +37,7 @@
   <div id="designation-label" class="metadata"></div><h2 id="title" tabindex="-1"></h2><div id="related-groups" hidden></div>
   <div class="list"><label>Fiscal period ending<select id="period"></select></label></div>
   <div id="metrics" class="metrics"></div>
+  <p class="muted"><span id="quota-basis"></span> <a id="quota-link" href="./disbursement-quota/">Explore the annual spending rule</a></p>
   <div class="actions"><a id="report-source" target="_blank" rel="noopener noreferrer">Official source dataset ↗</a><button id="copy" type="button">Copy link</button></div>
   <p id="action-status" role="status"></p>
   <div id="gift-flow" hidden></div>
@@ -54,4 +56,4 @@
 </section>
 </div></main>
 <footer><div class="wrap">Names and designations use the latest available directory entry. Charities report their own figures. Check current registration with CRA. The archive begins in 2003, when the financial form changed. Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Original publisher is the Canada Revenue Agency. View the official annual datasets <span id="source-list"></span>. Organization identities and gift entries come from filed data. <a href="https://github.com/jsdyer/charityflows">Project source</a> <a href="https://coolcode.ca/report/?tool=charityflows" referrerpolicy="no-referrer">Report an issue</a></div></footer>
-<script type="module" src="./app.mjs?v=gifts"></script></body></html>
+<script type="module" src="./app.mjs?v=quota"></script></body></html>

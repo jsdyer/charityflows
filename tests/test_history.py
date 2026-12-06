@@ -30,7 +30,7 @@ class History(unittest.TestCase):
         form = ",Form ID" if year >= 2009 else ""
         value = ",23" if form else ""
         files = self.source(year, "identity", "BN,Designation,Legal Name,Account Name,City,Province\nDONOR,A,Fondation été,,Québec,QC\n")
-        files.update(self.source(year, "financial", f"BN,FPE{form},4700,5100,4200,4350\nDONOR,{year}-06-30{value},100,-5,200,\n"))
+        files.update(self.source(year, "financial", f"BN,FPE{form},4700,5100,4200,4350,5900\nDONOR,{year}-06-30{value},100,-5,200,,\n"))
         return files
 
     def test_legacy_joins_by_date_and_preserves_accents(self):
@@ -51,8 +51,26 @@ class History(unittest.TestCase):
         files.update(self.source(2025, "gifts", "BN,FPE,Form ID,#,Donee BN,Donee Name,Total Gifts\nDONOR,2025-06-30,99,1,,Other form,999\n"))
         self.assertEqual(next(iter(build.annual(files, 2025)[1].values()))[6:], [0,0,[]])
 
+    def test_quota_basis_and_package_designation(self):
+        files = self.package(2024)
+        path = files[2024, "financial"]
+        for field,expected in [("", []), ("0", [[0,"A"]]), ("-100", []), ("50000", [[5000000,"A"]])]:
+            path.write_bytes(path.read_bytes().rstrip().rsplit(b",",1)[0]+b","+field.encode()+b"\n")
+            row = next(iter(build.annual(files,2024)[1].values()))
+            self.assertEqual(row[9:],expected)
+
     def test_registry(self):
         self.assertEqual(sorted(build.SOURCES), list(range(2003,2026)))
         self.assertEqual([y for y in build.SOURCES if not build.source_url(y,'gifts')], [2011])
         for y in build.SOURCES:
             self.assertTrue(build.source_url(y, 'financial').endswith('.csv'))
+
+class Guidance(unittest.TestCase):
+    def test_digest_ignores_formatting_but_flags_changed_threshold(self):
+        from scripts.quota_check import digest
+        a='<main><h1>Quota</h1><p>$25,000 &amp; up</p></main>'
+        b=a.replace('$25,000','<b>$25,000</b>  ')
+        self.assertEqual(digest(a),digest(b))
+        self.assertNotEqual(digest(a),digest(a.replace('25,000','35,000')))
+        with self.assertRaises(ValueError):
+            digest('No source content')
