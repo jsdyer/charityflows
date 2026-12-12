@@ -236,7 +236,11 @@ def publish(files, scratch):
     }))
     page = dist / "index.html"
     markup = page.read_text().replace("{{built}}", built)
-    page.write_text(markup.replace("<!-- england-wales -->", england_wales.render(dist)))
+    page.write_text(markup)
+    view = dist / "england-wales" / "index.html"
+    if view.is_file():
+        content = view.read_text(encoding="utf-8")
+        view.write_text(content.replace("<!-- england-wales -->", england_wales.render(dist)), encoding="utf-8")
     write_groups(dist)
     print(f"Wrote {len(directory):,} charities and {filings:,} filings", flush=True)
 

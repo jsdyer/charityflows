@@ -7,6 +7,8 @@ The England and Wales section shows three charities' latest reported income and 
 
 ## England and Wales register profiles
 
+Open [England and Wales](https://coolcode.ca/charityflows/england-wales/) in the navigation above the main tool.
+
 The [Charity Commission API](https://api-portal.charitycommission.gov.uk/) supplies three profiles through `GET /register/api/allcharitydetailsV2/{registeredNumber}/0`. The suffix selects the main charity. Actions reads `UK_CHARITY_COMMISSION_API_KEY` for the subscription header. To update the selection, edit `scripts/england-wales.json` and run `python scripts/england_wales.py`.
 
 The public subset in `web/sources/england-wales.json` includes registered number, organisation number, name, registration status, latest period end and amounts in GBP. Link to the official profile by organisation number. A future registry comparison can reuse these identifiers alongside a jurisdiction field. Canadian gift flows and Canadian-dollar charts use CRA data. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).

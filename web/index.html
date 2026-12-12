@@ -8,13 +8,14 @@
 <meta property="og:description" content="Compare reported finances across fiscal periods and follow gifts between Canadian charities using CRA T3010 filings.">
 <meta property="og:url" content="https://coolcode.ca/charityflows/">
 <meta property="og:type" content="website">
-</head><body>
+<script defer src="./feature-route.js"></script></head><body>
 <a class="skip" href="#main">Skip to search</a>
-<header><nav class="wrap mast" aria-label="Site"><a href="https://coolcode.ca/#workbench">CoolCode.ca</a><a href="#england-wales">England and Wales</a><a href="https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/bscSrch">Official charity search ↗</a></nav>
+<header><nav class="wrap mast" aria-label="Site"><a href="https://coolcode.ca/#workbench">CoolCode.ca</a><a href="https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/bscSrch">Official charity search ↗</a></nav>
 <div class="hero home"><div class="wrap"><div class="identity"><h1>Charity Flows</h1><p>Look up a Canadian charity, compare local chapters and see where their gifts went.</p><p class="stamp"><strong>Index last updated</strong> <time data-coolcode-data-date datetime="{{built}}">{{built}}</time> UTC · CRA files 2003–2025</p></div><section class="chapter-invite" aria-label="Compare charities"><strong>Compare charity groups</strong> <a href="./groups/reports/">Find groups by name or city</a> <a href="./groups/">Compare years and explore the map</a> <a href="./groups/?build=1#builder">Build your own group</a>
 <a href="./disbursement-quota/">How much must a charity spend each year?</a>
 <details><summary>Find a familiar organization, from RASC to United Way</summary><div id="group-list"><!-- group shortcuts --></div></details></section>
 </div></div></header>
+<nav class="tool-views" aria-label="Tool views"><a href="./" aria-current="page">Canada</a><a href="./england-wales/">England and Wales</a></nav>
 <main id="main" class="wrap">
 <section class="coverage" aria-label="Data coverage"><div id="data-status" class="metadata" role="status">Opening filing directory…</div><details><summary>Coverage and missing filings</summary><p class="muted">Some charities have stopped filing. Check the latest date beside each name. The 2025 file can still grow. CRA’s 2011 package lists finances but omits the recipient file.</p></details></section>
 <div class="split" style="margin-top:1rem">
@@ -54,7 +55,7 @@
   <button id="grant-export" type="button">Export displayed gifts as CSV</button>
  </div>
 </section>
-</div><section id="england-wales" class="panel" aria-labelledby="commission-title"><h2 id="commission-title">England and Wales · Charity finances</h2><p>See the latest reported income and expenditure for three registered charities. Each profile links to the official register and uses pounds sterling (£). The Canadian directory above uses CRA filings and Canadian dollars.</p><details><summary>View the three register profiles</summary><!-- england-wales --></details><p>Source: <a href="https://register-of-charities.charitycommission.gov.uk/">Charity Commission for England and Wales</a>. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p></section>
+</div>
 </main>
 <footer><div class="wrap">Names and designations use the latest available directory entry. Charities report their own figures. Check current registration with CRA. The archive begins in 2003, when the financial form changed. Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Original publisher is the Canada Revenue Agency. View the official annual datasets <span id="source-list"></span>. Organization identities and gift entries come from filed data. <a href="https://github.com/jsdyer/charityflows">Project source</a> <a href="https://coolcode.ca/report/?tool=charityflows" referrerpolicy="no-referrer">Report an issue</a></div></footer>
 <script type="module" src="./app.mjs?v=quota"></script></body></html>
