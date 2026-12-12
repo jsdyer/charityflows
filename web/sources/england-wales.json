@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "number": 209603,
+      "organisation": 209603,
+      "name": "THE ROYAL NATIONAL LIFEBOAT INSTITUTION",
+      "status": "R",
+      "period_end": "2025-12-31",
+      "income_gbp": 286700000,
+      "expenditure_gbp": 258100000
+    },
+    {
+      "number": 220949,
+      "organisation": 220949,
+      "name": "THE BRITISH RED CROSS SOCIETY",
+      "status": "R",
+      "period_end": "2025-12-31",
+      "income_gbp": 293500000,
+      "expenditure_gbp": 304700000
+    },
+    {
+      "number": 213890,
+      "organisation": 213890,
+      "name": "THE SAVE THE CHILDREN FUND",
+      "status": "R",
+      "period_end": "2025-12-31",
+      "income_gbp": 262508000,
+      "expenditure_gbp": 275822000
+    }
+  ],
+  "checked_at": "2026-12-12T01:38:10+00:00"
+}
