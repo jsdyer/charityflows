@@ -1,15 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>England and Wales · Charity finances · Charity Flows · CoolCode</title><link rel="canonical" href="https://coolcode.ca/charityflows/england-wales/">
+<title>UK charity finances · Charity Flows · CoolCode</title><link rel="canonical" href="https://coolcode.ca/charityflows/england-wales/">
 <link rel="stylesheet" href="../style.css"><script defer src="/assets/tool-layout.js" referrerpolicy="no-referrer"></script>
 </head><body>
-<header><nav class="wrap mast" aria-label="Site"><a href="https://coolcode.ca/#workbench">CoolCode.ca</a><a href="https://register-of-charities.charitycommission.gov.uk/en/charity-search">Official charity search ↗</a></nav></header>
-<nav class="tool-views" aria-label="Tool views"><a href="../">Canada</a><a href="./" aria-current="page">England and Wales</a></nav>
-<main class="source-view" id="main"><h1>England and Wales · Charity finances</h1>
-<p id="uk-size">Search registered main charities in England and Wales by name or charity number.</p>
-<form id="uk-form"><label for="uk-query">Charity name or registration number</label> <input id="uk-query" type="search" placeholder="e.g. air ambulance"> <button>Search the register</button></form>
-<p>Try <button type="button" data-uk-example="air ambulance">Air ambulance</button> <button type="button" data-uk-example="foodbank">Foodbank</button></p>
-<p>Choose up to two charities to compare their latest reported income and expenditure in pounds. Check each financial year end when comparing filings.</p>
+<header><nav class="wrap mast" aria-label="Site"><a href="https://coolcode.ca/#workbench">CoolCode.ca</a><a href="https://register-of-charities.charitycommission.gov.uk/en/charity-search">England and Wales register ↗</a></nav></header>
+<nav class="tool-views" aria-label="Tool views"><a href="../">Canada</a><a href="./" aria-current="page">UK charities</a></nav>
+<main class="source-view" id="main"><h1>UK charity finances</h1>
+<p id="uk-size">Search three UK charity registers by name or registration number.</p>
+<form id="uk-form"><label>Register<select id="uk-register"><option value="all">All UK registers</option><option value="ew">England and Wales</option><option value="sc">Scotland</option><option value="ni">Northern Ireland</option></select></label><div><label for="uk-query">Charity name or registration number</label> <input id="uk-query" type="search" placeholder="Try astronomy or SC022968"></div><button>Search</button></form>
+<p>Try <button type="button" data-uk-example="astronom">Astronomy societies</button> <button type="button" data-uk-example="air ambulance">Air ambulance</button> <button type="button" data-uk-example="foodbank">Foodbank</button></p>
+<p>Choose two registrations to compare their latest reported figures in pounds. Check the year ends. A charity can be registered in more than one part of the UK.</p>
 <p id="uk-status" role="status"></p><div id="uk-compare" class="uk-comparison"></div><ul id="uk-results"></ul>
-<details><summary>Three example filings checked with the register API</summary><!-- england-wales --></details><p>Source: <a href="https://register-of-charities.charitycommission.gov.uk/">Charity Commission for England and Wales</a>. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
-<p><a href="https://register-of-charities.charitycommission.gov.uk/register/full-register-download">Download the Charity Commission source register</a></p><script type="module" src="directory.mjs"></script></main></body></html>
+<details><summary>Three example filings from the England and Wales API</summary><!-- england-wales --></details><p>The <strong>Republic of Ireland</strong> has a separate <a href="https://www.charitiesregulator.ie/en/information-for-the-public/search-the-charities-register">Irish charities register ↗</a>.</p>
+<details><summary>Registers and reporting dates</summary>
+<p id="uk-dates"></p>
+<p>England and Wales includes registered main charities. The Northern Ireland extract excludes removed entries. A missing financial year means we could not verify a filing for the amount.</p>
+<p><a href="https://www.charitycommissionni.org.uk/charity-search/">Charity Commission for Northern Ireland</a> · <a href="https://www.oscr.org.uk/about-charities/search-the-register/download-the-scottish-charity-register/">Scottish Charity Register</a> · <a href="https://register-of-charities.charitycommission.gov.uk/">Charity Commission for England and Wales</a>. Contains information from the Scottish Charity Register supplied by the Office of the Scottish Charity Regulator and licensed under the Open Government Licence v.3.0. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+<p><a href="https://register-of-charities.charitycommission.gov.uk/register/full-register-download">Download the Charity Commission source register</a></p></details><script type="module" src="directory.mjs"></script></main></body></html>

@@ -2,14 +2,16 @@
 
 <!-- coolcode:guide -->
 Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
-Search the England and Wales register by charity name or number. Select two main charities to compare income, expenditure and financial year ends in pounds.
+Search the UK registers for England and Wales, Scotland and Northern Ireland. Try “astronom” to find astronomy societies. Choose two registrations to compare income, expenditure and year ends in pounds.
 <!-- /coolcode:guide -->
 
-## England and Wales register profiles
+## UK charity registers
 
 The searchable directory comes from the [Charity Commission full register extract](https://register-of-charities.charitycommission.gov.uk/register/full-register-download). The collector refreshes it weekly, including registered main charities. Responding to a search loads public organisation names and registration numbers. Selecting a charity loads its reporting period, income, expenditure and official profile identifier. The shared URL retains the selected pair.
 
-Open [England and Wales](https://coolcode.ca/charityflows/england-wales/) in the navigation above the main tool.
+The [Scottish Charity Register](https://www.oscr.org.uk/about-charities/search-the-register/download-the-scottish-charity-register/) and [Charity Commission for Northern Ireland](https://www.charitycommissionni.org.uk/charity-search/) provide the other two public extracts. The collector keeps names, registration identifiers, financial period ends and two amounts. It excludes removed NI registrations, retains leading zeros and omits amounts without a period end. Registrations can overlap across registers. The Republic of Ireland has its own regulator. Contains information from the Scottish Charity Register supplied by the Office of the Scottish Charity Regulator and licensed under the [Open Government Licence v.3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+Open [UK charities](https://coolcode.ca/charityflows/england-wales/) in the navigation above the main tool.
 
 The [Charity Commission API](https://api-portal.charitycommission.gov.uk/) supplies three profiles through `GET /register/api/allcharitydetailsV2/{registeredNumber}/0`. The suffix selects the main charity. Actions reads `UK_CHARITY_COMMISSION_API_KEY` for the subscription header. To update the selection, edit `scripts/england-wales.json` and run `python scripts/england_wales.py`.
 

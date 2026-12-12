@@ -54,7 +54,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file. The spending example uses separately reviewed CRA rules. The England and Wales register provides the latest reported GBP finances for registered main charities.",
+    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file. The spending example uses separately reviewed CRA rules. Three UK registers provide the latest GBP filings for England and Wales, Scotland and Northern Ireland. The same charity can have multiple registrations.",
     "cadence": "Monthly"
   }
 }
