@@ -32,6 +32,9 @@ jobs:
         env:
           UK_CHARITY_COMMISSION_API_KEY: ${{ secrets.UK_CHARITY_COMMISSION_API_KEY }}
         run: python3 scripts/england_wales.py
+      - name: Refresh the public charity search index when due
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: python3 scripts/uk_directory.py
       - name: Build the static application
         run: |
           if test -f requirements.txt; then
@@ -59,7 +62,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: public-source-record
-          path: web/sources/england-wales.json
+          path: |
+            web/sources/england-wales.json
+            web/sources/uk-directory/
           retention-days: 1
       - uses: actions/upload-pages-artifact@v5
         with:
@@ -83,7 +88,8 @@ jobs:
         run: |
           mkdir -p web/sources
           cp public-record/england-wales.json web/sources/england-wales.json
-          git add -- web/sources/england-wales.json
+          cp -r public-record/uk-directory web/sources/
+          git add -- web/sources/england-wales.json web/sources/uk-directory
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
