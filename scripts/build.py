@@ -176,8 +176,10 @@ def paired(path, obj):
 
 def publish(files, scratch):
     if __package__:
+        from . import england_wales
         from .groups import write as write_groups
     else:
+        import england_wales
         from groups import write as write_groups
     dist = ROOT / "dist"
     # Partition one annual package at a time. Retain only the fields displayed
@@ -233,7 +235,8 @@ def publish(files, scratch):
         "giftSources": {yr: source_url(yr, "gifts") for yr in SOURCES},
     }))
     page = dist / "index.html"
-    page.write_text(page.read_text().replace("{{built}}", built))
+    markup = page.read_text().replace("{{built}}", built)
+    page.write_text(markup.replace("<!-- england-wales -->", england_wales.render(dist)))
     write_groups(dist)
     print(f"Wrote {len(directory):,} charities and {filings:,} filings", flush=True)
 

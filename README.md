@@ -2,7 +2,14 @@
 
 <!-- coolcode:guide -->
 Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
+The England and Wales section shows three charities' latest reported income and expenditure in pounds.
 <!-- /coolcode:guide -->
+
+## England and Wales register profiles
+
+The [Charity Commission API](https://api-portal.charitycommission.gov.uk/) supplies three profiles through `GET /register/api/allcharitydetailsV2/{registeredNumber}/0`. The suffix selects the main charity. Actions reads `UK_CHARITY_COMMISSION_API_KEY` for the subscription header. To update the selection, edit `scripts/england-wales.json` and run `python scripts/england_wales.py`.
+
+The public subset in `web/sources/england-wales.json` includes registered number, organisation number, name, registration status, latest period end and amounts in GBP. Link to the official profile by organisation number. A future registry comparison can reuse these identifiers alongside a jurisdiction field. Canadian gift flows and Canadian-dollar charts use CRA data. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 [Open Charity Flows](https://coolcode.ca/charityflows/). Explore registered Canadian charities by name, business number, city, province, designation or recent reported revenue. Compare available fiscal periods, inspect qualified-donee gift values, and follow recipients where their reported charity business number exactly matches the index.
 

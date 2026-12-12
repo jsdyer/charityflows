@@ -18,11 +18,20 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    outputs:
+      captured: ${{ steps.record.outputs.saved }}
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - uses: actions/configure-pages@v5
+      - name: Refresh England and Wales charity register
+        id: external
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          UK_CHARITY_COMMISSION_API_KEY: ${{ secrets.UK_CHARITY_COMMISSION_API_KEY }}
+        run: python3 scripts/england_wales.py
       - name: Build the static application
         run: |
           if test -f requirements.txt; then
@@ -40,10 +49,47 @@ jobs:
           if (( ${#tests[@]} )); then
             node --test "${tests[@]}"
           fi
+      - name: Check source record for retention
+        id: record
+        if: github.ref == 'refs/heads/main' && steps.external.outcome == 'success'
+        run: |
+          if test -s web/sources/england-wales.json; then echo 'saved=true' >> "$GITHUB_OUTPUT"; fi
+      - name: Save verified public source record
+        if: github.ref == 'refs/heads/main' && steps.external.outcome == 'success' && hashFiles('web/sources/england-wales.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-source-record
+          path: web/sources/england-wales.json
+          retention-days: 1
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
+  retain:
+    needs: build
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.captured == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: public-source-record
+          path: public-record
+      - name: Retain validated public record for offline builds
+        run: |
+          mkdir -p web/sources
+          cp public-record/england-wales.json web/sources/england-wales.json
+          git add -- web/sources/england-wales.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh England and Wales charity register'
+            git push origin HEAD:main
+          fi
   deploy:
     needs: build
     runs-on: ubuntu-latest
