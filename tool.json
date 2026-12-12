@@ -54,7 +54,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file. The spending example uses separately reviewed CRA rules. Selected England and Wales profiles report figures in GBP.",
+    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file. The spending example uses separately reviewed CRA rules. The England and Wales register provides the latest reported GBP finances for registered main charities.",
     "cadence": "Monthly"
   }
 }

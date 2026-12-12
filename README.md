@@ -2,10 +2,12 @@
 
 <!-- coolcode:guide -->
 Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
-The England and Wales section shows three charities' latest reported income and expenditure in pounds.
+Search the England and Wales register by charity name or number. Select two main charities to compare income, expenditure and financial year ends in pounds.
 <!-- /coolcode:guide -->
 
 ## England and Wales register profiles
+
+The searchable directory comes from the [Charity Commission full register extract](https://register-of-charities.charitycommission.gov.uk/register/full-register-download). The collector refreshes it weekly, including registered main charities. Responding to a search loads public organisation names and registration numbers. Selecting a charity loads its reporting period, income, expenditure and official profile identifier. The shared URL retains the selected pair.
 
 Open [England and Wales](https://coolcode.ca/charityflows/england-wales/) in the navigation above the main tool.
 
