@@ -59,6 +59,23 @@ class History(unittest.TestCase):
             row = next(iter(build.annual(files,2024)[1].values()))
             self.assertEqual(row[9:],expected)
 
+    def test_roster_gifts_retain_all_source_lines_without_enlarging_profiles(self):
+        from collections import defaultdict
+        files = self.package(2024)
+        csv = "BN,FPE,Form ID,#,Donee BN,Donee Name,Total Gifts\n"
+        csv += "".join(f"DONOR,2024-06-30,23,{i},{100000000+i}RR0001,Recipient {i},1\n"
+                       for i in range(build.GRANT_LIMIT + 1))
+        csv += "DONOR,2024-06-30,23,99,100000000RR0001,Recipient 0,5\n"
+        files.update(self.source(2024, "gifts", csv))
+        row = next(iter(build.annual(files,2024,{self.bn})[1].values()))
+        transfers = defaultdict(dict)
+        build.group_details(self.bn,[row],transfers)
+        gifts = transfers['2024'][self.bn + '/2024-06-30_2024']
+        self.assertEqual(len(gifts),build.GRANT_LIMIT+1)
+        self.assertEqual(gifts[0][2:],[600,['0','99']])
+        self.assertEqual(sum(g[2] for g in gifts), row[7])
+        self.assertEqual(row, next(iter(build.annual(files,2024)[1].values())))
+
     def test_registry(self):
         self.assertEqual(sorted(build.SOURCES), list(range(2003,2026)))
         self.assertEqual([y for y in build.SOURCES if not build.source_url(y,'gifts')], [2011])

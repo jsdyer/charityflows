@@ -50,7 +50,8 @@ def write(dist):
         raise ValueError('Missing group filing history')
     output = dist / 'groups'
     (output / 'data.json').write_text(json.dumps(dict(groups=groups, accounts=accounts, built=manifest['built'],
-        sources=manifest['sources'], buckets=manifest['buckets']), ensure_ascii=False, separators=(',', ':')))
+        sources=manifest['sources'], buckets=manifest['buckets'],
+        giftSources=manifest['giftSources'], grantLimit=manifest['grantLimit']), ensure_ascii=False, separators=(',', ':')))
     (output / 'data.json.gz').write_bytes(gzip.compress((output / 'data.json').read_bytes(), mtime=0))
     page = output / 'index.html'
     page.write_text(page.read_text().replace('{{built}}', manifest['built']))

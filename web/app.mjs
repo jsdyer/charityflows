@@ -234,7 +234,7 @@ function navigate(row) {
   if (charity?.[0] !== row[0]) history.pushState(null, '', location.href);
   open(row);
 }
-async function open(row, savedPeriod, jump = true) {
+async function open(row, savedPeriod, jump = true, target = null) {
   $('example-flow').hidden = $('see-example').hidden = true;
   charity = row; historyRows = []; grantTable = [];
   const ticket = ++request;
@@ -256,12 +256,29 @@ async function open(row, savedPeriod, jump = true) {
   reportLinks('related-groups','Compare this charity with others',reports.filter(g=>g.numbers.has(row[0])));
   $('designation-label').textContent = [row[0], statuses[row[4]], locationFor(row)].filter(Boolean).join(' · ');
   $('period').replaceChildren(...historyRows.map((r, i) => option(r[0] + ' · dataset ' + r[1], i)));
-  const position = filingIndex(historyRows, savedPeriod);
+  let position = filingIndex(historyRows, savedPeriod);
+  const targetYear = target?.get('year');
+  if (!savedPeriod && /^\d{4}$/.test(targetYear)) {
+    const hits = historyRows.map((r,i)=>r[0].slice(0,4)===targetYear ? i : -1).filter(i=>i>=0);
+    position = hits.length===1 ? hits[0] : -1;
+  }
   $('period').value = String(Math.max(0, position));
   $('action-status').textContent = position < 0 ? 'The linked filing is unavailable. Showing the latest available filing.' : '';
+  if (position < 0 && targetYear) {
+    $('action-status').textContent = 'No unique filing ending in the requested year. Showing the latest available filing.';
+  }
   $('placeholder').hidden = true;
   $('view').hidden = false;
   drawPeriod();
+  if (position >= 0 && savedPeriod && target?.has('gift')) {
+    const i = Number(target.get('gift')) - 1;
+    const gift = grantTable[i];
+    if (Number.isInteger(i) && gift && target.get('to') === gift[0] && target.get('cents') === String(gift[2])) {
+      focusGift(i, historyRows[position]);
+      return;
+    }
+    $('action-status').textContent = 'The linked gift could not be matched in this edition. Review the donor filing below.';
+  }
   if (jump) {
     $('title').focus({preventScroll:true});
     $('detail').scrollIntoView({block:'start'});
@@ -291,6 +308,10 @@ async function init() {
     perPage = 15;
     timer = setTimeout(() => drawList(), 120);
   }
+  $('find-charity').onclick = () => {
+    $('query').focus({preventScroll:true});
+    $('directory').scrollIntoView({block:'start'});
+  };
   $('query').addEventListener('input', search);
   $('see-example').onclick = () => $('example-flow').focus();
   for (const button of document.querySelectorAll('[data-query]')) {
@@ -333,7 +354,7 @@ async function init() {
       if (select.selectedIndex < 0) select.selectedIndex = 0;
     }
     const selected = lookup.get(hash.get('charity'));
-    if (selected) open(selected, hash.get('period'), true);
+    if (selected) open(selected, hash.get('period'), true, hash);
     else {
       ++request;
       charity = null; historyRows = []; grantTable = [];

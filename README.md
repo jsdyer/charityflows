@@ -1,7 +1,7 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
-Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
+Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. In the 2024 Ronald McDonald House comparison, expand the gift breakdown and toggle the national office to see which recipients match the selected registrations. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
 Search the UK registers for England and Wales, Scotland and Northern Ireland. Try “astronom” to find astronomy societies. Choose two registrations to compare income, expenditure and year ends in pounds.
 <!-- /coolcode:guide -->
 
@@ -28,6 +28,16 @@ The report finder searches group names, local aliases, registration numbers and 
 The monthly build generates a static article for each group, a report directory, search aliases and a project sitemap. Articles compare the penultimate package year with five years earlier to allow time for filings. The CoolCode sitemap index links to this project sitemap. Keep group IDs stable for article links. Run the Python and Node tests and serve the built output to `tests/reports_browser.py`, `tests/groups_browser.py`, `tests/map_browser.py` and `tests/history_browser.py`. Each accepts the site root URL as its argument. Push to main to build and deploy. Province outlines are generalized public-domain Natural Earth boundaries. The optional offline regeneration procedure is in `scripts/map_paths.py`.
 
 Review affiliations and unmatched entries in `scripts/groups.json` against the linked directories and CRA records. Update the roster review date on the comparison page when checking membership. The regular build validates distinct registration numbers and extracts the same filing histories for the presets. Custom groups load the full directory on demand.
+
+## Gifts within a selection
+
+[Check the 2024 example](https://coolcode.ca/charityflows/groups/?group=ronald-mcdonald&year=2024&national=1&gifts=1). In the December 13 capture, 13 of 14 recipient entries matched other selected accounts, totalling $15,815,197 CAD. Excluding the national office left one such match for $8,918. Open a category, then select a dollar amount to inspect the donor record. Follow a recipient ID to see its history. The link opens the return ending in that calendar year when there is exactly one. The map region does not filter transfers.
+
+The builder uses the existing input files and roster. It preserves recipient entries for named group donors in separate yearly files under `groups/gifts/`, fetched only when the breakdown is open. Each entry retains the source line numbers from the CRA qualified-donee file. Check the donor BN, fiscal period end (FPE), line #, Donee BN and Total Gifts columns in the linked package. Several lines with one valid recipient registration are combined per donor filing. Beyond the 40 displayed profile entries, the amount links to the filing and the CSV gives the source lines. For custom donors outside the built-in groups, unclassified amounts and counts beyond that limit are shown separately.
+
+Gift categories sum positive matched entries in cents. Exact recipient numbers in the selection, other numbers, missing or malformed numbers and gifts to the same registration are kept distinct. A recipient can be selected without a matching return that year. Multiple or missing donor filings and absent gift tables are identified and excluded. The dates are donor dates. Neither affiliation nor the receiving charity’s accounting can be established from the match. Do not subtract the sums from group revenue.
+
+After changing the roster or source years, rebuild and publish using the standard commands below. Run `python3 tests/transfers_browser.py http://localhost:8000/` against the served build to check the group toggle, donor links, missing records and custom limits.
 
 ## Comparisons by subject
 

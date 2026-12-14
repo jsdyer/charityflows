@@ -166,3 +166,7 @@ button,input,select{min-height:44px}
 #uk-results{padding-left:0}
 #uk-results button{flex-shrink:0}
 @media(max-width:660px){#uk-form{grid-template-columns:minmax(0,1fr)}}
+
+#find-charity {margin-top:.85rem;background:#ffe5a9;color:#30204a;border-color:#ffe5a9}
+#find-charity:hover {background:#fff7ed}
+#find-charity:focus-visible {outline-color:#ff897d}

@@ -54,3 +54,26 @@ td:first-child{margin-bottom:.4rem}.col-label{display:inline;float:left;color:va
   .accounts th button{display:none}
   .accounts .sort-label{display:inline}
 }
+#transfers {margin:1rem 0;border:1px solid var(--line);border-radius:.5rem;padding:.8rem 1rem}
+#transfers summary {cursor:pointer;line-height:1.5}
+#transfers>summary {font-weight:700;color:#503477}
+#transfers summary:focus-visible {outline-color:#634091}
+#transfer-year {color:#514862;font-weight:500}
+#transfer-status {font-weight:650;font-variant-numeric:tabular-nums}
+.gift-category {margin:.4rem 0;font-variant-numeric:tabular-nums}
+.gift-category>summary,.gift-category>div {background:#f3eff8;padding:.7rem;line-height:1.5}
+.gift-category>summary::after,.gift-category>div::after {display:block;content:"";clear:both}
+.gift-category strong {float:right;margin-left:.5rem}
+#gift-inside>summary {background:#e5f4ea}
+.gift-category ol {margin:0;padding:0;list-style:none}
+.gift-category li {display:grid;grid-template-columns:1fr 1fr minmax(7rem,.43fr);gap:.8rem;border-bottom:1px solid var(--line);padding:.8rem .3rem;line-height:1.45}
+.gift-category small,.gift-source {font-size:.83rem}
+.gift-category small {display:block;color:#514862}
+.gift-value {text-align:right;font-weight:650}
+.gift-category button {margin:.5rem 0}
+@media(max-width:680px) {
+  #transfers {padding:.65rem}
+  .gift-category li {grid-template-columns:1fr;gap:.48rem}
+  .gift-category strong {float:none;display:block;margin:0}
+  .gift-value {text-align:left}
+}

@@ -107,7 +107,7 @@ def keyed_rows(path, year, fields):
         yield (row[0], row[1], row[2] if year >= 2009 else ""), row[len(keys):]
 
 
-def annual(files, year):
+def annual(files, year, group_ids=()):
     names = {}
     for bn, status, name, account, city, province in rows(files[year, "identity"],
             ("BN", "Designation", "Legal Name", "Account Name", "City", "Province")):
@@ -152,12 +152,17 @@ def annual(files, year):
             finance.extend([None, None, []])
             continue
         grouped = {}
+        full = key[0] in group_ids
         for line, (donee, name, value) in gifts.pop(key, {}).items():
             recipient = ("registered", donee) if donee else ("as filed", line)
             grant = grouped.setdefault(recipient, [donee, name, 0])
             grant[2] += value
+            if full:
+                if len(grant) == 3:
+                    grant.append([])
+                grant[3].append(line)
         grants = sorted(grouped.values(), key=lambda r: (-r[2], r[1]))
-        finance.extend([len(grants), sum(r[2] for r in grants), grants[:GRANT_LIMIT]])
+        finance.extend([len(grants), sum(r[2] for r in grants), grants if full else grants[:GRANT_LIMIT]])
     for key, value in averages.items():
         if value is not None and value >= 0 and names[key[0]][4] in ("A", "B", "C"):
             financials[key].append([value, names[key[0]][4]])
@@ -174,6 +179,19 @@ def paired(path, obj):
     path.with_suffix(".json.gz").write_bytes(gzip.compress(plain, compresslevel=5, mtime=0))
 
 
+def group_details(bn, history, transfers):
+    """Keep every preset recipient for the selected year, off the initial page.
+
+    Work on the final de-duplicated history. Preserve the short individual
+    profile format, including the optional designation at index nine.
+    """
+    for row in history:
+        if row[8]:
+            year = row[0][:4]
+            transfers[year][bn + "/" + row[0] + "_" + str(row[1])] = row[8]
+            row[8] = [entry[:3] for entry in row[8][:GRANT_LIMIT]]
+
+
 def publish(files, scratch):
     if __package__:
         from . import england_wales
@@ -185,11 +203,14 @@ def publish(files, scratch):
     # Partition one annual package at a time. Retain only the fields displayed
     # by the tool, without holding decades of individual gifts in memory.
     covered, identity = [], {}
+    groups = json.loads((ROOT / "scripts/groups.json").read_text())
+    group_ids = {m["bn"] for g in groups for m in g["members"] if m["bn"]}
+    transfers = defaultdict(dict)
     paths = [scratch / f"part-{n}" for n in range(BUCKETS)]
     with ExitStack() as stack:
         outputs = [stack.enter_context(path.open("wb")) for path in paths]
         for year in sorted(SOURCES):
-            names, financials, count = annual(files, year)
+            names, financials, count = annual(files, year, group_ids)
             if min(len(names), len(financials)) < 50_000:
                 raise ValueError(f"Insufficient identification or financial rows for {year}")
             if count is not None and count < 25_000:
@@ -221,6 +242,8 @@ def publish(files, scratch):
             bucket[bn].append(row)
         for bn, history in bucket.items():
             history.sort(reverse=True, key=lambda r: (r[0], r[1]))
+            if bn in group_ids:
+                group_details(bn, history, transfers)
             if bn == "896568417RR0001":
                 example = gift_example(bn, history)
             latest = history[0]
@@ -241,6 +264,10 @@ def publish(files, scratch):
     if view.is_file():
         content = view.read_text(encoding="utf-8")
         view.write_text(content.replace("<!-- england-wales -->", england_wales.render(dist)), encoding="utf-8")
+    output = dist / "groups/gifts"
+    output.mkdir()
+    for year, records in transfers.items():
+        paired(output / f"{year}.json", {"built": built, "entries": records})
     write_groups(dist)
     print(f"Wrote {len(directory):,} charities and {filings:,} filings", flush=True)
 
