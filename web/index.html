@@ -2,7 +2,7 @@
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Canadian Charity Filings and Grant Search · CoolCode</title><meta name="description" content="Search 2003–2025 CRA charity filings by name or business number. Compare income, spending and assets, then see which organizations received gifts.">
 <link rel="icon" type="image/svg+xml" href="./giving.svg"><meta name="theme-color" content="#30204a">
-<link rel="stylesheet" href="./style.css?v=transfers"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="./style.css?v=gift-history"><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/charityflows/">
 <meta property="og:title" content="Charity Flows · Canadian charity filings and gifts">
 <meta property="og:description" content="Compare reported finances across fiscal periods and follow gifts between Canadian charities using CRA T3010 filings.">
@@ -11,7 +11,8 @@
 <script defer src="./feature-route.js"></script></head><body>
 <a class="skip" href="#main">Skip to search</a>
 <header><nav class="wrap mast" aria-label="Site"><a href="https://coolcode.ca/#workbench">CoolCode.ca</a><a href="https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/bscSrch">Official charity search ↗</a></nav>
-<div class="hero home"><div class="wrap"><div class="identity"><h1>Charity Flows</h1><p>Look up a Canadian charity, compare local chapters and see where their gifts went.</p><button id="find-charity" type="button">Find a charity ↓</button><p class="stamp"><strong>Index last updated</strong> <time data-coolcode-data-date datetime="{{built}}">{{built}}</time> UTC · CRA files 2003–2025</p></div><section class="chapter-invite" aria-label="Compare charities"><strong>Compare charity groups</strong> <a href="./groups/reports/">Find groups by name or city</a> <a href="./groups/">Compare years and explore the map</a> <a href="./groups/?build=1#builder">Build your own group</a>
+<div class="hero home"><div class="wrap"><div class="identity"><h1>Charity Flows</h1><p>Look up a Canadian charity, compare local chapters and see where their gifts went. Free to search, with links to CRA records.</p><button id="find-charity" type="button">Find a charity ↓</button><p class="stamp"><strong>Index last updated</strong> <time data-coolcode-data-date datetime="{{built}}">{{built}}</time> UTC · CRA files 2003–2025</p></div><section class="chapter-invite" aria-label="Compare charities"><strong>Compare charity groups</strong> <a href="./groups/reports/">Find groups by name or city</a> <a href="./groups/">Compare years and explore the map</a> <a href="./groups/?build=1#builder">Build your own group</a>
+<a href="#charity=119281640RR0001&amp;recipient=108161779RR0001&amp;from=2012&amp;toYear=2025">Trace Vancouver Foundation gifts to UBC, 2012–2025</a>
 <a href="./disbursement-quota/">How much must a charity spend each year?</a>
 <details><summary>Find a familiar organization, from RASC to United Way</summary><div id="group-list"><!-- group shortcuts --></div></details></section>
 </div></div></header>
@@ -41,6 +42,30 @@
   <p class="muted"><span id="quota-basis"></span> <a id="quota-link" href="./disbursement-quota/">Explore the annual spending rule</a></p>
   <div class="actions"><a id="report-source" target="_blank" rel="noopener noreferrer">Official source dataset ↗</a><button id="copy" type="button">Copy link</button></div>
   <p id="action-status" role="status"></p>
+  <div class="actions">
+   <button type="button" id="track-gifts" hidden>Follow a recipient across years ↓</button>
+   <a id="federal-grants">Check possible federal grants</a>
+  </div>
+  <section id="trail" aria-labelledby="trail-title" hidden>
+   <h3 id="trail-title" tabindex="-1">Gifts to one recipient across years</h3>
+   <p id="trail-donor"></p>
+   <label>Recipient in this donor’s largest reported gifts<select id="trail-recipient"></select></label>
+   <div class="trail-range">
+    <label>First year<select id="trail-from"></select></label>
+    <label>Last year<select id="trail-to"></select></label>
+    <button type="button" id="trail-reset">All years</button>
+   </div>
+   <div id="trail-summary" role="status"></div>
+   <nav id="trail-next" aria-label="Explore these registrations"></nav>
+   <div class="actions"><a id="trail-share">Link to these years</a><button type="button" id="trail-export">Export history CSV</button></div>
+   <p class="muted">Select an amount to open that gift in the donor’s filing. Bars start at zero and scale to the largest match.</p>
+   <ol id="trail-list"></ol>
+   <details><summary>How to check a gift</summary>
+    <p>Open the CRA recipient file for the date. Find the donor BN and fiscal period end (FPE), then the Donee BN. Add positive Total Gifts for that recipient on the same return. Match the Form ID too where available. The file may be large.</p>
+    <p>The directory uses the latest name for each registration. The CSV includes the name as filed for each match. Dates belong to the donor. These figures cannot establish how a recipient used the money.</p>
+   </details>
+   <button type="button" id="trail-close">Close gift history</button>
+  </section>
   <div id="gift-flow" hidden></div>
   <button id="jump-gifts" type="button">Jump to gifts ↓</button>
   <details open><summary>Financial history</summary>
@@ -58,4 +83,4 @@
 </div>
 </main>
 <footer><div class="wrap">Names and designations use the latest available directory entry. Charities report their own figures. Check current registration with CRA. The archive begins in 2003, when the financial form changed. Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Original publisher is the Canada Revenue Agency. View the official annual datasets <span id="source-list"></span>. Organization identities and gift entries come from filed data. <a href="https://github.com/jsdyer/charityflows">Project source</a> <a href="https://coolcode.ca/report/?tool=charityflows" referrerpolicy="no-referrer">Report an issue</a></div></footer>
-<script type="module" src="./app.mjs?v=transfers"></script></body></html>
+<script type="module" src="./app.mjs?v=gift-history"></script></body></html>

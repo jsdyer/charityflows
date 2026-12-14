@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {statuses, filingKey, filingIndex, searchText} from '../web/filings.mjs';
+import {statuses, filingKey, filingIndex, searchText, giftHistory} from '../web/filings.mjs';
 
 test('CRA designation A includes CanadaHelps, a public foundation', () => {
   assert.deepEqual(statuses, {A:'Public foundation', B:'Private foundation', C:'Charitable organization'});
@@ -21,4 +21,26 @@ test('numeric links still choose the original filing after expanding both ends',
   assert.equal(filingIndex(rows,'0'),1);
   assert.equal(filingIndex(rows,'2'),3);
   assert.equal(filingIndex(rows,'3'),-1);
+});
+
+test('gift history follows the exact account across renames and labels coverage gaps', () => {
+  const id = '123456789RR0001', other = '123456789RR0002';
+  const make = (year,n,...list) => [year+'-06-30',year,null,null,null,null,n,null,list];
+  const rows = [
+    make(2025,1,[id,'New name',125]),
+    make(2024,1,[other,'New name',90]),
+    make(2024,50,[other,'Another name',500],[id,'Old name',302]),
+    make(2023,50,[other,'Old name',220]),
+    make(2011,null)
+  ];
+  const report = giftHistory(rows,id,'2011','2025');
+  assert.deepEqual([report.matched,report.total,report.peak,report.missing,report.partial],[2,427,302,1,1]);
+  assert.equal(report.periods[2].key,'2024-06-30_2024_1');
+  assert.equal(report.periods[2].index,1);
+  assert.equal(report.periods[1].state,'No exact ID listed');
+  assert.equal(report.periods[4].state,'No recipient file');
+  assert.equal(giftHistory(rows,id,'2024','2024').total,302);
+  assert.equal(giftHistory(rows,id,'2011','2023').total,null);
+  assert.equal(giftHistory(rows,'','2011','2025'),null);
+  assert.equal(giftHistory(rows,id,'2025','2011'),null);
 });

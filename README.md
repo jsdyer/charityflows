@@ -1,6 +1,7 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
+Trace Vancouver Foundation gifts to UBC across 2012–2025. Select the 2024 amount to open the exact gift, or compare both registrations’ revenue for the chosen years. Check possible federal grants for the recipient using its registration number. Verify the suggested name and location.
 Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. In the 2024 Ronald McDonald House comparison, expand the gift breakdown and toggle the national office to see which recipients match the selected registrations. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
 Search the UK registers for England and Wales, Scotland and Northern Ireland. Try “astronom” to find astronomy societies. Choose two registrations to compare income, expenditure and year ends in pounds.
 <!-- /coolcode:guide -->
@@ -28,6 +29,18 @@ The report finder searches group names, local aliases, registration numbers and 
 The monthly build generates a static article for each group, a report directory, search aliases and a project sitemap. Articles compare the penultimate package year with five years earlier to allow time for filings. The CoolCode sitemap index links to this project sitemap. Keep group IDs stable for article links. Run the Python and Node tests and serve the built output to `tests/reports_browser.py`, `tests/groups_browser.py`, `tests/map_browser.py` and `tests/history_browser.py`. Each accepts the site root URL as its argument. Push to main to build and deploy. Province outlines are generalized public-domain Natural Earth boundaries. The optional offline regeneration procedure is in `scripts/map_paths.py`.
 
 Review affiliations and unmatched entries in `scripts/groups.json` against the linked directories and CRA records. Update the roster review date on the comparison page when checking membership. The regular build validates distinct registration numbers and extracts the same filing histories for the presets. Custom groups load the full directory on demand.
+
+## Gifts to one recipient across years
+
+[Follow Vancouver Foundation gifts to UBC](https://coolcode.ca/charityflows/#charity=119281640RR0001&recipient=108161779RR0001&from=2012&toYear=2025). In the December 14, 2026 edition, all 14 donor filings ending in 2012–2025 listed the same recipient account. The visible amounts totalled $70,744,018 CAD. Select $3,698,966 to see the entry for December 31, 2024. To check it in the [CRA 2024 qualified donee file](https://open.canada.ca/data/dataset/80c00cdb-1358-415c-bb8b-0de7f12675b8/resource/8195b2cb-ce2d-4cd2-b829-6d07f4959f49/download/qualified_donees_2024_updated.csv), match BN 119281640RR0001, FPE 2024-12-31 and Donee BN 108161779RR0001. Sum positive Total Gifts on the same return.
+
+Open any donor and choose Follow a recipient across years, or select Across years on a gift with a registration number. Choose a recipient and the first and last calendar years of donor period ends. The link keeps both registrations and the range. The CSV includes one row per available filing with source links, reported names on matched rows and reasons for exclusions. The browser sums cents for exact matches using the same loaded profile data. It makes no new data requests to draw the history.
+
+Only recipients appearing in at least one of a donor’s displayed lists can be selected. Each list contains up to 40 largest entries. Gaps may reflect smaller gifts, missing numbers, missing files or unavailable returns. A blank amount carries no inference of zero. For example, the [CRA 2004 recipient file](https://open.canada.ca/data/dataset/9f494834-fcec-48b7-b097-09ad4594a27b/resource/3c9bfb9f-0f0a-4018-9129-254d62cbb8e7/download/donee_updated.csv) shows $9,911 from CanadaHelps (896568417RR0001, 2004-06-30, line 000000043) to the Canadian Red Cross (119219814RR0001) below the profile limit.
+
+Compare revenue opens the group tool with both registrations and both years. When reviewing [possible federal grants to UBC](https://coolcode.ca/connections/charity-funding/#charity=108161779RR0001), the link preselects UBC by its CRA number. The federal search uses the latest name across selected programs and years. Verify any proposed match manually. Agreements can span multiple years and cannot be treated as donation receipts or a component of one year’s revenue.
+
+Use the regular build and publication steps below. With the build served locally, run `python3 tests/gift_history_browser.py http://localhost:8000/` to exercise date changes, deep links, CSV, selection by keyboard, missing data and the handoffs. Recheck amounts after CRA corrections.
 
 ## Gifts within a selection
 

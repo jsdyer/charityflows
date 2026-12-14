@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const currency = new Intl.NumberFormat('en-CA', { style:'currency', currency:'CAD', minimumFractionDigits:0, maximumFractionDigits:2 });
 const integer = new Intl.NumberFormat('en-CA');
-import {statuses, filingKey, filingIndex, searchText} from './filings.mjs?v=history3';
+import {statuses, filingKey, filingIndex, searchText, giftHistory} from './filings.mjs?v=gift-history';
 const geography = { AB:'Alberta', BC:'British Columbia', MB:'Manitoba', NB:'New Brunswick', NL:'Newfoundland and Labrador', NS:'Nova Scotia', NT:'Northwest Territories', NU:'Nunavut', ON:'Ontario', PE:'Prince Edward Island', QC:'Quebec', SK:'Saskatchewan', YT:'Yukon' };
 const money = cents => cents == null ? 'Unavailable' : currency.format(cents / 100);
 const memo = new Map();
@@ -48,6 +48,9 @@ function save() {
     if (value && !(field === 'sort' && value === 'name') && !(field === 'measure' && value === '2')) params.set(field, value);
   }
   if (historyRows.length) params.set('period', filingKey(historyRows, Number($('period').value)));
+  if (charity && !$('trail').hidden) {
+    for (const [key,value] of Object.entries(trailParams())) params.set(key,value);
+  }
   url.hash = params.toString();
   history.replaceState(null, '', url);
 }
@@ -189,6 +192,12 @@ function showExample() {
   const donor = lookup.get(manifest.example?.donor);
   if (!donor || charity) return;
   giftChart($('example-flow'), donor, manifest.example.row, true);
+  const sample = manifest.example.row[8].find(g=>g[0]);
+  if (sample) {
+    const q = new URLSearchParams({charity:donor[0],recipient:sample[0]});
+    $('example-flow').append(element('p','Did the same recipient appear in other years?'),
+      link('Follow gifts to '+(sample[1] || sample[0]),'#'+q));
+  }
   $('see-example').hidden = false;
 }
 function drawPeriod() {
@@ -222,6 +231,16 @@ function drawPeriod() {
       button.addEventListener('click', () => navigate(charity));
       recipient.append(button);
     } else recipient.textContent = name || 'Unnamed recipient';
+    if (bn) {
+      const follow = element('button','Across years','trail-button');
+      follow.type = 'button';
+      follow.setAttribute('aria-label','Follow gifts to '+(name || bn)+' across years');
+      follow.onclick = () => {
+        $('trail-reset').click();
+        displayTrail(bn);
+      };
+      recipient.append(follow);
+    }
     tr.append(recipient, element('td', bn || '—'), element('td', money(total)));
     return tr;
   }));
@@ -236,6 +255,7 @@ function navigate(row) {
 }
 async function open(row, savedPeriod, jump = true, target = null) {
   $('example-flow').hidden = $('see-example').hidden = true;
+  $('trail').hidden = true;
   charity = row; historyRows = []; grantTable = [];
   const ticket = ++request;
   $('view').hidden = true;
@@ -269,7 +289,13 @@ async function open(row, savedPeriod, jump = true, target = null) {
   }
   $('placeholder').hidden = true;
   $('view').hidden = false;
+  const showTrail = setupTrail(target);
   drawPeriod();
+  if (showTrail) {
+    displayTrail();
+    return;
+  }
+  if (target?.has('recipient')) $('action-status').textContent = 'This recipient or date range is unavailable in the current edition. Check the donor’s visible gifts.';
   if (position >= 0 && savedPeriod && target?.has('gift')) {
     const i = Number(target.get('gift')) - 1;
     const gift = grantTable[i];
@@ -296,6 +322,118 @@ function csv(file, rows) {
   setTimeout(() => URL.revokeObjectURL(url), 3000);
 }
 function dollars(cents) { return cents == null ? '' : cents / 100; }
+
+const grantSearch = id => 'https://coolcode.ca/connections/charity-funding/#charity=' + id;
+function link(text,href) {
+  const a = element('a',text);
+  a.href = href;
+  return a;
+}
+function trailParams() {
+  return {recipient:$('trail-recipient').value, from:$('trail-from').value, toYear:$('trail-to').value};
+}
+function setupTrail(saved) {
+  const choices = new Map(), years = new Set();
+  for (const row of historyRows) {
+    years.add(row[0].slice(0,4));
+    for (const [id,name] of row[8]) {
+      if (id && !choices.has(id)) choices.set(id,lookup.get(id)?.[1] || name || 'Unnamed recipient');
+    }
+  }
+  $('federal-grants').href = grantSearch(charity[0]);
+  $('track-gifts').hidden = !choices.size;
+  $('trail').hidden = true;
+  if (!choices.size) return false;
+  const ordered = [...years].sort();
+  for (const id of ['trail-from','trail-to']) $(id).replaceChildren(...ordered.map(year=>option(year,year)));
+  $('trail-to').value = ordered.at(-1);
+  $('trail-recipient').replaceChildren(...[...choices].map(([id,name]) => option(name+' · '+id,id)));
+  if (!saved?.has('recipient')) return false;
+  const id = saved.get('recipient'), start = saved.get('from') || ordered[0], end = saved.get('toYear') || ordered.at(-1);
+  if (!choices.has(id) || !years.has(start) || !years.has(end) || start > end) return false;
+  $('trail-from').value = start;
+  $('trail-to').value = end;
+  $('trail-recipient').value = id;
+  $('trail').hidden = false;
+  return true;
+}
+function displayTrail(id) {
+  if (id) $('trail-recipient').value = id;
+  $('trail').hidden = false;
+  drawTrail();
+  $('trail-title').focus({preventScroll:true});
+  $('trail').scrollIntoView({block:'start'});
+}
+function drawTrail(cause) {
+  const first = $('trail-from'), last = $('trail-to');
+  if (first.value > last.value) {
+    if (cause === 'trail-from') last.value = first.value;
+    else first.value = last.value;
+  }
+  const {recipient,from,toYear} = trailParams();
+  const result = giftHistory(historyRows,recipient,from,toYear);
+  if (!result) return;
+  const {periods,matched,total,peak,partial,missing} = result;
+  const bn = charity[0], destination = lookup.get(recipient);
+  const donor = charity[1]+' · '+bn;
+  const target = destination?.[1] || periods.find(p=>p.gift)?.gift[1] || 'Recipient';
+  $('trail-donor').textContent = 'From '+donor;
+  const answer = $('trail-summary');
+  const count = periods.length;
+  answer.replaceChildren(element('strong',matched ? money(total)+' CAD in visible gifts' : 'No exact matches in the visible entries'));
+  answer.append(element('span','To '+target+' · '+recipient),
+    element('span',matched+' of '+count+' available '+(count===1?'filing':'filings')+' matched · '+(from===toYear ? from : from+'–'+toYear)));
+  const skipped = count - matched - partial - missing;
+  const gaps = [];
+  if (partial) gaps.push(partial+' with only the largest '+manifest.grantLimit+' shown');
+  if (missing) gaps.push(missing+' without a recipient file');
+  if (skipped) gaps.push(skipped+' with no matching ID');
+  if (gaps.length) answer.append(element('span','Excluded from the sum — '+gaps.join(', ')+'. A missing match does not mean $0.'));
+  const actions = $('trail-next');
+  actions.replaceChildren();
+  if (destination) {
+    actions.append(link('Open recipient filings','#charity='+recipient));
+    if (bn!==recipient) {
+      const q = new URLSearchParams({accounts:bn+','+recipient,from,year:toYear,metric:'revenue'});
+      actions.append(link('Compare revenue','./groups/?'+q));
+    }
+    actions.append(link('Check possible federal grants for the recipient',grantSearch(recipient)));
+    actions.append(element('small','Federal grants cover selected programs. Confirm the name and location.'));
+  }
+  const records = [['donor_number','donor_name','recipient_number','recipient_name_as_filed','fiscal_period_end','cra_year','status','matched_cad','rank','entries_shown','entries_reported','donor_filing','cra_package','recipient_file']];
+  $('trail-list').replaceChildren(...periods.map(({row,key,index,state,gift})=>{
+    const li = element('li');
+    const q = new URLSearchParams({charity:bn,period:key});
+    if (gift) {
+      q.set('gift',index+1); q.set('to',recipient); q.set('cents',gift[2]);
+    }
+    const href = '#'+q;
+    const raw = manifest.giftSources?.[row[1]];
+    const source = link(raw?'CRA CSV':'CRA dataset',raw || manifest.sources[row[1]]);
+    source.setAttribute('aria-label',(raw?'CRA recipient file (large CSV) ':'CRA dataset ')+row[1]);
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    li.append(element('time',row[0]));
+    if (gift) {
+      const bar = element('span',undefined,'bar'), fill = element('i');
+      fill.style.width = 100*gift[2]/peak+'%';
+      bar.append(fill);
+      const amount = link(money(gift[2]),href);
+      amount.setAttribute('aria-label','Open '+money(gift[2])+' gift on '+row[0]+' to '+target);
+      li.append(bar,amount);
+    } else {
+      const why = link(state,href);
+      why.className = 'trail-gap';
+      li.append(why);
+    }
+    li.append(source);
+    records.push([bn,charity[1],recipient,gift?.[1],row[0],row[1],state,dollars(gift?.[2]),gift?index+1:'',row[6]==null?'':row[8].length,row[6],new URL(href,location.href).href,manifest.sources[row[1]],raw]);
+    return li;
+  }));
+  $('trail-export').onclick = () => csv('gift-history-'+bn+'-'+recipient+'-'+from+'-'+toYear+'.csv',records);
+  $('trail-share').href = '#'+new URLSearchParams({charity:bn,...trailParams()});
+  save();
+}
 
 async function init() {
   let ready = false, pendingQuery = $('query').value || undefined;
@@ -366,6 +504,18 @@ async function init() {
     }
   }
   for (const field of ['region','designation','sort']) $(field).addEventListener('change', () => { perPage = 15; drawList(); });
+  $('track-gifts').onclick = () => displayTrail($('trail').hidden ? grantTable.find(g=>g[0])?.[0] : null);
+  for (const id of ['trail-recipient','trail-from','trail-to']) $(id).onchange = () => drawTrail(id);
+  $('trail-reset').onclick = () => {
+    $('trail-from').selectedIndex = 0;
+    $('trail-to').selectedIndex = $('trail-to').length-1;
+    if (!$('trail').hidden) drawTrail();
+  };
+  $('trail-close').onclick = () => {
+    $('trail').hidden = true;
+    save();
+    $('track-gifts').focus();
+  };
   $('jump-gifts').addEventListener('click', () => $('gift-title').focus());
   $('query').addEventListener('keydown', event => {
     if (event.key !== 'Enter' || event.isComposing) return;
