@@ -144,6 +144,9 @@ def annual(files, year, group_ids=()):
             cents = number(total)
             if not cents or cents < 0 or not (donee or name):
                 continue
+            # CRA donee rows may spell the same account with a lowercase rr.
+            # Keep the full nine-digit business number and four-digit suffix.
+            donee = donee.upper()
             donee = donee if BN.fullmatch(donee) else ""
             gifts[key][line] = [donee, name, cents]
             count += 1

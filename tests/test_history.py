@@ -44,6 +44,25 @@ class History(unittest.TestCase):
         self.assertEqual(count, 2)
         self.assertEqual(next(iter(filings.values()))[2:8], [10000, -500, 20000, None, 1, 2500])
 
+    def test_recipient_accounts_ignore_rr_case_but_preserve_digits(self):
+        files = self.package(2024)
+        files.update(self.source(2024, "gifts", "BN,FPE,Form ID,#,Donee BN,Donee Name,Total Gifts\n"
+                                 "DONOR,2024-06-30,23,1,999999999rr0001,,10\n"
+                                 "DONOR,2024-06-30,23,2,999999999RR0001,,15\n"
+                                 "DONOR,2024-06-30,23,3,999999999rR0002,Branch,7\n"
+                                 "DONOR,2024-06-30,23,4,999999999rr001,Short,5\n"
+                                 "DONOR,2024-06-30,23,5,999999999rt0001,Other,4\n"))
+        _, filings, count = build.annual(files, 2024, {self.bn})
+        self.assertEqual(count, 5)
+        row = next(iter(filings.values()))
+        self.assertEqual(row[6:8], [4, 4100])
+        self.assertEqual(row[8], [
+            ["999999999RR0001", "", 2500, ["1", "2"]],
+            ["999999999RR0002", "Branch", 700, ["3"]],
+            ["", "Short", 500, ["4"]],
+            ["", "Other", 400, ["5"]],
+        ])
+
     def test_missing_file_differs_from_no_matching_gifts(self):
         files = self.package(2011)
         self.assertEqual(next(iter(build.annual(files, 2011)[1].values()))[6:], [None,None,[]])
