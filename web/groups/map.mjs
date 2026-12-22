@@ -40,7 +40,7 @@ export function byProvince(rows){
   }
   return result;
 }
-const greens=['#b9e1bc','#77bc94','#3c9374','#15583f'];
+const greens=['#b8e5d8','#72c2b2','#308e89','#0a5657'];
 function color(area,max){
   if(!area.rows.length)return '#e3e6df';
   if(area.total==null)return 'url(#cm-hatch)';
@@ -81,6 +81,7 @@ export function renderMap(host,rows,{year,from,metric,profile,money}){
   label.htmlFor='cm-region';select.id=label.htmlFor;
   const totals=element('p',null,'cm-total');totals.setAttribute('role','status');
   const list=element('ul',null,'cm-list');
+  const subset=element('a',null,'subset');
   function choose(key){
     host.dataset.region=key;select.value=key;
     for(const [k,n] of shapes){
@@ -89,6 +90,13 @@ export function renderMap(host,rows,{year,from,metric,profile,money}){
     }
     const area=areas.get(key);
     totals.textContent=title(key)+' · '+metrics[metric]+' in '+year+' · '+summary(area);
+    // A regional comparison opens a new, explicit list. The map itself never filters the totals.
+    subset.hidden=!area.rows.length||area.rows.length===rows.length;
+    if(!subset.hidden){
+      const params=new URLSearchParams({accounts:area.rows.map(r=>r.bn).join(','),year,from,metric,region:key});
+      subset.href='./?'+params;
+      subset.textContent='Explore just '+(area.rows.length===1?'this account':'these '+count(area.rows.length))+' →';
+    }
     const entries=area.rows.slice().sort((a,b)=>(b.now.amount??-Infinity)-(a.now.amount??-Infinity)||a.label.localeCompare(b.label,'en-CA')).map(row=>{
       const li=element('li'),a=element('a',row.label);
       a.href=profile(row.bn,row.now.key?row.now:row.before);
@@ -140,7 +148,7 @@ export function renderMap(host,rows,{year,from,metric,profile,money}){
   swatch('No selected accounts','#e3e6df');
   const credit=element('small','Generalized boundaries from '),source=element('a','Natural Earth');
   source.href='https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-1-states-provinces/';
-  credit.append(source,'. '+(max?'Darker green means a larger total within this map. ':'')+'Only available amounts count.');
-  figure.append(map,legend,credit);panel.append(label,select,totals,list);
+  credit.append(source,'. '+(max?'Darker teal means a larger total within this map. ':'')+'Only available amounts count.');
+  figure.append(map,legend,credit);panel.append(label,select,totals,subset,list);
   layout.append(figure,panel);host.replaceChildren(heading,help,coverage,layout);choose(active);
 }

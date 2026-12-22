@@ -54,3 +54,17 @@ export function giftHistory(rows, recipient, from, to) {
   });
   return {periods, total:matched ? total : null, peak, matched, partial, missing};
 }
+
+// A comparison belongs to two specific returns. Never silently substitute
+// another year for a linked baseline or count an unreported amount as $0.
+export function comparison(rows, index, key) {
+  const prior = key ? filingIndex(rows, key) : index + 1;
+  if (!rows[index] || !rows[prior] || prior <= index || rows[prior][0] >= rows[index][0]) return null;
+  return {
+    prior,
+    changes: rows[index].slice(2,6).map((amount, i) => {
+      const base = rows[prior][2+i];
+      return amount == null || base == null ? null : amount - base;
+    })
+  };
+}

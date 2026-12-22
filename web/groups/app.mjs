@@ -1,5 +1,5 @@
 import {giftFilings,reconcile,donorLink} from './transfers.mjs';
-import {renderMap} from './map.mjs';
+import {renderMap} from './map.mjs?v=2';
 import {setupPicker,readIndex,limit} from './picker.mjs?v=2';
 import {compare,metrics,csv,validBN} from './model.mjs';
 
@@ -104,11 +104,18 @@ function historyChart(list,metric,year){
   const trend=years.map(y=>({year:y,...compare(list,data.accounts,y,y,metric)}));
   const pos=scale(trend.map(t=>t.total));
   $('history-title').textContent=metrics[metric]+' by fiscal year';
+  const from=$('from').value;
+  const caption=t=>t.year+' · '+(t.total===null?'No usable figures':money(t.total))+' · '+count(t.count)+' reporting';
+  const preview=t=>{$('readout').textContent=caption(t);};
+  const reset=()=>preview(trend.find(t=>t.year===year));
+  reset();
   $('history').replaceChildren(...trend.map(t=>{
     const b=el('button');b.type='button';b.dataset.year=t.year;
     b.setAttribute('aria-pressed',String(t.year===year));
-    b.title=t.year+' · '+(t.total===null?'No usable figures':money(t.total))+' · '+count(t.count)+' reporting';
-    b.setAttribute('aria-label',b.title);
+    b.classList.toggle('baseline',t.year===from);
+    b.setAttribute('aria-label',caption(t)+(t.year===from?' · Starting year':''));
+    b.onpointerenter=b.onfocus=()=>preview(t);
+    b.onpointerleave=b.onblur=reset;
     b.append(bar(t.total,pos,true),el('span',t.year),el('span',t.count?String(t.count):'—'));
     b.onclick=()=>{
       if(t.year===$('from').value)$('from').value=$('year').value;
@@ -117,7 +124,7 @@ function historyChart(list,metric,year){
     };
     return b;
   }));
-  $('year-note').textContent='Numbers below each year count accounts with a figure out of '+list.length+' selected. Gold marks '+year+'. '+(trend.some(t=>t.total<0)?'Rust bars extend below zero. ':'')+'The newest CRA package can still grow.';
+  $('year-note').textContent='Numbers below each year count accounts with a figure out of '+list.length+' selected. Gold marks '+year+' and pale blue marks '+from+'. '+(trend.some(t=>t.total<0)?'Rust bars extend below zero. ':'')+'The newest CRA package can still grow.';
 }
 function sortControls(year,from){
   // Keep existing shared URLs (now, delta, fall and name) working.
@@ -214,7 +221,7 @@ function giftCategory(key,gifts,year) {
   const count=gifts.reduce((n,g)=>n+(g.missing||1),0);
   const total=gifts.reduce((n,g)=>n+g.amount,0);
   const section=el(gifts.length?'details':'div',null,'gift-category');
-  section.id='gift-'+key;
+  section.id='gift-'+key;section.dataset.gift=key;
   const heading=el(gifts.length?'summary':'div');
   heading.append(categories[key]+' · '+count,el('strong',money(total)));
   section.append(heading);
@@ -229,6 +236,53 @@ function giftCategory(key,gifts,year) {
   section.ontoggle=()=>{if(section.open && !list.childElementCount)add();};
   section.append(list,more);
   return section;
+}
+
+// Keep the full distribution in view while filtering individual donor and recipient rows.
+function giftBreakdown(results,report,year) {
+  const bar=el('div',null,'gift-bar');
+  bar.setAttribute('aria-hidden','true');
+  const label=el('label','Search these gifts by donor, recipient or registration','gift-query');
+  const query=el('input'); query.type='search';
+  query.placeholder='Name or registration number';
+  label.append(query);
+  const status=el('p',null,'hint'); status.setAttribute('role','status');
+  const list=el('div');
+  const fold=value=>value.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const groups=Object.entries(report.groups).filter(([key,gifts])=>gifts.length||!['same','remainder'].includes(key));
+  for (const [key,gifts] of groups) {
+    const total=gifts.reduce((sum,g)=>sum+g.amount,0);
+    if(!total) continue;
+    const part=el('span');part.dataset.gift=key;part.style.width=100*total/report.total+'%';
+    part.title=categories[key]+' · '+money(total);
+    bar.append(part);
+  }
+  let index;
+  function update(){
+    const words=fold(query.value).split(' ').filter(Boolean);
+    if(words.length&&!index){
+      index=new Map();
+      for(const [,gifts] of groups)for(const g of gifts){
+        index.set(g,fold([g.donor.label,g.donor.bn,data.accounts[g.donor.bn]?.name,g.name,g.to,data.accounts[g.to]?.name].join(' ')));
+      }
+    }
+    list.replaceChildren();
+    let matched=0,total=0;
+    for(const [key,gifts] of groups){
+      const found=words.length?gifts.filter(g=>words.every(w=>index.get(g).includes(w))):gifts;
+      if(words.length&&!found.length)continue;
+      const section=giftCategory(key,found,year);
+      if(words.length){
+        section.open=true;
+        for(const g of found){matched+=g.missing||1;total+=g.amount;}
+      }
+      list.append(section);
+    }
+    status.hidden=!words.length;
+    status.textContent=matched?matched+' matching '+(matched===1?'entry':'entries')+' · '+money(total)+' CAD. The bar shows all gifts.':'No matching entries in this selection.';
+  }
+  query.oninput=update;
+  results.append(bar,label,status,list);update();
 }
 
 let transferRequest=0, cachedYear, cachedEntries;
@@ -267,10 +321,7 @@ async function showTransfers() {
       results.append(el('p','Partial match. For custom accounts outside the named groups, only the largest '+data.grantLimit+' entries can be classified. The rest appear separately.','caution'));
     }
     results.append(el('p','Open a category to inspect the amounts. Repeated recipient IDs are combined per donor filing. Select an amount for the donor record or a recipient for its filing history, where indexed.','hint'));
-    for (const [key,gifts] of Object.entries(r.groups)) {
-      if ((key==='same'||key==='remainder') && !gifts.length) continue;
-      results.append(giftCategory(key,gifts,year));
-    }
+    giftBreakdown(results,r,year);
   } catch {
     if (ticket!==transferRequest) return;
     status.textContent='Could not verify all recipient entries against this edition. The comparison above is still available.';
@@ -405,6 +456,13 @@ async function start(){
     catch{$('manual').hidden=false;$('manual').value=url;$('manual').select();$('copied').textContent='Copy this link.';}
   };
   $('download').onclick=download;
+  $('swap').onclick=()=>{
+    const first=$('from').value;
+    $('from').value=$('year').value;
+    $('year').value=first;
+    render();
+  };
+  $('inspect-gifts').onclick=()=>{$('transfers').open=true;};
   $('status').textContent='';
   $('transfers').open=params.get('gifts')==='1';
   if(params.has('accounts')){

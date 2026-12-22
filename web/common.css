@@ -1,0 +1,19 @@
+@font-face{font-family:"DM Sans";src:url(fonts/DMSans_400Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/DMSans_700Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/display.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --sans:"DM Sans",system-ui,sans-serif;
+  --display:Fraunces,Georgia,serif;
+  --paper:#fff9f0;--sheet:#fffefa;--ink:#163e4e;--teal:#006e6a;--green:var(--teal);
+  --clay:#b34228;--signal:#ffcb63;--sage:#e1f2ea;--line:#ccd9d6;--muted:#4a6269;
+  font:400 1rem/1.5 var(--sans);background:var(--paper);color:var(--ink)
+}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+h1,h2,h3{font:650 1.5rem/1.14 var(--display);letter-spacing:-.028em;text-wrap:pretty}
+h1{font-size:clamp(2rem,5vw,3.5rem)}
+h3{font-size:1.22rem}
+a{color:var(--teal);text-underline-offset:.19em}
+a:hover{color:var(--clay)}
+input,select,button,textarea{font-family:var(--sans);accent-color:var(--teal)}
+button,select,summary{cursor:pointer}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}

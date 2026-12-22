@@ -1,18 +1,19 @@
 import {limit} from './picker.mjs?v=2';
 
 const $ = id => document.getElementById(id);
-const area = $('area'), query = $('find'), compare = $('combine');
+const area = $('area'), query = $('find'), compare = $('combine'), sort = $('sort-groups');
 const provinces = {AB:'Alberta',BC:'British Columbia',MB:'Manitoba',NB:'New Brunswick',NL:'Newfoundland and Labrador',NT:'Northwest Territories',NS:'Nova Scotia',NU:'Nunavut',ON:'Ontario',PE:'Prince Edward Island',QC:'Quebec',SK:'Saskatchewan',YT:'Yukon'};
 const fold = s => s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const data = JSON.parse($('directory').textContent);
 const groups = Array.from(document.querySelectorAll('article[data-group]'),card=>{
   const id=card.dataset.group, group=data[id];
+  const name=card.querySelector('h2').textContent, size=Number(card.dataset.count);
   const members=group.members.map(([label,bn,role,province,city,revenue,period,name,...aliases])=>({
     label,bn,role,province,city,revenue,period,
     text:fold([group.names,label,bn,province,provinces[province],city,name,...aliases].join(' '))
   }));
   const links=card.querySelectorAll('.map-link');
-  return {card,id,members,links,mapURL:links[0].href};
+  return {card,id,name,size,members,links,mapURL:links[0].href};
 });
 for(const [code,name] of Object.entries(provinces))area.add(new Option(name,code));
 function memberLink(m,id){
@@ -31,7 +32,10 @@ function update(){
   const accounts=new Set();
   let visible=0;
   const primary=[],others=[];
-  for(const {card,id,members,links,mapURL} of groups){
+  const ordered=groups.slice();
+  if(sort.value==='name')ordered.sort((a,b)=>a.name.localeCompare(b.name,'en-CA'));
+  if(sort.value==='size')ordered.sort((a,b)=>b.size-a.size);
+  for(const {card,id,members,links,mapURL} of ordered){
     const matches=members.filter(m=>(!area.value||m.province===area.value)&&words.every(w=>m.text.includes(w)));
     card.hidden=!matches.length;
     if(card.hidden)continue;
@@ -48,6 +52,8 @@ function update(){
       if(!matches.some(m=>m.role==='chapter')&&matches.some(m=>m.role==='national'))map.searchParams.set('national','1');
     }
     for(const link of links)link.href=map;
+    map.hash='';
+    card.querySelector('.compare-link').href=map;
     if(!filtered)continue;
     for(const m of matches)if(m.role==='chapter')accounts.add(m.bn);
     const list=document.createElement('ul');
@@ -76,17 +82,24 @@ function update(){
   const params=new URLSearchParams();
   if(query.value.trim())params.set('q',query.value.trim());
   if(area.value)params.set('region',area.value);
+  const directory=new URLSearchParams();
+  if(query.value.trim())directory.set('query',query.value.trim());
+  if(area.value)directory.set('region',area.value);
+  $('all-charities').hidden=Boolean(visible);
+  $('all-charities').href='../../#'+directory;
+  if(sort.value)params.set('sort',sort.value);
   history.replaceState(null,'',location.pathname+location.search+(params.size?'#'+params:''));
 }
 function restore(){
   const params=new URLSearchParams(location.hash.slice(1));
   query.value=params.get('q')||'';
+  sort.value=['size','name'].includes(params.get('sort'))?params.get('sort'):'';
   const code=params.get('region');
   area.value=Object.hasOwn(provinces,code)?code:'';
   update();
 }
-query.oninput=area.onchange=update;
-$('clear').onclick=()=>{query.value=area.value='';update();query.focus();};
+query.oninput=area.onchange=sort.onchange=update;
+$('clear').onclick=()=>{query.value=area.value=sort.value='';update();query.focus();};
 for(const b of document.querySelectorAll('.finder .samples button'))b.onclick=()=>{
   query.value=b.textContent;area.value='';update();query.focus();
 };

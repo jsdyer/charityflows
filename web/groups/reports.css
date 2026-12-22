@@ -1,28 +1,68 @@
-.wrap{max-width:66rem;overflow-wrap:anywhere}
-.mast,.links{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.25rem}
-.hero{padding:2rem 0}.hero h1{font-size:clamp(2.1rem,5vw,4rem);max-width:24ch;line-height:1.06;letter-spacing:-.045em;margin:.45rem 0 1rem}
-.hero p{font: .9rem/1.5 var(--mono)}
-p,li{max-width:75ch;line-height:1.6}.lead{font-size:1.12rem;margin-top:0}
-.links{margin:1rem 0 1.5rem;font-weight:650}.go{padding:.75rem 1rem;background:#245041;color:white;border-radius:3px;text-decoration:none}.go:hover{background:#142e26;color:white;text-decoration:underline}
-.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));background:#19342e;color:white}
-.numbers div{padding:1.25rem}.numbers div+div{background:#254a3e}.numbers strong{display:block;font-size:clamp(1.55rem,4vw,2.35rem);color:#d2efa9;margin:.2rem 0}
-h2{margin-top:2rem}.card h2{font-size:1.4rem}.card .links{margin-bottom:0}
-table{table-layout:fixed;font-size:1rem;font-variant-numeric:tabular-nums}
-th,td{text-align:right;vertical-align:top;white-space:normal;padding:.8rem .45rem;border-bottom:1px solid var(--line)}
-th:first-child{text-align:left;width:34%}th small{display:block;font-size:.79rem;font-weight:400;margin-top:.25rem;line-height:1.45}
-td span{display:none}td i{display:block;height:.4rem;background:#457460;margin:.4rem 0 0 auto}
-details{margin:1rem 0}summary{cursor:pointer;font-weight:650}
-@media(max-width:720px){table,tbody,tr,th,td{display:block;width:100%}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}th:first-child{width:100%}th,td{padding:.28rem 0;border:0}td span{display:inline;float:left}tr{padding:.65rem 0;border-top:1px solid var(--line)}}
-@media print{.links,.mast{display:none}tr{break-inside:avoid}.numbers,.numbers div+div,.hero,header{background:white}.numbers,.numbers strong,.hero h1,.hero p{color:black}}
-.numbers small{color:inherit;font-size:.95rem}
-[hidden]{display:none!important}
-.finder .fields{display:grid;grid-template-columns:2fr 1fr auto;gap:.75rem;align-items:end}
-.finder .go{display:inline-block}.finder .samples button{min-height:2rem;border-radius:1rem;padding:.25rem .7rem}
-#found{margin:.8rem 0 .4rem;font-weight:650}#limits{font-size:.9rem;margin-bottom:0}
-.matches{border-left:3px solid #678561;padding:.35rem .75rem;background:#eef3e6}
-.matches ul{list-style:none;margin:0;padding:0}.matches li{margin:.2rem 0}.matches details{margin:.4rem 0}
-@media(max-width:680px){.finder .fields{grid-template-columns:1fr auto}.finder label:first-child{grid-column:1/-1}}
-.finder #limits{font-size:.88rem;max-width:90ch}.matches li+li{border-top:1px solid #c8d4bc;padding-top:.38rem;margin-top:.38rem}.matches b{white-space:nowrap}
-.card .links a{display:inline-flex;align-items:center;min-height:44px}
-.card .map-link.go{background:#30204a;color:white}
-.card .map-link.go:hover{background:#513676}
+p,li {max-width:75ch; line-height:1.6}
+.lead {font-size:1.1rem; margin-top:0}
+.links {margin:1rem 0}
+.sheet {max-width:66rem; margin-inline:auto}
+.numbers small {color:inherit; font-size:.95rem}
+.sheet h2 {margin-top:2rem}
+.sheet h3 {margin-top:1.5rem}
+.sheet h2,.sheet h3 {margin-bottom:.5rem}
+.sheet p {margin-block:.65rem}
+.sheet ul {padding-left:1.2rem}
+.sheet li+li {margin-top:.35rem}
+.sheet details {border-block:1px solid var(--rule); padding-block:.3rem; margin-top:1rem}
+th:first-child {width:32%}
+th small {display:block; font-size:.79rem; font-weight:400; margin-top:.25rem; line-height:1.45}
+td span {display:none}
+td i {display:block; height:.4rem; border-radius:1rem; background:var(--teal); margin:.4rem 0 0 auto}
+.movement,.movement-key {display:flex; max-width:44rem}
+.movement {height:.7rem; margin-top:1.1rem; border-radius:1rem; overflow:hidden}
+.movement-key {font-size:.88rem; font-weight:700; flex-wrap:wrap; gap:.4rem 1.25rem; margin:.4rem 0 1rem}
+.up {--colour:var(--teal)}
+.down {--colour:var(--clay)}
+.steady {--colour:#637c87}
+.movement span,.movement-key span::before {background:var(--colour)}
+.movement-key span::before {content:''; display:inline-block; width:.66rem; height:.66rem; margin-right:.4rem; border-radius:50%}
+.finder .fields {display:grid; grid-template-columns:2fr 1fr auto; gap:.75rem; align-items:end}
+.samples {margin-top:.8rem; gap:.45rem}
+.samples button {min-height:2.25rem; border-radius:2rem; padding:.32rem .7rem}
+#clear {min-height:46px}
+#combine {margin-top:.75rem}
+#found {margin:0; font-weight:700; flex:1 1 15rem}
+#limits {font-size:.9rem; margin-bottom:0}
+.result-line {display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1rem; margin-top:1rem; padding-top:1rem; border-top:1px solid var(--rule)}
+.result-line label {flex-direction:row; align-items:center; white-space:nowrap; gap:.65rem}
+.result-line select {min-width:0}
+.note {font-size:.9rem; color:var(--muted); max-width:96ch}
+.cards {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(22rem,100%),1fr)); gap:1rem}
+.card {display:flex; flex-direction:column; align-items:stretch; padding:1.15rem 1.3rem}
+.card h2 {font-size:1.45rem; line-height:1.18}
+.card h2 a {color:var(--ink); text-decoration:none}
+.card h2 a:hover {color:var(--clay); text-decoration:underline}
+.card p {margin:.25rem 0 .95rem; font-size:.95rem}
+.card .links {gap:.35rem .85rem; font-size:.88rem; margin-bottom:0}
+.card .links a {min-height:44px}
+.group-total {margin-top:auto; color:var(--muted); font-size:.88rem}
+.group-total b {font-size:1.2rem; letter-spacing:-.02em; color:var(--ink); margin-right:.15rem}
+.group-total small {display:block; margin-top:.2rem}
+.group-total span,.group-total i {display:block; height:.32rem; background:#d9e8e2; border-radius:1rem}
+.group-total span {margin-top:.35rem}
+.group-total i {background:var(--teal)}
+.matches {border-left:3px solid var(--teal); padding:.35rem .75rem; background:var(--wash)}
+.matches ul {list-style:none; margin:0; padding:0}
+.matches li {margin:.2rem 0}
+.matches details {margin:.4rem 0}
+.matches li+li {border-top:1px solid var(--rule); padding-top:.38rem; margin-top:.38rem}
+@media(max-width:800px){
+  table,tbody,tr,th,td {display:block; width:100%}
+  thead {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+  th:first-child {width:100%}
+  th,td {padding:.28rem 0; border:0}
+  td span {display:inline; float:left}
+  tr {padding:.65rem 0; border-top:1px solid var(--rule)}
+}
+@media(max-width:680px){
+  .finder .fields {grid-template-columns:1fr auto}
+  .finder label:first-child {grid-column:1/-1}
+  .card {padding:1rem}
+}
+@media print{.movement,.movement-key,table {print-color-adjust:exact}}

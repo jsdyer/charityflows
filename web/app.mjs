@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const currency = new Intl.NumberFormat('en-CA', { style:'currency', currency:'CAD', minimumFractionDigits:0, maximumFractionDigits:2 });
 const integer = new Intl.NumberFormat('en-CA');
-import {statuses, filingKey, filingIndex, searchText, giftHistory} from './filings.mjs?v=gift-history';
+import {statuses, filingKey, filingIndex, searchText, giftHistory, comparison} from './filings.mjs?v=river1';
 const geography = { AB:'Alberta', BC:'British Columbia', MB:'Manitoba', NB:'New Brunswick', NL:'Newfoundland and Labrador', NS:'Nova Scotia', NT:'Northwest Territories', NU:'Nunavut', ON:'Ontario', PE:'Prince Edward Island', QC:'Quebec', SK:'Saskatchewan', YT:'Yukon' };
 const money = cents => cents == null ? 'Unavailable' : currency.format(cents / 100);
 const memo = new Map();
@@ -48,6 +48,7 @@ function save() {
     if (value && !(field === 'sort' && value === 'name') && !(field === 'measure' && value === '2')) params.set(field, value);
   }
   if (historyRows.length) params.set('period', filingKey(historyRows, Number($('period').value)));
+  if (historyRows.length && $('prior').value) params.set('prior', $('prior').value);
   if (charity && !$('trail').hidden) {
     for (const [key,value] of Object.entries(trailParams())) params.set(key,value);
   }
@@ -77,12 +78,54 @@ function reportLinks(id,label,items) {
     box.append(a);
   }
 }
+// Only the explicit comparison link carries this page's selection to the group builder.
+const picks = new Map();
+function updateBasket() {
+  $('basket').hidden = picks.size === 0;
+  $('picked').textContent = picks.size === 1 ? 'Choose another charity to compare' : picks.size + ' selected';
+  $('compare').hidden = picks.size < 2;
+  $('basket-link').hidden = !picks.size;
+  $('basket-link').textContent = 'View list (' + picks.size + ') ↑';
+  $('compare').href = './groups/?' + new URLSearchParams({accounts:[...picks.keys()].join(',')});
+  $('picks').replaceChildren(...Array.from(picks, ([id, row], index) => {
+    const item = element('li');
+    const remove = element('button', row[1] + ' ×');
+    remove.type = 'button';
+    remove.setAttribute('aria-label', 'Remove ' + row[1] + ' ' + id);
+    remove.onclick = () => {
+      togglePick(row);
+      const remaining = $('picks').querySelectorAll('button');
+      (remaining[index] || remaining[index-1] || $('query')).focus();
+    };
+    item.append(remove);
+    return item;
+  }));
+  for (const box of $('results').querySelectorAll('input')) {
+    box.checked = picks.has(box.value);
+    box.disabled = !box.checked && picks.size >= 250;
+  }
+  const pinned = picks.has(charity?.[0]);
+  $('pin').textContent = pinned ? 'Remove from comparison' : '+ Add to comparison';
+  $('pin').disabled = !pinned && picks.size >= 250;
+}
+function togglePick(row) {
+  if (!picks.delete(row[0]) && picks.size < 250) picks.set(row[0], row);
+  updateBasket();
+}
+$('pin').onclick = () => togglePick(charity);
+$('clear-basket').onclick = () => {
+  picks.clear();
+  updateBasket();
+  $('query').focus();
+};
+
 function drawList(updateLink = true) {
   const text = normalized(searchText($('query').value));
   const tokens = text.split(' ').filter(Boolean);
   reportLinks('group-suggestions','Related group reports',text.length<3?[]:
     reports.filter(g=>g.numbers.has(text.toUpperCase())||tokens.every(t=>g.aliases.includes(t))));
   const region = $('region').value, type = $('designation').value;
+  $('clear').hidden = !($('query').value || region || type || $('sort').value !== 'name');
   const sorted = $('sort').value === 'revenue' ? sortedRevenue : directory;
   let hits = sorted.filter(r => (!region || r[2] === region) && (!type || r[4] === type) && tokens.every(t => r[7].includes(t)));
   if (text) {
@@ -101,17 +144,47 @@ function drawList(updateLink = true) {
     if(alias && normalized(alias)!==r[8])b.append(element('small',alias));
     b.append(element('strong', r[1]), element('small', [locationFor(r), r[0], r[6] && 'Latest filing ' + r[6]].filter(Boolean).join(' · ')));
     b.addEventListener('click', () => navigate(r));
-    return b;
+    const result = element('div', undefined, 'result');
+    const add = element('label','Compare');
+    const box = element('input');
+    box.type = 'checkbox';
+    box.value = r[0];
+    box.setAttribute('aria-label','Compare ' + r[1] + ' ' + r[0]);
+    box.onchange = () => togglePick(r);
+    add.prepend(box);
+    result.append(b, add);
+    return result;
   });
   $('results').replaceChildren(...list);
+  updateBasket();
   $('more').hidden = perPage >= hits.length;
   if (updateLink) save();
 }
 
-function metric(label, value) {
-  const m = element('div', undefined, 'metric');
-  m.append(element('strong', money(value)), element('span', label));
-  return m;
+function drawMetrics(row, baseline) {
+  const index = Number($('period').value);
+  const choices = [option('Single filing','off')];
+  historyRows.forEach((r,i) => {
+    if (r[0] < row[0]) choices.push(option(r[0] + ' · dataset ' + r[1], filingKey(historyRows, i)));
+  });
+  $('prior').replaceChildren(...choices);
+  $('baseline').hidden = choices.length === 1;
+  const result = comparison(historyRows, index, baseline || choices[1]?.value);
+  if (result) $('prior').value = filingKey(historyRows, result.prior);
+  $('metrics').replaceChildren(...['Revenue','Expenditures','Assets','Liabilities'].map((label, i) => {
+    const card = element('div', undefined, 'metric');
+    card.append(element('span', label), element('strong', money(row[2+i])));
+    if (result) {
+      const change = result.changes[i];
+      const delta = change == null ? 'Change unavailable' : change === 0 ? 'Unchanged' :
+        (change > 0 ? '↑ ' : '↓ ') + money(Math.abs(change));
+      card.append(element('small', delta), element('small', 'Earlier · ' + money(historyRows[result.prior][2+i])));
+    }
+    return card;
+  }));
+  $('change-note').textContent = result ? 'Change since ' + historyRows[result.prior][0] +
+    ' in reported Canadian dollars. Fiscal periods can differ in length.' :
+    baseline && baseline !== 'off' ? 'That earlier filing is unavailable. Showing one filing.' : '';
 }
 function drawBars() {
   const metric = Number($('measure').value);
@@ -200,10 +273,10 @@ function showExample() {
   }
   $('see-example').hidden = false;
 }
-function drawPeriod() {
+function drawPeriod(baseline) {
   const row = historyRows[Number($('period').value)];
   if (!row) return;
-  $('metrics').replaceChildren(...['Revenue','Expenditures','Assets','Liabilities'].map((label, i) => metric(label, row[2 + i])));
+  drawMetrics(row, baseline);
   $('report-source').href = manifest.sources[row[1]];
   const basis = row[9];
   $('quota-basis').textContent = basis
@@ -290,7 +363,7 @@ async function open(row, savedPeriod, jump = true, target = null) {
   $('placeholder').hidden = true;
   $('view').hidden = false;
   const showTrail = setupTrail(target);
-  drawPeriod();
+  drawPeriod(target?.get('prior'));
   if (showTrail) {
     displayTrail();
     return;
@@ -436,9 +509,10 @@ function drawTrail(cause) {
 }
 
 async function init() {
-  let ready = false, pendingQuery = $('query').value || undefined;
+  let ready = false, submitted = false, pendingQuery = $('query').value || undefined;
   function search() {
     if (!ready) {
+      submitted = false;
       pendingQuery = $('query').value;
       return;
     }
@@ -446,10 +520,49 @@ async function init() {
     perPage = 15;
     timer = setTimeout(() => drawList(), 120);
   }
-  $('find-charity').onclick = () => {
+  function find() {
     $('query').focus({preventScroll:true});
+    $('query').scrollIntoView({block:'center'});
+  }
+  function submit() {
+    if (!$('query').value.trim()) return find();
+    clearTimeout(timer);
+    if (!ready) {
+      submitted = true;
+      $('result-status').scrollIntoView({block:'center'});
+      return;
+    }
+    drawList();
+    ($('results').querySelector('button') || $('clear')).focus({preventScroll:true});
     $('directory').scrollIntoView({block:'start'});
+  }
+  $('back-to-search').onclick = find;
+  $('basket-link').onclick = () => {
+    (picks.size > 1 ? $('compare') : $('clear-basket')).focus({preventScroll:true});
+    $('basket').scrollIntoView({block:'center'});
   };
+  $('find-charity').addEventListener('click',submit);
+  $('clear').onclick = () => {
+    for (const id of ['region','designation','sort']) $(id).selectedIndex = 0;
+    $('query').value = '';
+    perPage = 15;
+    drawList();
+    find();
+  };
+  $('finance-jump').onclick = () => {
+    $('history').open = true;
+    $('history').querySelector('summary').focus();
+  };
+  $('prior').onchange = () => {
+    drawMetrics(historyRows[Number($('period').value)], $('prior').value);
+    save();
+    $('action-status').textContent = '';
+  };
+  $('query').addEventListener('keydown', event => {
+    if (event.key !== 'Enter' || event.isComposing) return;
+    event.preventDefault();
+    submit();
+  });
   $('query').addEventListener('input', search);
   $('see-example').onclick = () => $('example-flow').focus();
   for (const button of document.querySelectorAll('[data-query]')) {
@@ -457,6 +570,7 @@ async function init() {
     button.addEventListener('click', () => {
       $('query').value = button.dataset.query;
       search();
+      submit();
     });
   }
   try {
@@ -517,13 +631,12 @@ async function init() {
     $('track-gifts').focus();
   };
   $('jump-gifts').addEventListener('click', () => $('gift-title').focus());
-  $('query').addEventListener('keydown', event => {
-    if (event.key !== 'Enter' || event.isComposing) return;
-    clearTimeout(timer);
+  $('more').addEventListener('click', () => {
+    const next = perPage;
+    perPage += 15;
     drawList();
-    $('results').querySelector('button')?.focus();
+    $('results').children[next]?.querySelector('button')?.focus();
   });
-  $('more').addEventListener('click', () => { perPage += 15; drawList(); });
   $('period').addEventListener('change', () => { drawPeriod(); $('action-status').textContent = ''; });
   $('measure').addEventListener('change', () => { drawBars(); save(); $('action-status').textContent = ''; });
   $('copy').addEventListener('click', async () => {
@@ -543,5 +656,6 @@ async function init() {
   for (const field of ['region','designation','sort']) $(field).disabled = false;
   window.addEventListener('popstate', restore);
   restore();
+  if (submitted && !charity) submit();
 }
 init();

@@ -4,44 +4,55 @@
 <title>Compare charity chapters and local centres · Charity Flows</title>
 <meta name="description" content="Compare RASC astronomy centres and other Canadian charity groups by revenue, spending, assets and gifts. Map the accounts and open the filings behind each figure.">
 <link rel="canonical" href="https://coolcode.ca/charityflows/groups/">
-<link rel="icon" type="image/svg+xml" href="../giving.svg"><meta name="theme-color" content="#30204a">
-<link rel="stylesheet" href="../style.css?v=gifts"><link rel="stylesheet" href="groups.css?v=3"><link rel="stylesheet" href="map.css?v=2"><link rel="stylesheet" href="picker.css">
-<script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script><script type="module" src="app.mjs?v=6"></script>
-</head><body>
-<header><nav class="wrap mast"><a href="../">← Charity Flows</a><a href="/">CoolCode.ca</a></nav>
-<div class="hero"><div class="wrap"><h1>Compare charity groups</h1><p>Compare local chapters, foundations and other charities, even when they file under different names. Pick a group or build your own.</p>
-<p class="stamp">Index last updated <time datetime="{{built}}" data-coolcode-data-date>{{built}}</time> UTC · 2003–2025</p></div></div></header>
-<main class="wrap">
+<link rel="icon" type="image/svg+xml" href="../giving.svg"><meta name="theme-color" content="#163e4e">
+<link rel="stylesheet" href="../common.css"><link rel="stylesheet" href="interior.css"><link rel="stylesheet" href="groups.css?v=4"><link rel="stylesheet" href="map.css?v=3"><link rel="stylesheet" href="picker.css?v=3">
+<script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script><script type="module" src="app.mjs?v=7"></script>
+</head><body data-no-coolcode-discovery>
+<a href="#main" class="skip">Skip to comparison</a>
+<header><nav class="wrap mast" aria-label="Charity Flows"><a href="../">← Charity Flows</a><a href="./reports/">Group reports</a><a href="../disbursement-quota/">Spending rules</a><a href="/">CoolCode.ca</a></nav>
+<div class="byline"><div class="wrap"><p class="kicker">Canadian charity filings</p><h1>Compare charity groups</h1>
+<p>Pick a network or build your own list. Follow the same accounts through time, across provinces and between donors.</p>
+<p class="stamp">Index updated <time datetime="{{built}}" data-coolcode-data-date>{{built}}</time> UTC · 2003–2025</p></div></div></header>
+<main class="wrap" id="main">
 <p id="status" role="status">Opening the comparison…</p>
 <noscript><a href="./reports/">Read the group reports without JavaScript</a>. Enable JavaScript to compare accounts. <a href="../">Return to Charity Flows</a>.</noscript>
 <div id="ready" hidden>
+<section class="panel options" aria-label="Comparison settings">
 <div class="controls" id="comparison-controls" tabindex="-1">
 <label>Charity group<select id="group"></select></label>
 <label>Measure<select id="metric"></select></label>
 <label>Starting year<select id="from"></select></label>
-<label>Fiscal year ending<select id="year"></select></label>
+<label>Selected year<select id="year"></select></label>
 </div>
+<div class="switches"><button type="button" id="swap">⇄ Swap years</button><a href="./reports/">Find groups by name or city →</a></div>
 <details id="builder"><summary>Build your own group</summary></details>
+</section>
 <section class="panel report" aria-labelledby="title">
 <div class="heading"><h2 id="title"></h2><div class="actions"><button id="share">Copy comparison link</button><button id="download">Download CSV</button></div></div>
 <p id="copied" role="status"></p><input id="manual" aria-label="Comparison link" readonly hidden>
-<p id="description"></p><p class="report-links"><a id="story"></a><a href="./reports/">Find groups by name or city</a><a href="#chapter-map">Jump to map ↓</a></p>
+<p id="description"></p>
+<nav class="report-links" aria-label="In this group"><a href="#transfers" id="inspect-gifts">Gifts</a><a href="#history-title">History</a><a href="#chapter-map">Map</a><a href="#accounts">Accounts</a><a id="story"></a></nav>
 <label class="toggle"><input type="checkbox" id="national"> Include the national office</label>
 <div class="summary" aria-live="polite" aria-atomic="true"><div><span id="total-label"></span><strong id="total"></strong><span id="coverage"></span></div><div><span id="change-label"></span><strong id="change"></strong><span id="matched"></span></div></div>
 <p id="highlight"></p>
 <p class="caution" id="caution"></p>
-<details id="transfers">
+</section>
+<details class="panel" id="transfers">
   <summary>Which gifts stayed within the group? <span id="transfer-year"></span></summary>
   <p class="hint">Match recipient registrations against every selected account, regardless of the map region. The donor’s fiscal year determines the date. An ID match alone cannot verify the recipient’s accounting or affiliation. Keep these gifts separate from revenue totals.</p>
   <p id="transfer-status" role="status"></p>
   <div id="transfer-results"></div>
 </details>
-<h3 id="history-title">Group history</h3>
+<section class="panel trend" aria-labelledby="history-title">
+<h2 id="history-title" tabindex="-1">Group history</h2>
 <p class="hint">Choose a bar to change the selected year. The number of reporting accounts can change. A dash means no usable figures.</p>
+<p id="readout"></p>
 <div id="history" aria-labelledby="history-title" role="group"></div>
 <p id="year-note" class="hint"></p>
-<section id="chapter-map" tabindex="-1" aria-labelledby="map-group"></section>
-<div class="heading"><h3>Which accounts reported?</h3><label class="order-label">Order by<select id="order">
+</section>
+<section class="panel" id="chapter-map" tabindex="-1" aria-labelledby="map-group"></section>
+<section class="panel" id="accounts" tabindex="-1" aria-labelledby="table-title">
+<div class="heading"><h2 id="table-title">Which accounts reported?</h2><label class="order-label">Order by<select id="order">
 <option value="now">Selected year · highest first</option><option value="now-low">Selected year · lowest first</option>
 <option value="before">Starting year · highest first</option><option value="before-low">Starting year · lowest first</option>
 <option value="delta">Largest increase</option><option value="fall">Largest decrease</option>
@@ -54,6 +65,7 @@
 <th scope="col" id="now-col"><span class="sort-label"></span><button type="button">Selected year</button></th>
 <th scope="col" id="change-col"><span class="sort-label"></span><button type="button">Change</button></th>
 </tr></thead><tbody id="rows"></tbody></table>
+<p class="links"><a href="#comparison-controls">↑ Change the comparison</a></p>
 </section>
 <section id="roster" class="panel"><h2>Which organizations are included?</h2><p><span id="reviewed"></span> · <a href="#ready">Back to comparison</a></p><p id="scope"></p><div id="gaps"></div><details><summary>Check names, registration numbers and sources</summary><ul id="matches"></ul><ul id="sources"></ul></details></section>
 <details class="panel methods"><summary>How the comparison works</summary>
@@ -63,4 +75,6 @@
 <p>On recent returns, revenue, spending, assets and liabilities use CRA T3010 lines 4700, 5100, 4200 and 4350. Revenue less spending requires both figures. Matched gifts sum positive recipient entries linked to the filing, including entries beyond the 40 shown in the individual profile. The 2011 package has no recipient table. A zero matched amount means no positive matched entries. The 2025 package may still grow.</p>
 <p><a href="../manifest.json">CRA packages and file dates</a> · <a href="https://github.com/jsdyer/charityflows">Method and source code</a></p>
 </details>
-</div></main></body></html>
+</div></main>
+<footer class="wrap"><p data-coolcode-commitments>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></p></footer>
+</body></html>

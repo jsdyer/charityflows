@@ -40,14 +40,17 @@ def page(path, title, description, heading, body, built, article=True):
 <meta name="description" content="{esc(description)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="{'article' if article else 'website'}"><meta property="og:url" content="{url}">
-<link rel="icon" type="image/svg+xml" href="../../giving.svg"><meta name="theme-color" content="#30204a">
-<link rel="stylesheet" href="../../style.css?v=gifts"><link rel="stylesheet" href="../reports.css?v=3">
+<link rel="icon" type="image/svg+xml" href="../../giving.svg"><meta name="theme-color" content="#163e4e">
+<link rel="stylesheet" href="../../common.css"><link rel="stylesheet" href="../interior.css"><link rel="stylesheet" href="../reports.css?v=4">
 <script type="application/ld+json">{schema}</script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
-<body><header><nav class="wrap mast"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="../../disbursement-quota/">Spending rules</a><a href="/">CoolCode.ca</a></nav>
-<div class="hero"><div class="wrap"><p>CHARITY FLOWS / CANADA</p><h1>{esc(heading)}</h1>
-<p>By Jeffrey Dyer · Data last updated <time data-coolcode-data-date datetime="{built}">{built}</time> UTC</p></div></div></header>
-<main class="wrap">{body}</main></body></html>'''
+<body data-no-coolcode-discovery><a href="#main" class="skip">Skip to {'report' if article else 'groups'}</a>
+<header><nav class="wrap mast" aria-label="Charity Flows"><a href="../../">← Charity Flows</a><a href="../reports/">Group reports</a><a href="../../disbursement-quota/">Spending rules</a><a href="/">CoolCode.ca</a></nav>
+<div class="byline"><div class="wrap"><p class="kicker">{'Group report' if article else 'Charity Flows'}</p><h1>{esc(heading)}</h1>
+<p class="stamp">By Jeffrey Dyer · Updated <time data-coolcode-data-date datetime="{built}">{built}</time> UTC</p></div></div></header>
+<main class="wrap" id="main">{body}</main>
+<footer class="wrap"><p data-coolcode-commitments>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></p></footer>
+</body></html>'''
 
 
 def comparison(key, start, end):
@@ -68,7 +71,7 @@ def report(g, accounts, manifest, start, end):
     title = f'{name} revenue, spending and assets, {start}–{end}'
     desc = f'Compare {len(local)} Canadian charity accounts for {name}. See revenue, spending and assets, check which returns are missing and open individual CRA filings.'
     query = comparison(key, start, end)
-    body = [f'<article><p class="lead">{esc(g["description"])}</p>',
+    body = [f'<article class="sheet"><p class="lead">{esc(g["description"])}</p>',
             '<nav class="links">'+link('Compare years →',query,'go')+link('View map',query+'#chapter-map')+link('See individual returns','#returns')+'</nav>',
             f'<section class="numbers"><div><small>{end} reported revenue</small><strong>{money(total)}</strong>{len(usable)} of {len(local)} selected accounts</div>']
     if paired:
@@ -81,8 +84,16 @@ def report(g, accounts, manifest, start, end):
         up = sum(amount(m,end)>amount(m,start) for m in paired)
         down = sum(amount(m,end)<amount(m,start) for m in paired)
         steady = len(paired)-up-down
-        pattern = ', '.join(f'{n} {word}' for n,word in [(up,'reported an increase'),(down,'reported a decrease'),(steady,'reported the same amount')] if n)
-        body.append(f'<p>Across the same {len(paired)} accounts, reported revenue went from {money(a)} in {start} to {money(b)} in {end}. Of those accounts, {pattern}.</p>')
+        body.append(f'<p>Across the same {len(paired)} accounts, reported revenue went from {money(a)} in {start} to {money(b)} in {end}.</p>')
+        body.append('<div class="movement" aria-hidden="true">')
+        for kind, n in [('up',up), ('down',down), ('steady',steady)]:
+            if n:
+                body.append(f'<span class="{kind}" style="flex:{n}"></span>')
+        body.append('</div><div class="movement-key">')
+        for kind, n, direction in [('up',up,'increased'), ('down',down,'decreased'), ('steady',steady,'stayed level')]:
+            if n:
+                body.append(f'<span class="{kind}">{n} {direction}</span>')
+        body.append('</div>')
         for direction, label in [(1,'increase'),(-1,'decrease')]:
             m=max(paired,key=lambda m:direction*(amount(m,end)-amount(m,start)))
             x,y=amount(m,start),amount(m,end)
@@ -179,27 +190,31 @@ def write(dist, groups, accounts, manifest):
                 account.get('name'),*m.get('aliases',[])
             ])
         map_url = comparison(slug, start, end) + '#chapter-map'
-        cards.append(f'''<article class="card" data-group="{slug}">
+        cards.append(f'''<article class="card" data-group="{slug}" data-count="{count}">
 <h2><a class="map-link" href="{esc(map_url)}" aria-label="{esc(g['title'])} map">{esc(g["title"])}</a></h2><p class="scope-description">{esc(g["description"])}</p>
-<p class="group-total"><b>{money(total)}</b> in {end} group revenue · {usable} of {count} accounts</p>
-<div class="matches" hidden></div><div class="links"><a class="map-link go" href="{esc(map_url)}" aria-label="Open map for {esc(g['title'])}">Open map →</a><a href="../{slug}/" aria-label="Read report for {esc(g['title'])}">Read report</a></div></article>''')
+<div class="group-total"><b>{money(total)}</b> in {end} revenue
+<small>{usable} of {count} accounts with a figure</small><span aria-hidden="true"><i style="width:{100*usable/count:.2f}%"></i></span></div>
+<div class="matches" hidden></div><div class="links"><a class="map-link go" href="{esc(map_url)}" aria-label="Open map for {esc(g['title'])}">Open map →</a><a href="../{slug}/" aria-label="Read report for {esc(g['title'])}">Read report</a><a class="compare-link" href="{esc(comparison(slug,start,end))}" aria-label="Compare years for {esc(g['title'])}">Compare years</a></div></article>''')
         numbers=' '.join(m['bn'] for m in g['members'] if m['bn'])
         aliases=' '.join([g['title'],slug,*g.get('aliases',[]),*(word for m in g['members'] for word in [m['label'],*m.get('aliases',[])])])
         names={m['bn']:[m['label'],*m.get('aliases',[])] for m in g['members'] if m['bn']}
         labels=esc(json.dumps(names,ensure_ascii=False,separators=(',',':')))
         shortcuts.append(f'<a data-labels="{labels}" href="./groups/{slug}/" data-numbers="{numbers}" data-group="{esc(group_names)}" data-aliases="{esc(aliases)}">{esc(g["title"])}</a>')
     index=json.dumps(directory,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    intro=f'''<p class="lead">Choose a group to open its map. Some groups share a national organization. Others bring together independent charities working on the same subject. Pick a province or territory to see local accounts, or read the report for a five-year comparison. Search your city to find charities across groups.</p>
+    intro=f'''<p class="lead">Find local chapters and independent charities by city or cause. Open a map, compare filings or read the {start}–{end} report for each group.</p>
 <noscript><p>The maps need JavaScript. Each Read report link opens the figures and individual returns without it.</p></noscript>
 <section class="finder panel" hidden aria-label="Find charity groups">
 <div class="fields"><label>Group, charity, city or registration number<input type="search" id="find" placeholder="Try Halifax, McGill or SPCA"></label>
 <label>Filing province or territory<select id="area"><option value="">Anywhere</option></select></label><button type="button" id="clear">Clear</button></div>
 <div class="samples">Try <button type="button">Halifax</button><button type="button">Vancouver</button><button type="button">RASC</button><button type="button">Hospital</button><button type="button">Lighthouse</button><button type="button">Free-Net</button><button type="button">Aviation</button><button type="button">Railway</button><button type="button">Symphony</button><button type="button">Science</button></div>
-<p id="found" role="status"></p><a class="go" id="combine" hidden></a>
+<div class="result-line"><p id="found" role="status"></p>
+<label>Sort groups<select id="sort-groups"><option value="">Default order</option><option value="name">Name · A to Z</option><option value="size">Most local accounts</option></select></label></div>
+<a class="go" id="combine" hidden></a><a id="all-charities" hidden>Search the full charity directory →</a>
 <p id="limits" hidden>Amounts show {end} revenue. A dash means no single figure. Compare includes each matched account once and skips national offices. Locations use the latest filing address.</p>
 </section>
 <nav class="links">{link('Explore the map','../#chapter-map')}{link('Choose your own charities','../?build=1#builder')}</nav>
-<script id="directory" type="application/json">{index}</script><script type="module" src="../finder.mjs?v=2"></script>'''
+<p class="note">Group figures cover selected accounts and exclude national offices. Transfers between charities can appear twice. All amounts are in Canadian dollars.</p>
+<script id="directory" type="application/json">{index}</script><script type="module" src="../finder.mjs?v=3"></script>'''
     folder=dist/'groups/reports'
     folder.mkdir(exist_ok=True)
     (folder/'index.html').write_text(page(paths[2],'Canadian charity groups and chapter finances','Explore Canadian charity networks by local registration. Compare revenue, spending and assets across years with links to CRA returns.','Canadian charity groups',intro+'<div class="cards">'+''.join(cards)+'</div>',manifest['built'],False))

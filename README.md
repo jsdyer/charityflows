@@ -7,6 +7,14 @@ Select an amount in the CanadaHelps example to open its exact recipient row. Fol
 Search the UK registers for England and Wales, Scotland and Northern Ireland. Try “astronom” to find astronomy societies. Choose two registrations to compare income, expenditure and year ends in pounds.
 <!-- /coolcode:guide -->
 
+## Comparing filings and charities
+
+Search the Canadian directory by name, city or registration number. Check **Compare** on a result or add the open profile. Keep searching to add more registrations, then choose **Compare finances** to open a custom group. The selection stays in the current page until you leave or reload. The group link contains the selected registration numbers.
+
+In a profile, **Compare with** starts at the previous available fiscal end. Choose an earlier return or **Single filing**. Each change is the selected figure minus the earlier one, in nominal Canadian dollars. Missing amounts stay unavailable. Periods can have different lengths. The optional `prior` fragment field uses the same dated return key as `period`. Older links still work.
+
+Run `python3 tests/comparison_browser.py http://localhost:8000/` against a served build to exercise both comparison paths. Set `CHROME_BIN` for a local browser. The illustrations and typefaces are served locally. DM Sans and Fraunces licences are in `web/fonts/`.
+
 ## UK charity registers
 
 The searchable directory comes from the [Charity Commission full register extract](https://register-of-charities.charitycommission.gov.uk/register/full-register-download). The collector refreshes it weekly, including registered main charities. Responding to a search loads public organisation names and registration numbers. Selecting a charity loads its reporting period, income, expenditure and official profile identifier. The shared URL retains the selected pair.

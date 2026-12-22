@@ -5,9 +5,12 @@
 #builder .pick-columns { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:1.1rem; margin:.95rem 0 .35rem; }
 #builder .pick-columns > div { min-width:0; }
 #builder .pick-body ul { list-style:none; margin:.35rem 0; padding:0; }
-#builder .pick-body li { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.55rem; border-top:1px solid var(--line); padding:.5rem 0; font-size:.9rem; }
+#builder .pick-body li { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.55rem; border-top:1px solid var(--rule); padding:.5rem 0; font-size:.9rem; }
 #builder .pick-body small { display:block; font-size:.8rem; }
 #builder .pick-body button { min-height:44px; max-width:100%; }
 @media(max-width:700px) {
   #builder .pick-columns { grid-template-columns:minmax(0,1fr); }
 }
+#builder .pick-columns>div:last-child {padding:1rem;background:var(--wash);border-radius:.8rem}
+#builder .pick-body small {display:block}
+#builder .pick-body .pick-columns li {gap:.3rem}
