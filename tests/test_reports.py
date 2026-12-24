@@ -28,6 +28,7 @@ class Reports(unittest.TestCase):
             self.assertEqual(len(urls),len(set(urls)))
             self.assertIn(reports.ROOT+'groups/example/',urls)
             self.assertIn(reports.ROOT+'disbursement-quota/',urls)
+            self.assertIn(reports.ROOT+'nonprofits/',urls)
             directory=(root/'groups/reports/index.html').read_text()
             self.assertEqual(directory.count('href="../?group=example&amp;year=2024&amp;from=2019#chapter-map"'),2)
             self.assertIn('href="../example/" aria-label="Read report for A &amp; B"',directory)

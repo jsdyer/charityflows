@@ -166,7 +166,7 @@ def report(g, accounts, manifest, start, end):
 def write(dist, groups, accounts, manifest):
     end=int(max(manifest['sources']))-1
     start=end-5
-    paths=['','groups/','groups/reports/','disbursement-quota/']
+    paths=['','groups/','groups/reports/','disbursement-quota/','nonprofits/']
     cards=[]
     directory={}
     shortcuts=[]
