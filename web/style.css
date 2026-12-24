@@ -243,3 +243,6 @@ footer :focus-visible{outline-color:#fff}
 .uk-comparison article{background:white;border-color:var(--line);border-radius:1rem}
 #uk-results button{max-width:35%;overflow-wrap:anywhere}
 @media(max-width:430px){#uk-results li{align-items:flex-start;flex-direction:column}#uk-results button{max-width:100%}}
+
+@media(min-width:1021px){.paths{grid-template-columns:repeat(4,minmax(0,1fr))}.paths a{padding:1.2rem .95rem;gap:.65rem}}
+@media(min-width:681px) and (max-width:1020px){.paths{grid-template-columns:repeat(2,minmax(0,1fr))}.paths a:nth-child(3){border-left:0}.paths a:nth-child(n+3){border-top:1px solid var(--line)}}

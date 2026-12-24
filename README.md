@@ -5,6 +5,8 @@ Find Ronald McDonald House by entering **RMHC**, **Ronald MacDonald** or **Manoi
 Trace Vancouver Foundation gifts to UBC across 2012–2025. Select the 2024 amount to open the exact gift, or compare both registrations’ revenue for the chosen years. Check possible federal grants for the recipient using its registration number. Verify the suggested name and location.
 Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. In the 2024 Ronald McDonald House comparison, expand the gift breakdown and toggle the national office to see which recipients match the selected registrations. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
 Search the UK registers for England and Wales, Scotland and Northern Ireland. Try “astronom” to find astronomy societies. Choose two registrations to compare income, expenditure and year ends in pounds.
+
+[Open Nonprofit Ledger](https://coolcode.ca/charityflows/nonprofits/) to look up a federal corporation. Compare CIRA’s accounts across March year ends or open RASC to trace a shared business number into its charity filings.
 <!-- /coolcode:guide -->
 
 ## Comparing filings and charities
@@ -100,3 +102,13 @@ GitHub Actions schedules refreshes through [pages.yml](.github/workflows/pages.y
 
 The [CoolCode VPS watchdog](https://github.com/jsdyer/jsdyer.github.io/tree/main/services/refresh-watchdog) checks the central registry every five minutes. With GitHub App access, it can request an overdue run through GitHub Actions after a grace period. A dispatch alone does not confirm publication. Compare the [run history](https://github.com/jsdyer/charityflows/actions) with the [published freshness data](https://coolcode.ca/charityflows/manifest.json).
 <!-- /schedule-reliability -->
+
+## Nonprofit Ledger pilot
+
+The directory covers 50,368 active corporations under the Canada Not-for-profit Corporations Act on December 24, 2026. The nine-digit business number appears in the 2003–2025 index for 11,503 rows and has no match for 38,387. The other 478 lack a number. The index is historical. Consult the CRA for current registration. The location describes a registered office. The annual corporate return year does not identify financial statements.
+
+### Expand or customize
+
+This is an independently reviewed edition. Build the normal charity directory first. Download the active non-CBCA CSV from [ISED](https://open.canada.ca/data/en/dataset/0032ce54-c5dd-4b66-99a0-320a7b5e99f2) and the non-qualified donee files from [2024](https://open.canada.ca/data/en/dataset/80c00cdb-1358-415c-bb8b-0de7f12675b8) and [2025](https://open.canada.ca/data/en/dataset/4b60228a-2b78-45d3-8e05-f7150b8fe8d8). Exact resource URLs are in `scripts/nonprofits.py`. Run `python3 scripts/nonprofits.py federal.csv dist/index.json grants24.csv grants25.csv` then review counts, dates, examples and tests before rebuilding. T1441 rows require an exact single-corporation name after normalizing spacing and case, at least 12 characters, Canada or blank country, a corporate business number and no existing overlap with charity accounts. There are 672 possible matches for 377 organizations. Names alone cannot prove identity.
+
+The eight reviewed [Corporations Canada](https://api.ised-isde.canada.ca/en/docs?api=corporation) examples in `web/nonprofits/checks.json` preserve soliciting classification and statement receipt dates on December 22, 2026. Verify the corporation number, record every receipt date including duplicates, and distinguish a checked empty list from no check. To expand the examples add a short label and compare the relevant public disclosures linked in the app. Two-year figures come from CIRA and OICR reports. The VANIX figure covers network assets only. Documents are linked separately. The monthly build retains these reviewed files. No private keys or raw address files are needed by visitors.

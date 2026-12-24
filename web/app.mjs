@@ -136,6 +136,12 @@ function drawList(updateLink = true) {
     }
   }
   $('result-status').textContent = hits.length ? integer.format(hits.length) + (hits.length === 1 ? ' charity' : ' charities') : 'No matches. Try fewer words or clear a filter.';
+  if (!hits.length) {
+    const next = document.createElement('a');
+    next.href = './nonprofits/';
+    next.textContent = 'Try the federal non-profit directory →';
+    $('result-status').append(' ', next);
+  }
   const list = hits.slice(0, perPage).map(r => {
     const b = element('button');
     b.type = 'button';

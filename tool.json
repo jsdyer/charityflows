@@ -1,7 +1,7 @@
 {
   "id": "charityflows",
   "title": "Charity Flows",
-  "description": "Find Canadian charities by familiar or registered names. Compare filings, follow gifts from 2003 to 2025 and try the CRA disbursement quota calculator.",
+  "description": "Find Canadian charities, compare filings and gifts, check spending requirements and explore federal non-profits in Nonprofit Ledger.",
   "category": "disclosures",
   "tags": [
     "cra",
@@ -45,7 +45,13 @@
     "food banks by city",
     "QEII",
     "Halifax charities",
-    "Langley charities"
+    "Langley charities",
+    "Nonprofit Ledger",
+    "federal non-profits",
+    "CIRA",
+    "VANIX",
+    "TorIX",
+    "corporate filings"
   ],
   "icon": "hand-heart",
   "url": "/charityflows/",
