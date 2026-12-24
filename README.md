@@ -1,13 +1,15 @@
 # Charity Flows
 
 <!-- coolcode:guide -->
-Find Ronald McDonald House by entering **RMHC**, **Ronald MacDonald** or **Manoir Ronald McDonald**. These search hints lead to the reviewed registrations. Use each charity’s legal name and number when checking its return.
+Find Ronald McDonald House by entering RMHC, Ronald MacDonald or Manoir Ronald McDonald. These search hints lead to the reviewed registrations. Use each charity’s legal name and number when checking its return.
 Trace Vancouver Foundation gifts to UBC across 2012–2025. Select the 2024 amount to open the exact gift, or compare both registrations’ revenue for the chosen years. Check possible federal grants for the recipient using its registration number. Verify the suggested name and location.
 Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. In the 2024 Ronald McDonald House comparison, expand the gift breakdown and toggle the national office to see which recipients match the selected registrations. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
 Search the UK registers for England and Wales, Scotland and Northern Ireland. Try “astronom” to find astronomy societies. Choose two registrations to compare income, expenditure and year ends in pounds.
 
-[Open Nonprofit Ledger](https://coolcode.ca/charityflows/nonprofits/) to look up a federal corporation. Compare CIRA’s accounts across March year ends or open RASC to trace a shared business number into its charity filings.
+Open Nonprofit Ledger to look up a federal corporation. Compare CIRA’s accounts across March year ends or open RASC to trace a shared business number into its charity filings.
 <!-- /coolcode:guide -->
+
+[Open Nonprofit Ledger](https://coolcode.ca/charityflows/nonprofits/)
 
 ## Comparing filings and charities
 
