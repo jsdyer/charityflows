@@ -77,7 +77,7 @@ function show(r){
   if(!checks[id])profile.append(el('p','Not checked in this pilot. Follow the federal links above to look for statements.'))
   else{
     const [status,dates]=checks[id]
-    profile.append(el('p',status+' · Checked December 22, 2026'))
+    profile.append(el('p',status+' · Checked December 24, 2026'))
     if(!dates.length)profile.append(el('p','No statement entries appeared in this check. Statements may be available elsewhere. The check cannot establish whether any filing was required.'))
     else{
       const strip=el('div',null,'dates')

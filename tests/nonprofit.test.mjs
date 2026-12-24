@@ -19,6 +19,13 @@ test('Population, overlap and independent filing checks',()=>{
   assert.equal(find('9388915','', 'match').total,1)
   assert.ok(Object.keys(hits).every(k=>rows.some(r=>r[0]===k && r[1] && !r[8].length)))
 })
+test('Receipts and published accounts have independent coverage',()=>{
+  assert.deepEqual(checks['3574946'][1],['2026-11-30','2025-10-20','2024-11-25','2023-11-29'])
+  assert.deepEqual(checks['9388915'],['Soliciting',[]])
+  assert.deepEqual(checks['9423826'],['Non-soliciting',[]])
+  assert.equal(new Set(checks['1185110'][1]).size < checks['1185110'][1].length,true)
+  assert.equal(Object.keys(reports).length,2)
+})
 test('The two-year statement figures reconcile',()=>{
   for(const r of Object.values(reports)) for(const row of r.data)
     assert.equal(row[0]-row[1]+(row.length===4?row[2]:0),row.at(-1))
