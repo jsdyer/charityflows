@@ -1,7 +1,7 @@
 {
   "id": "charityflows",
   "title": "Charity Flows",
-  "description": "Find Canadian charities, compare filings and gifts, check spending requirements and explore federal non-profits in Nonprofit Ledger.",
+  "description": "Compare Canadian charities, gifts and spending requirements. Search federal nonprofit filings, financial statements and funding agreements.",
   "category": "disclosures",
   "tags": [
     "cra",
@@ -51,7 +51,17 @@
     "CIRA",
     "VANIX",
     "TorIX",
-    "corporate filings"
+    "corporate filings",
+    "financial statements",
+    "soliciting corporations",
+    "federal agreements",
+    "CANARIE",
+    "OBSI",
+    "CCTS",
+    "Hockey Canada",
+    "airport authorities",
+    "compensation",
+    "T1441"
   ],
   "icon": "hand-heart",
   "url": "/charityflows/",
@@ -60,7 +70,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "CRA annual T3010 files from 2003 to 2025. The 2025 edition can grow. The 2011 package has no gift recipient file. The spending example uses separately reviewed CRA rules. Three UK registers provide the latest GBP filings for England and Wales, Scotland and Northern Ireland. The same charity can have multiple registrations.",
+    "detail": "CRA T3010 filings from 2003 to 2025. The latest package can grow. The 2011 package has no gift recipient file. Spending rules are reviewed separately. Nonprofit Ledger follows the December 2026 federal directory with monthly filing and agreement checks, plus selected issuer reports. Three UK registers provide GBP accounts. One charity can have multiple registrations.",
     "cadence": "Monthly"
   }
 }

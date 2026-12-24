@@ -6,7 +6,7 @@ Trace Vancouver Foundation gifts to UBC across 2012–2025. Select the 2024 amou
 Select an amount in the CanadaHelps example to open its exact recipient row. Follow a linked recipient to explore its own filings. Try Halifax in the group reports. Choose a group name to open its map. Pick a province to see the accounts there. In the 2024 Ronald McDonald House comparison, expand the gift breakdown and toggle the national office to see which recipients match the selected registrations. Read report opens the written comparison. Sort either year and follow any amount to its filing. Open the spending calculator from a recent return to explore how designation and the average on T3010 line 5900 affect the base disbursement quota.
 Search the UK registers for England and Wales, Scotland and Northern Ireland. Try “astronom” to find astronomy societies. Choose two registrations to compare income, expenditure and year ends in pounds.
 
-Open Nonprofit Ledger to look up a federal corporation. Compare CIRA’s accounts across March year ends or open RASC to trace a shared business number into its charity filings.
+In Nonprofit Ledger, compare CIRA’s accounts across March year ends. Check TorIX’s dated declaration against the registry summary. Open RASC to follow its charity filings and federal agreement versions separately.
 <!-- /coolcode:guide -->
 
 [Open Nonprofit Ledger](https://coolcode.ca/charityflows/nonprofits/)
@@ -105,7 +105,7 @@ GitHub Actions schedules refreshes through [pages.yml](.github/workflows/pages.y
 The [CoolCode VPS watchdog](https://github.com/jsdyer/jsdyer.github.io/tree/main/services/refresh-watchdog) checks the central registry every five minutes. With GitHub App access, it can request an overdue run through GitHub Actions after a grace period. A dispatch alone does not confirm publication. Compare the [run history](https://github.com/jsdyer/charityflows/actions) with the [published freshness data](https://coolcode.ca/charityflows/manifest.json).
 <!-- /schedule-reliability -->
 
-## Nonprofit Ledger pilot
+## Nonprofit Ledger
 
 The directory covers 50,368 active corporations under the Canada Not-for-profit Corporations Act on December 24, 2026. The nine-digit business number appears in the 2003–2025 index for 11,503 rows and has no match for 38,387. The other 478 lack a number. The index is historical. Consult the CRA for current registration. The location describes a registered office. The annual corporate return year does not identify financial statements.
 
@@ -113,4 +113,12 @@ The directory covers 50,368 active corporations under the Canada Not-for-profit 
 
 This is an independently reviewed edition. Build the normal charity directory first. Download the active non-CBCA CSV from [ISED](https://open.canada.ca/data/en/dataset/0032ce54-c5dd-4b66-99a0-320a7b5e99f2) and the non-qualified donee files from [2024](https://open.canada.ca/data/en/dataset/80c00cdb-1358-415c-bb8b-0de7f12675b8) and [2025](https://open.canada.ca/data/en/dataset/4b60228a-2b78-45d3-8e05-f7150b8fe8d8). Exact resource URLs are in `scripts/nonprofits.py`. Run `python3 scripts/nonprofits.py federal.csv dist/index.json grants24.csv grants25.csv` then review counts, dates, examples and tests before rebuilding. T1441 rows require an exact single-corporation name after normalizing spacing and case, at least 12 characters, Canada or blank country, a corporate business number and no existing overlap with charity accounts. There are 672 possible matches for 377 organizations. Names alone cannot prove identity.
 
-The eight reviewed [Corporations Canada](https://api.ised-isde.canada.ca/en/docs?api=corporation) examples in `web/nonprofits/checks.json` preserve soliciting classification and statement receipt dates on December 24, 2026. For each selected corporation use [Corporate Ghosts](https://coolcode.ca/corporateghosts/#current-record) to check the federal record. Compare the filing history entries of type `financial_statements` with the saved dates. Reject missing or truncated histories. The [ISED specification](https://api.ised-isde.canada.ca/swagger/spec/corporation-en.json) also documents a separate `summary-history` bulk export. This edition uses individual checks and no ordered document copies. Verify the corporation number, record every receipt date including duplicates, and distinguish a checked empty list from no check. To expand the examples add a short label and compare the relevant public disclosures linked in the app. Two-year figures come from CIRA and OICR reports. The VANIX figure covers network assets only. Documents are linked separately. The monthly build retains these reviewed files. No private keys or raw address files are needed by visitors.
+### Filing and financial evidence
+
+[See the source methods, file layouts and automated refresh steps](docs/filings.md). The December 24 cohort has filing histories for all 50,368 corporation numbers. A statement entry is a receipt. It provides neither a fiscal year end nor a dollar amount. The receipt calendar and detailed event tables preserve duplicate dates.
+
+The initial release has five CRA financial lines for matched returns when reported. 11,375 distinct business numbers have at least one figure. Another 67 organizations have [two-year, source-linked financial comparisons](docs/financials.md) from their own publications. The [federal agreement explorer](https://coolcode.ca/charityflows/nonprofits/?corp=587117#agreements) covers 5,703 organizations, including 3,336 without a linked charity account. These groups overlap. Agreement values describe commitments and amendments can revise earlier amounts.
+
+On the monthly schedule and manual runs, the Pages job requests the active federal listing with filings, fills gaps by corporation number and verifies the complete grants and contributions download. Retained public editions keep ordinary builds reproducible. The directory remains a dated cohort until its next review. When updating it, regenerate both federal editions, review the identity checks for the curated accounts, update the directory date and rerun the build and browser tests before publishing.
+
+Run the served app with `python3 -m http.server 8000 --directory dist` and check `python3 tests/nonprofit_browser.py http://127.0.0.1:8000/` using Playwright with Chromium installed.

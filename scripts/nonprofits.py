@@ -4,6 +4,7 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
@@ -33,7 +34,7 @@ def directory(raw, charities):
         bn=r['Business number (BN)'].strip()
         assert not bn or re.fullmatch(r'\d{9}',bn)
         filing=r['Year of last annual filing']
-        if not re.fullmatch(r'\d{4}',filing) or int(filing)>2026:
+        if not re.fullmatch(r'\d{4}',filing) or not 1900 <= int(filing) <= date.today().year:
             filing=''
         result.append([r['Corporation number'],bn,r['Corporate name - form 1'],r['Corporate name - form 2'],
                        r['City/town'],r['Province/territory'],r['Anniversary date'],filing,accounts.get(bn,[])])

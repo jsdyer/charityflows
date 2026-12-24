@@ -260,6 +260,27 @@ def publish(files, scratch):
         "grantLimit": GRANT_LIMIT, "sources": {yr: CDN + src["dataset"] for yr, src in SOURCES.items()},
         "giftSources": {yr: source_url(yr, "gifts") for yr in SOURCES},
     }))
+    if __package__:
+        from . import ledger_cra, federal_history, federal_agreements
+    else:
+        import ledger_cra, federal_history, federal_agreements
+    ledger_cra.publish(dist, files, source_url, keyed_rows, number, encode)
+    history = federal_history.publish(dist)
+    agreements = federal_agreements.publish(dist)
+    manifest = json.loads((dist / 'manifest.json').read_bytes())
+    manifest['nonprofitLedger'] = {
+        'historyChecked': history['checked'], 'organizations': history['total'],
+        'withStatements': history['counts']['withStatements'], 'events': history['counts']['events'],
+        'agreementChecked': agreements['checked'], 'agreementSourceDate': agreements['modified'],
+        'agreementMatches': len(agreements['byId']), 'agreementRows': agreements['rows'],
+        'issuerReports': len(json.loads((dist / 'nonprofits/accounts.json').read_bytes()))
+    }
+    (dist / 'manifest.json').write_bytes(encode(manifest))
+    del history, agreements
+    # Keep the ledger indexes small on static hosts without content negotiation.
+    for name in ('history.json', 'directory.json', 'registrations.json'):
+        path = dist / 'nonprofits' / name
+        path.with_suffix('.json.gz').write_bytes(gzip.compress(path.read_bytes(), compresslevel=5, mtime=0))
     page = dist / "index.html"
     markup = page.read_text().replace("{{built}}", built)
     page.write_text(markup)

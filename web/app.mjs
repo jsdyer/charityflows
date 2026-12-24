@@ -279,11 +279,31 @@ function showExample() {
   }
   $('see-example').hidden = false;
 }
+let linkedRegister;
+async function ledgerLink(account, period) {
+  const note = $('nonprofit-record');
+  if (!note || !manifest.nonprofitCRA) return;
+  note.hidden = true;
+  const active = request;
+  try {
+    linkedRegister ??= readJSON('./nonprofits/registrations.json');
+    const index = await linkedRegister;
+    if (active !== request || account !== charity?.[0] ||
+        period !== filingKey(historyRows, Number($('period').value))) return;
+    const corp = index[account];
+    if (!/^[1-9][0-9]{0,11}$/.test(corp || '')) return;
+    const destination = element('a', 'See federal filings and financial records in Nonprofit Ledger →');
+    destination.href = './nonprofits/?' + new URLSearchParams({corp,account,period}) + '#profile';
+    note.replaceChildren('Federal corporation '+corp+' shares this business number. ',destination);
+    note.hidden = false;
+  } catch { linkedRegister = null; } // A missing cross-link cannot block charity returns.
+}
 function drawPeriod(baseline) {
   const row = historyRows[Number($('period').value)];
   if (!row) return;
   drawMetrics(row, baseline);
   $('report-source').href = manifest.sources[row[1]];
+  ledgerLink(charity[0],filingKey(historyRows,Number($('period').value)));
   const basis = row[9];
   $('quota-basis').textContent = basis
     ? 'The 24-month property average on line 5900 was ' + money(basis[0]) + '.'

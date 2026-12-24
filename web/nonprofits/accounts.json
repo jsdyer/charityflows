@@ -1,0 +1,3777 @@
+{
+  "3574946": {
+    "title": "How did CIRA finish in surplus?",
+    "shortName": "CIRA",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Public services",
+    "note": "In 2026 other income covered a $2,328,200 operating shortfall. The 2025 comparison included a gain on the sale of a registry platform.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Other income, net",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.cira.ca/uploads/2026/08/Canadian-Internet-Registration-Authority-signed-fs26.pdf#page=6",
+    "label": "CIRA · Audited accounts · PDF page 6",
+    "data": [
+      [
+        44877136,
+        47205336,
+        3204807,
+        876607
+      ],
+      [
+        42642113,
+        44556600,
+        12657880,
+        10743393
+      ]
+    ],
+    "balance": {
+      "source": "https://www.cira.ca/uploads/2026/08/Canadian-Internet-Registration-Authority-signed-fs26.pdf#page=5",
+      "label": "CIRA · Audited accounts · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          66724952,
+          40847022,
+          25877930
+        ],
+        [
+          64094626,
+          39093303,
+          25001323
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.cira.ca/uploads/2026/08/Canadian-Internet-Registration-Authority-signed-fs26.pdf#page=6",
+      "data": [
+        20596519,
+        19973173
+      ]
+    }
+  },
+  "3974472": {
+    "title": "From surplus to deficit",
+    "shortName": "OICR",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Public services",
+    "note": "The institute reported lower revenue and higher expenses in the year to March 2025.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://oicr.on.ca/wp-content/uploads/2025/10/Financials_FY2425.pdf#page=2",
+    "label": "OICR · Management report · PDF page 2",
+    "data": [
+      [
+        93572433,
+        94675645,
+        -1103212
+      ],
+      [
+        102987803,
+        89438418,
+        13549385
+      ]
+    ],
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://oicr.on.ca/wp-content/uploads/2025/10/Financials_FY2425.pdf#page=2",
+      "data": [
+        38604714,
+        36782182
+      ]
+    }
+  },
+  "3246094": {
+    "title": "How did the banking ombudsman move into surplus?",
+    "shortName": "OBSI",
+    "end": "10-31",
+    "scale": 1,
+    "group": "Public services",
+    "note": "Membership fees rose from $17.6 million to $23.8 million. These are the ombudsman’s financial results. They measure neither losses reported by consumers nor compensation paid by banks.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.obsi.ca/media/4e5bakht/2025-ombudsman-for-banking-services-and-investments-financial-statement.pdf#page=5",
+    "label": "OBSI · Financial statements · PDF page 5",
+    "data": [
+      [
+        24175862,
+        22191304,
+        1984558
+      ],
+      [
+        18037196,
+        18681747,
+        -644551
+      ]
+    ],
+    "balance": {
+      "source": "https://www.obsi.ca/media/4e5bakht/2025-ombudsman-for-banking-services-and-investments-financial-statement.pdf#page=7",
+      "label": "OBSI · Financial statements · PDF page 7",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          11937542,
+          3784322,
+          8153220
+        ],
+        [
+          9605698,
+          3403647,
+          6202051
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Personnel",
+      "source": "https://www.obsi.ca/media/4e5bakht/2025-ombudsman-for-banking-services-and-investments-financial-statement.pdf#page=5",
+      "data": [
+        18372885,
+        15380840
+      ]
+    }
+  },
+  "4430778": {
+    "title": "What did the telecom complaints service cost to run?",
+    "shortName": "CCTS",
+    "end": "07-31",
+    "scale": 1,
+    "group": "Public services",
+    "note": "These figures cover the complaint commission itself. A separate service delivery review expense affected the 2024 result.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Service review, net",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://pub.ccts-cprst.ca/wp-content/uploads/2025/12/CCTS-Financial-Statements-2024-25-EN.pdf#page=5",
+    "label": "CCTS · Financial statements · PDF page 5",
+    "data": [
+      [
+        14141217,
+        13144415,
+        0,
+        996802
+      ],
+      [
+        12145991,
+        12291585,
+        -134767,
+        -280361
+      ]
+    ],
+    "balance": {
+      "source": "https://pub.ccts-cprst.ca/wp-content/uploads/2025/12/CCTS-Financial-Statements-2024-25-EN.pdf#page=4",
+      "label": "CCTS · Financial statements · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          4898112,
+          816128,
+          4081984
+        ],
+        [
+          3966420,
+          881238,
+          3085182
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Payroll and related expenses",
+      "source": "https://pub.ccts-cprst.ca/wp-content/uploads/2025/12/CCTS-Financial-Statements-2024-25-EN.pdf#page=5",
+      "data": [
+        10311361,
+        9345350
+      ]
+    }
+  },
+  "2902087": {
+    "title": "How did CANARIE stay in surplus as funding fell?",
+    "shortName": "CANARIE",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Public services",
+    "note": "Federal funding on the research network’s operations page fell from $36.4 million to $30.9 million. Spending also fell.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.canarie.ca/wp-content/uploads/2026/07/FY26-CANARIE-Annual-Report.pdf#page=23",
+    "label": "CANARIE · Financial statements · PDF page 23",
+    "data": [
+      [
+        31786324,
+        31273651,
+        512673
+      ],
+      [
+        37499481,
+        36694580,
+        804901
+      ]
+    ]
+  },
+  "3704033": {
+    "title": "How much went to projects and Genome Centres?",
+    "shortName": "Genome Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Public services",
+    "note": "Projects and Genome Centres accounted for $91.4 million of the $98.1 million spent in 2026.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://genomecanada.ca/wp-content/uploads/2026/08/Genome-Annual-report-2025-2026-WEB.v3.pdf#page=60",
+    "label": "Genome Canada · Financial statements · PDF page 60",
+    "data": [
+      [
+        98619262,
+        98140876,
+        478386
+      ],
+      [
+        71442566,
+        70794365,
+        648201
+      ]
+    ],
+    "balance": {
+      "source": "https://genomecanada.ca/wp-content/uploads/2026/08/Genome-Annual-report-2025-2026-WEB.v3.pdf#page=59",
+      "label": "Genome Canada · Financial statements · PDF page 59",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          5756383,
+          3820223,
+          1936160
+        ],
+        [
+          10390286,
+          8932512,
+          1457774
+        ]
+      ]
+    }
+  },
+  "2981998": {
+    "title": "What does breaking even look like?",
+    "shortName": "CIHI",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Public services",
+    "note": "The Canadian Institute for Health Information reported equal revenue and expenses in each year. Its balance sheet still shows net assets.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.cihi.ca/sites/default/files/document/cihi-annual-report-2025-2026-en.pdf#page=69",
+    "label": "CIHI · Financial statements · PDF page 69",
+    "data": [
+      [
+        166922254,
+        166922254,
+        0
+      ],
+      [
+        155512446,
+        155512446,
+        0
+      ]
+    ],
+    "balance": {
+      "source": "https://www.cihi.ca/sites/default/files/document/cihi-annual-report-2025-2026-en.pdf#page=68",
+      "label": "CIHI · Financial statements · PDF page 68",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          31922889,
+          25320277,
+          6602612
+        ],
+        [
+          39761995,
+          33159383,
+          6602612
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Compensation",
+      "source": "https://www.cihi.ca/sites/default/files/document/cihi-annual-report-2025-2026-en.pdf#page=69",
+      "data": [
+        125489627,
+        116300103
+      ]
+    }
+  },
+  "3150640": {
+    "title": "How do regulatory deferrals affect the bottom line?",
+    "shortName": "NAV CANADA",
+    "end": "08-31",
+    "scale": 1000000,
+    "group": "Public services",
+    "note": "Other items combine net other expenses and regulatory deferrals. A $34 million loss before deferrals became a zero result in 2026. Values reflect the report’s rounding to millions.",
+    "columns": [
+      "Revenue",
+      "Operating expenses",
+      "Other items, net",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.navcanada.ca/en/annual-report-2026.pdf#page=75",
+    "label": "NAV CANADA · Consolidated accounts · PDF page 75",
+    "data": [
+      [
+        1903000000,
+        1857000000,
+        -46000000,
+        0
+      ],
+      [
+        1856000000,
+        1736000000,
+        -120000000,
+        0
+      ]
+    ],
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.navcanada.ca/en/annual-report-2026.pdf#page=75",
+      "data": [
+        1344000000,
+        1252000000
+      ]
+    }
+  },
+  "2567458": {
+    "title": "Why did Vancouver Airport report a loss?",
+    "shortName": "Vancouver Airport",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Airports",
+    "note": "Vancouver Airport Authority recorded a $43.8 million operating surplus. Other items included a $73.3 million write-down of capital assets.",
+    "columns": [
+      "Revenue",
+      "Operating expenses",
+      "Other items, net",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.yvr.ca/-/media/yvr/images/2025-annual-report/ilp-pdfs/english/yvr_2025_consolidated-financial-statements_en.pdf#page=5",
+    "label": "Vancouver Airport · Consolidated accounts · PDF page 5",
+    "data": [
+      [
+        717745000,
+        673901000,
+        -94225000,
+        -50381000
+      ],
+      [
+        666298000,
+        630448000,
+        -16305000,
+        19545000
+      ]
+    ],
+    "balance": {
+      "source": "https://www.yvr.ca/-/media/yvr/images/2025-annual-report/ilp-pdfs/english/yvr_2025_consolidated-financial-statements_en.pdf#page=4",
+      "label": "Vancouver Airport · Consolidated accounts · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          3050540000,
+          1789406000,
+          1261134000
+        ],
+        [
+          3119433000,
+          1807455000,
+          1311978000
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries, wages and benefits",
+      "source": "https://www.yvr.ca/-/media/yvr/images/2025-annual-report/ilp-pdfs/english/yvr_2025_consolidated-financial-statements_en.pdf#page=5",
+      "data": [
+        139155000,
+        125966000
+      ]
+    }
+  },
+  "2901293": {
+    "title": "How much did financing costs take out of earnings?",
+    "shortName": "Toronto Pearson",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Airports",
+    "note": "These figures cover the Greater Toronto Airports Authority. Net income excludes the separately reported gains and losses in other comprehensive income.",
+    "columns": [
+      "Revenue",
+      "Operating expenses",
+      "Net financing costs",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://cdn.torontopearson.com/-/media/project/pearson/content/corporate/who-we-are/pdfs/Q4%20MDA%20%20Consolidated%20FS%20%20Notes#page=31",
+    "label": "Toronto Pearson · Consolidated accounts · PDF page 31",
+    "data": [
+      [
+        2084757000,
+        1453182000,
+        -265504000,
+        366071000
+      ],
+      [
+        1975423000,
+        1384269000,
+        -261967000,
+        329187000
+      ]
+    ],
+    "balance": {
+      "source": "https://cdn.torontopearson.com/-/media/project/pearson/content/corporate/who-we-are/pdfs/Q4%20MDA%20%20Consolidated%20FS%20%20Notes#page=30",
+      "label": "Toronto Pearson · Consolidated accounts · PDF page 30",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          7301378000,
+          7207459000,
+          93919000
+        ],
+        [
+          7210542000,
+          7485784000,
+          -275242000
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salary, wages and benefits",
+      "source": "https://cdn.torontopearson.com/-/media/project/pearson/content/corporate/who-we-are/pdfs/Q4%20MDA%20%20Consolidated%20FS%20%20Notes#page=31",
+      "data": [
+        296916000,
+        261567000
+      ]
+    }
+  },
+  "3204022": {
+    "title": "Can revenue rise while the surplus shrinks?",
+    "shortName": "Halifax Stanfield",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Airports",
+    "note": "Halifax International Airport Authority reported more revenue and a smaller net income in 2025. The result includes the pension plan adjustment.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Pension adjustment",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://halifaxstanfield.ca/wp-content/uploads/2026/05/HIAA_2025_AnnualReport_EN_FINAL.pdf#page=29",
+    "label": "Halifax Stanfield · Consolidated accounts · PDF page 29",
+    "data": [
+      [
+        156816000,
+        137142000,
+        -259000,
+        19415000
+      ],
+      [
+        154253000,
+        131615000,
+        401000,
+        23039000
+      ]
+    ],
+    "balance": {
+      "source": "https://halifaxstanfield.ca/wp-content/uploads/2026/05/HIAA_2025_AnnualReport_EN_FINAL.pdf#page=28",
+      "label": "Halifax Stanfield · Consolidated accounts · PDF page 28",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          606834000,
+          494093000,
+          112741000
+        ],
+        [
+          594371000,
+          501045000,
+          93326000
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries, wages and benefits",
+      "source": "https://halifaxstanfield.ca/wp-content/uploads/2026/05/HIAA_2025_AnnualReport_EN_FINAL.pdf#page=29",
+      "data": [
+        32023000,
+        30839000
+      ]
+    }
+  },
+  "3104010": {
+    "title": "How much did depreciation change the result?",
+    "shortName": "Ottawa Airport",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Airports",
+    "note": "Ottawa Macdonald-Cartier International Airport Authority reports expenses before depreciation. The final bar gives net income after depreciation.",
+    "columns": [
+      "Revenue",
+      "Operating expenses",
+      "Depreciation",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://yow-website.files.svdcdn.com/production/documents/Annual-Report/English/YOW_Annual_Report_2025_EN.pdf#page=36",
+    "label": "Ottawa Airport · Financial statements · PDF page 36",
+    "data": [
+      [
+        162120000,
+        122207000,
+        -31031000,
+        8882000
+      ],
+      [
+        162050000,
+        116315000,
+        -29763000,
+        15972000
+      ]
+    ],
+    "balance": {
+      "source": "https://yow-website.files.svdcdn.com/production/documents/Annual-Report/English/YOW_Annual_Report_2025_EN.pdf#page=35",
+      "label": "Ottawa Airport · Financial statements · PDF page 35",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          480153000,
+          463495000,
+          16658000
+        ],
+        [
+          481225000,
+          474276000,
+          6949000
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://yow-website.files.svdcdn.com/production/documents/Annual-Report/English/YOW_Annual_Report_2025_EN.pdf#page=36",
+      "data": [
+        35717000,
+        32645000
+      ]
+    }
+  },
+  "2880989": {
+    "title": "How did Winnipeg Airports finish the year?",
+    "shortName": "Winnipeg Airports",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Airports",
+    "note": "The consolidated results include investment income, disposals, interest and tax in other items. Liabilities combine current and non-current subtotals.",
+    "columns": [
+      "Revenue",
+      "Operating expenses",
+      "Other items, net",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.ywg.ca/assets/pages/2025-Financial-Report_FINAL.pdf#page=12",
+    "label": "Winnipeg Airports · Consolidated accounts · PDF page 12",
+    "data": [
+      [
+        177562000,
+        135816000,
+        -27950000,
+        13796000
+      ],
+      [
+        173750000,
+        128898000,
+        -25546000,
+        19306000
+      ]
+    ],
+    "balance": {
+      "source": "https://www.ywg.ca/assets/pages/2025-Financial-Report_FINAL.pdf#page=11",
+      "label": "Winnipeg Airports · Consolidated accounts · PDF page 11",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          823470000,
+          680728000,
+          142742000
+        ],
+        [
+          826889000,
+          699203000,
+          127686000
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.ywg.ca/assets/pages/2025-Financial-Report_FINAL.pdf#page=12",
+      "data": [
+        35097000,
+        31629000
+      ]
+    }
+  },
+  "3163148": {
+    "title": "How did Greater Moncton Airport finish the year?",
+    "shortName": "Greater Moncton Airport",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Airports",
+    "note": "The result includes the change in fair value of financial instruments. Actuarial remeasurements appear separately in the change in net assets.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Fair value change",
+      "Net result"
+    ],
+    "years": [
+      2024,
+      2023
+    ],
+    "source": "https://cyqm.ca/wp-content/uploads/2025/05/GMIAA-2024-Financial-Statements-Final.pdf#page=5",
+    "label": "Greater Moncton Airport · Financial statements · PDF page 5",
+    "data": [
+      [
+        23481918,
+        21363078,
+        -90410,
+        2028430
+      ],
+      [
+        20654636,
+        18121785,
+        -109943,
+        2422908
+      ]
+    ],
+    "balance": {
+      "source": "https://cyqm.ca/wp-content/uploads/2025/05/GMIAA-2024-Financial-Statements-Final.pdf#page=6",
+      "label": "Greater Moncton Airport · Financial statements · PDF page 6",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          71303473,
+          34120527,
+          37182946
+        ],
+        [
+          76307021,
+          40357505,
+          35949516
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and employee benefits",
+      "source": "https://cyqm.ca/wp-content/uploads/2025/05/GMIAA-2024-Financial-Statements-Final.pdf#page=5",
+      "data": [
+        4428201,
+        3732737
+      ]
+    }
+  },
+  "3166937": {
+    "title": "How did Saskatoon Airport finish the year?",
+    "shortName": "Saskatoon Airport",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Airports",
+    "note": "The total combines general and capital funds. Airport improvement fees are part of revenue.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://yxe.ca/wp-content/uploads/2026/04/Annual-Report-2025.pdf#page=9",
+    "label": "Saskatoon Airport · Financial statements · PDF page 9",
+    "data": [
+      [
+        44461657,
+        32931487,
+        11530170
+      ],
+      [
+        41629287,
+        31440717,
+        10188570
+      ]
+    ],
+    "balance": {
+      "source": "https://yxe.ca/wp-content/uploads/2026/04/Annual-Report-2025.pdf#page=10",
+      "label": "Saskatoon Airport · Financial statements · PDF page 10",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          182753984,
+          17683150,
+          165070834
+        ],
+        [
+          172943169,
+          19312005,
+          153631164
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries",
+      "source": "https://yxe.ca/wp-content/uploads/2026/04/Annual-Report-2025.pdf#page=9",
+      "data": [
+        5495256,
+        5218200
+      ]
+    }
+  },
+  "3316718": {
+    "title": "How did Fredericton Airport finish the year?",
+    "shortName": "Fredericton Airport",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Airports",
+    "note": "The airport’s result includes changes in the fair value of financial instruments. The two statements appear side by side in the annual report.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Other items, net",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://yfcfredericton.ca/wp-content/uploads/YFC_AR-2025_English.pdf#page=17",
+    "label": "Fredericton Airport · Financial statements · PDF page 17",
+    "data": [
+      [
+        14247000,
+        13211000,
+        -42000,
+        994000
+      ],
+      [
+        12971000,
+        12376000,
+        -167000,
+        428000
+      ]
+    ],
+    "balance": {
+      "source": "https://yfcfredericton.ca/wp-content/uploads/YFC_AR-2025_English.pdf#page=17",
+      "label": "Fredericton Airport · Financial statements · PDF page 17",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          51232000,
+          24720000,
+          26512000
+        ],
+        [
+          52149000,
+          26940000,
+          25209000
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries, wages and benefits",
+      "source": "https://yfcfredericton.ca/wp-content/uploads/YFC_AR-2025_English.pdf#page=17",
+      "data": [
+        4259000,
+        3927000
+      ]
+    }
+  },
+  "3311996": {
+    "title": "How did Gander Airport finish the year?",
+    "shortName": "Gander Airport",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Airports",
+    "note": "Revenue rose by more than expenses in 2025, turning a deficit into a surplus.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://ganderairport.com/wp-content/uploads/2026/05/GIAA-2025-Annual-Report.pdf#page=27",
+    "label": "Gander Airport · Financial statements · PDF page 27",
+    "data": [
+      [
+        10425015,
+        9542085,
+        882930
+      ],
+      [
+        8642679,
+        9370291,
+        -727612
+      ]
+    ],
+    "balance": {
+      "source": "https://ganderairport.com/wp-content/uploads/2026/05/GIAA-2025-Annual-Report.pdf#page=26",
+      "label": "Gander Airport · Financial statements · PDF page 26",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          48022019,
+          32684530,
+          15337489
+        ],
+        [
+          45540391,
+          31015832,
+          14524559
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Wages and employee benefits",
+      "source": "https://ganderairport.com/wp-content/uploads/2026/05/GIAA-2025-Annual-Report.pdf#page=27",
+      "data": [
+        3109800,
+        3007882
+      ]
+    }
+  },
+  "3792617": {
+    "title": "How did Prince George Airport finish the year?",
+    "shortName": "Prince George Airport",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Airports",
+    "note": "The authority groups the net airport improvement fee, amortization and financing among other items. Other airports can classify the same costs differently.",
+    "columns": [
+      "Revenue",
+      "Operating expenses",
+      "Other items, net",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.pgairport.ca/wp-content/uploads/2026/05/YXS_Annual_Report_Accessible_web.pdf#page=16",
+    "label": "Prince George Airport · Financial statements · PDF page 16",
+    "data": [
+      [
+        11955950,
+        10937991,
+        4220788,
+        5238747
+      ],
+      [
+        11879612,
+        10137399,
+        3489631,
+        5231844
+      ]
+    ],
+    "balance": {
+      "source": "https://www.pgairport.ca/wp-content/uploads/2026/05/YXS_Annual_Report_Accessible_web.pdf#page=15",
+      "label": "Prince George Airport · Financial statements · PDF page 15",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          78570455,
+          21246346,
+          57324109
+        ],
+        [
+          74072131,
+          21986769,
+          52085362
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.pgairport.ca/wp-content/uploads/2026/05/YXS_Annual_Report_Accessible_web.pdf#page=16",
+      "data": [
+        4350339,
+        3856262
+      ]
+    }
+  },
+  "2637448": {
+    "title": "How did Nanaimo Airport finish the year?",
+    "shortName": "Nanaimo Airport",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Airports",
+    "note": "The result includes items outside operations. The balance sheet gives the position at year end.",
+    "columns": [
+      "Revenue",
+      "Operating expenses",
+      "Other items, net",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://ycd.ca/wp-content/uploads/2026/06/2025-YCD-Annual-Report-Final.pdf#page=11",
+    "label": "Nanaimo Airport · Financial statements · PDF page 11",
+    "data": [
+      [
+        6476226,
+        6221556,
+        328958,
+        583628
+      ],
+      [
+        6390501,
+        6152867,
+        435680,
+        673314
+      ]
+    ],
+    "balance": {
+      "source": "https://ycd.ca/wp-content/uploads/2026/06/2025-YCD-Annual-Report-Final.pdf#page=10",
+      "label": "Nanaimo Airport · Financial statements · PDF page 10",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          55096572,
+          27499592,
+          27596980
+        ],
+        [
+          55299964,
+          28286612,
+          27013352
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Wages and benefits",
+      "source": "https://ycd.ca/wp-content/uploads/2026/06/2025-YCD-Annual-Report-Final.pdf#page=11",
+      "data": [
+        3032718,
+        3157862
+      ]
+    }
+  },
+  "1134558": {
+    "title": "How did Hockey Canada turn a shortfall into a surplus?",
+    "shortName": "Hockey Canada",
+    "end": "06-30",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The 2025 accounts include $37.2 million in World Junior Championship revenue. In 2026 an unrealized investment gain more than covered a $702,782 shortfall across all funds.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Investment revaluation",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://cdn.hockeycanada.ca/hockey-canada/Corporate/About/Downloads/2026-hockey-canada-financial-statement-e.pdf#page=7",
+    "label": "Hockey Canada · Financial statements · PDF page 7",
+    "data": [
+      [
+        87177496,
+        87880278,
+        3428644,
+        2725862
+      ],
+      [
+        108519156,
+        99560216,
+        1763912,
+        10722852
+      ]
+    ],
+    "balance": {
+      "source": "https://cdn.hockeycanada.ca/hockey-canada/Corporate/About/Downloads/2026-hockey-canada-financial-statement-e.pdf#page=5",
+      "label": "Hockey Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          95981747,
+          40878652,
+          55103095
+        ],
+        [
+          86090382,
+          33713149,
+          52377233
+        ]
+      ]
+    }
+  },
+  "350541": {
+    "title": "How much did the deficit shrink?",
+    "shortName": "Canada Soccer",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The Canadian Soccer Association reports foreign exchange gains or losses and interest income after its operating result.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Currency and interest",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.canadasoccer.com/wp-content/uploads/2026/04/The-Canadian-Soccer-Association-Incorporated-FS-2025-12-31.pdf#page=6",
+    "label": "Canada Soccer · Financial statements · PDF page 6",
+    "data": [
+      [
+        40244160,
+        42134346,
+        407154,
+        -1483032
+      ],
+      [
+        37261405,
+        41117239,
+        -140528,
+        -3996362
+      ]
+    ],
+    "balance": {
+      "source": "https://www.canadasoccer.com/wp-content/uploads/2026/04/The-Canadian-Soccer-Association-Incorporated-FS-2025-12-31.pdf#page=5",
+      "label": "Canada Soccer · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          15357268,
+          14791433,
+          565835
+        ],
+        [
+          17915725,
+          15866858,
+          2048867
+        ]
+      ]
+    }
+  },
+  "348911": {
+    "title": "What changed after the Paris Olympic year?",
+    "shortName": "Canadian Olympic Committee",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Sport",
+    "note": "The two years appear on separate pages. Use the far-right Total Funds column on each. These accounts cover the committee separately from affiliated entities.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://olympic.ca/wp-content/uploads/2026/06/Canadian-Olympic-Committee-2025-FS-FINAL.pdf#page=6",
+    "label": "Canadian Olympic Committee · Non-consolidated accounts · PDF pages 6 and 7",
+    "sources": [
+      "https://olympic.ca/wp-content/uploads/2026/06/Canadian-Olympic-Committee-2025-FS-FINAL.pdf#page=6",
+      "https://olympic.ca/wp-content/uploads/2026/06/Canadian-Olympic-Committee-2025-FS-FINAL.pdf#page=7"
+    ],
+    "data": [
+      [
+        51849000,
+        58866000,
+        -7017000
+      ],
+      [
+        77364000,
+        84448000,
+        -7084000
+      ]
+    ],
+    "balance": {
+      "source": "https://olympic.ca/wp-content/uploads/2026/06/Canadian-Olympic-Committee-2025-FS-FINAL.pdf#page=5",
+      "label": "Canadian Olympic Committee · Non-consolidated accounts · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          196898000,
+          9963000,
+          186935000
+        ],
+        [
+          200720000,
+          6768000,
+          193952000
+        ]
+      ]
+    }
+  },
+  "1237870": {
+    "title": "How did the Canadian Paralympic Committee finish the year?",
+    "shortName": "Canadian Paralympic Committee",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Revenue and expenses both rose. The deficit shrank to less than half its prior size.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://paralympic.ca/wp-content/uploads/2025/10/2025-03-31-CPC-wFS-Signed.pdf#page=6",
+    "label": "Canadian Paralympic Committee · Financial statements · PDF page 6",
+    "data": [
+      [
+        17515373,
+        17665500,
+        -150127
+      ],
+      [
+        12939885,
+        13257265,
+        -317380
+      ]
+    ],
+    "balance": {
+      "source": "https://paralympic.ca/wp-content/uploads/2025/10/2025-03-31-CPC-wFS-Signed.pdf#page=5",
+      "label": "Canadian Paralympic Committee · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          7565297,
+          3268260,
+          4297037
+        ],
+        [
+          10272043,
+          5824879,
+          4447164
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://paralympic.ca/wp-content/uploads/2025/10/2025-03-31-CPC-wFS-Signed.pdf#page=6",
+      "data": [
+        4019673,
+        3705857
+      ]
+    }
+  },
+  "351229": {
+    "title": "How did Athletics Canada finish the year?",
+    "shortName": "Athletics Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The 2025 amounts use the restated figures in the 2026 statements. The compensation line combines two salaries and benefits rows.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://athletics.ca/wp-content/uploads/2026/08/AC-Financial-Statement-EN-Mar-31-26.pdf#page=6",
+    "label": "Athletics Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        11237049,
+        11081247,
+        155802
+      ],
+      [
+        10685007,
+        10259314,
+        425693
+      ]
+    ],
+    "balance": {
+      "source": "https://athletics.ca/wp-content/uploads/2026/08/AC-Financial-Statement-EN-Mar-31-26.pdf#page=4",
+      "label": "Athletics Canada · Financial statements · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          8028889,
+          1597036,
+          6431853
+        ],
+        [
+          7789057,
+          1513006,
+          6276051
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits, two rows",
+      "source": "https://athletics.ca/wp-content/uploads/2026/08/AC-Financial-Statement-EN-Mar-31-26.pdf#page=6",
+      "data": [
+        1211988,
+        1132851
+      ]
+    }
+  },
+  "381080": {
+    "title": "How did Rowing Canada finish the year?",
+    "shortName": "Rowing Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The Canadian Amateur Rowing Association combines both funds in its total. Liabilities include current liabilities and deferred capital contributions.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Other items, net",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://rowingcanada.org/uploads/2026/08/2026-Financial-statements-English.pdf#page=8",
+    "label": "Rowing Canada · Financial statements · PDF page 8",
+    "data": [
+      [
+        6385276,
+        6259968,
+        -12573,
+        112735
+      ],
+      [
+        6936622,
+        6772190,
+        62091,
+        226523
+      ]
+    ],
+    "balance": {
+      "source": "https://rowingcanada.org/uploads/2026/08/2026-Financial-statements-English.pdf#page=5",
+      "label": "Rowing Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          4750542,
+          2952958,
+          1797584
+        ],
+        [
+          3962445,
+          2277596,
+          1684849
+        ]
+      ]
+    }
+  },
+  "2588048": {
+    "title": "How did Bobsleigh Canada Skeleton finish the year?",
+    "shortName": "Bobsleigh Canada Skeleton",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The 2025 result includes debt forgiveness and a gain on asset sales. Liabilities still exceeded assets on both dates. The totals combine the operating and capital funds.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Other income",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.bobsleighcanadaskeleton.ca/files/March_2026_Financial_Statements_-_Bobsleigh_C.pdf#page=6",
+    "label": "Bobsleigh Canada Skeleton · Financial statements · PDF page 6",
+    "data": [
+      [
+        3232429,
+        3048251,
+        0,
+        184178
+      ],
+      [
+        2297456,
+        2186458,
+        287663,
+        398661
+      ]
+    ],
+    "balance": {
+      "source": "https://www.bobsleighcanadaskeleton.ca/files/March_2026_Financial_Statements_-_Bobsleigh_C.pdf#page=5",
+      "label": "Bobsleigh Canada Skeleton · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          437829,
+          463519,
+          -25690
+        ],
+        [
+          300681,
+          510549,
+          -209868
+        ]
+      ]
+    }
+  },
+  "2674327": {
+    "title": "How did Canada Snowboard finish the year?",
+    "shortName": "Canada Snowboard",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The federation lists expenses in parentheses. Here they appear as a positive cost, with the deficit shown as a negative result.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://canadasnowboard.ca/files/Canadian%20Snowboard%20Financial%20Statements%202026.pdf#page=6",
+    "label": "Canada Snowboard · Financial statements · PDF page 6",
+    "data": [
+      [
+        10140692,
+        10259845,
+        -119153
+      ],
+      [
+        10823637,
+        10684036,
+        139601
+      ]
+    ],
+    "balance": {
+      "source": "https://canadasnowboard.ca/files/Canadian%20Snowboard%20Financial%20Statements%202026.pdf#page=5",
+      "label": "Canada Snowboard · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          3044915,
+          3309171,
+          -264256
+        ],
+        [
+          3691430,
+          3836533,
+          -145103
+        ]
+      ]
+    }
+  },
+  "2769476": {
+    "title": "How did Field Hockey Canada finish the year?",
+    "shortName": "Field Hockey Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Revenue grew in 2026, but expenses rose faster. The report includes investment income as a reduction to expenses in both years.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://fhc-website-files.tor1.digitaloceanspaces.com/uploads/2026/08/field-hockey-canada-2026-fs-final-signed.pdf#page=6",
+    "label": "Field Hockey Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        3995620,
+        4084994,
+        -89374
+      ],
+      [
+        2948864,
+        3004702,
+        -55838
+      ]
+    ],
+    "balance": {
+      "source": "https://fhc-website-files.tor1.digitaloceanspaces.com/uploads/2026/08/field-hockey-canada-2026-fs-final-signed.pdf#page=5",
+      "label": "Field Hockey Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2450110,
+          1127358,
+          1322752
+        ],
+        [
+          1751607,
+          718210,
+          1033397
+        ]
+      ]
+    }
+  },
+  "343587": {
+    "title": "How did Canada Basketball finish the year?",
+    "shortName": "Canada Basketball",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Revenue increased in 2026. Expenses rose more quickly, turning the prior year’s surplus into a deficit.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://canada-basketball.b-cdn.net/page/governance/2026-Financials.pdf#page=7",
+    "label": "Canada Basketball · Financial statements · PDF page 7",
+    "data": [
+      [
+        15398172,
+        15634198,
+        -236026
+      ],
+      [
+        14938972,
+        14779025,
+        159947
+      ]
+    ],
+    "balance": {
+      "source": "https://canada-basketball.b-cdn.net/page/governance/2026-Financials.pdf#page=5",
+      "label": "Canada Basketball · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          1782986,
+          2572752,
+          -789766
+        ],
+        [
+          1979053,
+          2532793,
+          -553740
+        ]
+      ]
+    }
+  },
+  "343676": {
+    "title": "How did Wrestling Canada finish the year?",
+    "shortName": "Wrestling Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Investment income turned an operating deficit into a surplus in 2026.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Investment income",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://wrestling.ca/wp-content/uploads/2026/09/FY26-Audited-Statements.pdf#page=6",
+    "label": "Wrestling Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        2731781,
+        2733811,
+        11432,
+        9402
+      ],
+      [
+        3002559,
+        2982164,
+        5714,
+        26109
+      ]
+    ],
+    "balance": {
+      "source": "https://wrestling.ca/wp-content/uploads/2026/09/FY26-Audited-Statements.pdf#page=5",
+      "label": "Wrestling Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          1392803,
+          648395,
+          744408
+        ],
+        [
+          1336333,
+          644892,
+          691441
+        ]
+      ]
+    }
+  },
+  "351733": {
+    "title": "How did Cycling Canada finish the year?",
+    "shortName": "Cycling Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The Canadian Cycling Association reported a small surplus in 2026. The staffing line includes contracts.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://cyclingcanada.ca/wp-content/uploads/2026/09/fs-CCA-2026-final.pdf#page=6",
+    "label": "Cycling Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        8091589,
+        8076712,
+        14877
+      ],
+      [
+        9921513,
+        9960783,
+        -39270
+      ]
+    ],
+    "balance": {
+      "source": "https://cyclingcanada.ca/wp-content/uploads/2026/09/fs-CCA-2026-final.pdf#page=4",
+      "label": "Cycling Canada · Financial statements · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2562313,
+          1254764,
+          1307549
+        ],
+        [
+          4178056,
+          2885384,
+          1292672
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries, benefits and contracts",
+      "source": "https://cyclingcanada.ca/wp-content/uploads/2026/09/fs-CCA-2026-final.pdf#page=6",
+      "data": [
+        2793771,
+        3015756
+      ]
+    }
+  },
+  "381063": {
+    "title": "How did Curling Canada finish the year?",
+    "shortName": "Curling Canada",
+    "end": "04-30",
+    "scale": 1,
+    "group": "Sport",
+    "note": "These are two 12-month periods ending in April. The next report covers 14 months to June 2026, so it falls outside this comparison.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.curling.ca/wp-content/uploads/2025/12/2024-25-Curling-Canada-Audited-FS-EN.pdf#page=6",
+    "label": "Curling Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        20274357,
+        22516583,
+        -2242226
+      ],
+      [
+        19510285,
+        22195079,
+        -2684794
+      ]
+    ],
+    "balance": {
+      "source": "https://www.curling.ca/wp-content/uploads/2025/12/2024-25-Curling-Canada-Audited-FS-EN.pdf#page=4",
+      "label": "Curling Canada · Financial statements · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          9603982,
+          4085910,
+          5518072
+        ],
+        [
+          10025203,
+          2264905,
+          7760298
+        ]
+      ]
+    }
+  },
+  "386936": {
+    "title": "How did Volleyball Canada finish the year?",
+    "shortName": "Volleyball Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The Canadian Volleyball Association includes realized and unrealized currency gains after its operating result.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Currency gain",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://volleyball.ca/uploads/About/Governance/Annual_reports/VC_Annual_Report_2025-26_EN.pdf#page=74",
+    "label": "Volleyball Canada · Financial statements · PDF page 74",
+    "data": [
+      [
+        23737700,
+        23003319,
+        142327,
+        876708
+      ],
+      [
+        17855513,
+        17538436,
+        21911,
+        338988
+      ]
+    ],
+    "balance": {
+      "source": "https://volleyball.ca/uploads/About/Governance/Annual_reports/VC_Annual_Report_2025-26_EN.pdf#page=72",
+      "label": "Volleyball Canada · Financial statements · PDF page 72",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          9494091,
+          6776765,
+          2717326
+        ],
+        [
+          7978959,
+          6138341,
+          1840618
+        ]
+      ]
+    }
+  },
+  "505854": {
+    "title": "How did Rugby Canada finish the year?",
+    "shortName": "Rugby Canada",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "These non-consolidated figures cover the Canadian Rugby Union. Revenue includes its share of results from controlled organizations.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://rugby.ca/uploads/about/Rugby_Canada_-_Financial_Statements_2025.pdf#page=6",
+    "label": "Rugby Canada · Non-consolidated accounts · PDF page 6",
+    "data": [
+      [
+        17343608,
+        18017848,
+        -674240
+      ],
+      [
+        20144513,
+        20215033,
+        -70520
+      ]
+    ],
+    "balance": {
+      "source": "https://rugby.ca/uploads/about/Rugby_Canada_-_Financial_Statements_2025.pdf#page=4",
+      "label": "Rugby Canada · Non-consolidated accounts · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          9917612,
+          9222672,
+          694940
+        ],
+        [
+          12440136,
+          11070956,
+          1369180
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Staff salaries, benefits and commissions",
+      "source": "https://rugby.ca/uploads/about/Rugby_Canada_-_Financial_Statements_2025.pdf#page=6",
+      "data": [
+        2328283,
+        1912364
+      ]
+    }
+  },
+  "343633": {
+    "title": "How did Speed Skating Canada finish the year?",
+    "shortName": "Speed Skating Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Costs came down while revenue rose slightly. The report shows a smaller deficit in 2025.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://speedskating.ca/wp-content/uploads/2025/12/20250331-Final-FS-Speed-Skating-Canada_signed.pdf#page=7",
+    "label": "Speed Skating Canada · Financial statements · PDF page 7",
+    "data": [
+      [
+        10118375,
+        10357792,
+        -239417
+      ],
+      [
+        10060180,
+        10451309,
+        -391129
+      ]
+    ],
+    "balance": {
+      "source": "https://speedskating.ca/wp-content/uploads/2025/12/20250331-Final-FS-Speed-Skating-Canada_signed.pdf#page=5",
+      "label": "Speed Skating Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          4487324,
+          2327202,
+          2160122
+        ],
+        [
+          4670759,
+          2271220,
+          2399539
+        ]
+      ]
+    }
+  },
+  "861731": {
+    "title": "How did Ringette Canada finish the year?",
+    "shortName": "Ringette Canada",
+    "end": "04-30",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Revenue and expenses moved in opposite directions. The 2026 result remained positive.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.ringette.ca/wp-content/uploads/2026/08/2025-26-Ringette-Canada-Audited-Financial-Statements.pdf#page=7",
+    "label": "Ringette Canada · Financial statements · PDF page 7",
+    "data": [
+      [
+        3363889,
+        3263955,
+        99934
+      ],
+      [
+        3754666,
+        3033135,
+        721531
+      ]
+    ],
+    "balance": {
+      "source": "https://www.ringette.ca/wp-content/uploads/2026/08/2025-26-Ringette-Canada-Audited-Financial-Statements.pdf#page=5",
+      "label": "Ringette Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2205027,
+          617087,
+          1587940
+        ],
+        [
+          1942281,
+          454275,
+          1488006
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and related benefits",
+      "source": "https://www.ringette.ca/wp-content/uploads/2026/08/2025-26-Ringette-Canada-Audited-Financial-Statements.pdf#page=7",
+      "data": [
+        919481,
+        747683
+      ]
+    }
+  },
+  "388297": {
+    "title": "How did Weightlifting Canada finish the year?",
+    "shortName": "Weightlifting Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Costs fell more than revenue in 2026, leaving a larger surplus.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://weightliftingcanada.ca/wp-content/uploads/2026/12/WEIGHTLIFTING-CANADA-FS-2026-SIGNED.pdf#page=6",
+    "label": "Weightlifting Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        559626,
+        392453,
+        167173
+      ],
+      [
+        753616,
+        614303,
+        139313
+      ]
+    ],
+    "balance": {
+      "source": "https://weightliftingcanada.ca/wp-content/uploads/2026/12/WEIGHTLIFTING-CANADA-FS-2026-SIGNED.pdf#page=5",
+      "label": "Weightlifting Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          494812,
+          134688,
+          360124
+        ],
+        [
+          275393,
+          82442,
+          192951
+        ]
+      ]
+    }
+  },
+  "346411": {
+    "title": "How did the Canadian Fencing Federation finish the year?",
+    "shortName": "Canadian Fencing Federation",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Revenue rose in 2026, with a smaller surplus after expenses.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://fencing.ca/wp-content/uploads/2026/11/Canadian-Fencing-Federation-2026-Financial-statement-signed.pdf#page=6",
+    "label": "Canadian Fencing Federation · Financial statements · PDF page 6",
+    "data": [
+      [
+        2058829,
+        1956829,
+        102000
+      ],
+      [
+        1747566,
+        1559655,
+        187911
+      ]
+    ],
+    "balance": {
+      "source": "https://fencing.ca/wp-content/uploads/2026/11/Canadian-Fencing-Federation-2026-Financial-statement-signed.pdf#page=5",
+      "label": "Canadian Fencing Federation · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          1031302,
+          282683,
+          748619
+        ],
+        [
+          1073042,
+          426423,
+          646619
+        ]
+      ]
+    }
+  },
+  "4080289": {
+    "title": "What did the insurance complaints service spend?",
+    "shortName": "General Insurance OmbudService",
+    "end": "04-30",
+    "scale": 1,
+    "group": "Finance",
+    "note": "Member assessments fell as salaries and benefits rose. The report shows a deficit for the service itself. It does not measure insurance claims.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://giocanada.org/wp-content/uploads/2026/10/GIO_Annual_report_2026_EN_final.pdf#page=20",
+    "label": "General Insurance OmbudService · Financial statements · PDF page 20",
+    "data": [
+      [
+        2541423,
+        2720609,
+        -179186
+      ],
+      [
+        2757817,
+        2639834,
+        117983
+      ]
+    ],
+    "balance": {
+      "source": "https://giocanada.org/wp-content/uploads/2026/10/GIO_Annual_report_2026_EN_final.pdf#page=20",
+      "label": "General Insurance OmbudService · Financial statements · PDF page 20",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2808754,
+          207058,
+          2601696
+        ],
+        [
+          2994754,
+          213872,
+          2780882
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://giocanada.org/wp-content/uploads/2026/10/GIO_Annual_report_2026_EN_final.pdf#page=20",
+      "data": [
+        1830993,
+        1686206
+      ]
+    }
+  },
+  "4084489": {
+    "title": "What did the life and health insurance ombudsman spend?",
+    "shortName": "Life and Health Insurance OmbudService",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Finance",
+    "note": "Assessment fees provided most of the revenue. The staffing line includes adjudicative services. These figures cover the ombudsman’s operations.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://olhi-oap.ca/wp-content/uploads/2026/09/OLHI-2026-Annual-Report.pdf#page=37",
+    "label": "Life and Health Insurance OmbudService · Financial statements · PDF page 37",
+    "data": [
+      [
+        2672264,
+        2345154,
+        327110
+      ],
+      [
+        2647579,
+        2109143,
+        538436
+      ]
+    ],
+    "balance": {
+      "source": "https://olhi-oap.ca/wp-content/uploads/2026/09/OLHI-2026-Annual-Report.pdf#page=36",
+      "label": "Life and Health Insurance OmbudService · Financial statements · PDF page 36",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2479384,
+          291569,
+          2187815
+        ],
+        [
+          2082976,
+          222271,
+          1860705
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Staff and adjudicative services",
+      "source": "https://olhi-oap.ca/wp-content/uploads/2026/09/OLHI-2026-Annual-Report.pdf#page=37",
+      "data": [
+        1493058,
+        1370864
+      ]
+    }
+  },
+  "10326836": {
+    "title": "How did a bigger technology program affect spending?",
+    "shortName": "Protein Industries Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "Technology program expenses rose from $7.7 million to $18.6 million. Total revenue nearly doubled.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.proteinindustriescanada.ca/uploads/annual-reports/Appendix-B-Audited-Financial-Statements-2025-signed.pdf#page=6",
+    "label": "Protein Industries Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        27086405,
+        26860925,
+        225480
+      ],
+      [
+        13716475,
+        14506588,
+        -790113
+      ]
+    ],
+    "balance": {
+      "source": "https://www.proteinindustriescanada.ca/uploads/annual-reports/Appendix-B-Audited-Financial-Statements-2025-signed.pdf#page=5",
+      "label": "Protein Industries Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          24294916,
+          19971925,
+          4322991
+        ],
+        [
+          12871808,
+          8774297,
+          4097511
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.proteinindustriescanada.ca/uploads/annual-reports/Appendix-B-Audited-Financial-Statements-2025-signed.pdf#page=6",
+      "data": [
+        3914304,
+        3938090
+      ]
+    }
+  },
+  "10508683": {
+    "title": "Where did the new manufacturing funding go?",
+    "shortName": "NGen",
+    "end": "03-31",
+    "scale": 1000,
+    "group": "Research",
+    "note": "Next Generation Manufacturing Canada spent $50.4 million on projects and programs, up from $26.7 million in 2025.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.ngen.ca/hubfs/NGen_Annual-Report-2026.pdf#page=73",
+    "label": "NGen · Financial statements · PDF page 73",
+    "data": [
+      [
+        79399000,
+        78336000,
+        1063000
+      ],
+      [
+        64579000,
+        59786000,
+        4793000
+      ]
+    ],
+    "balance": {
+      "source": "https://www.ngen.ca/hubfs/NGen_Annual-Report-2026.pdf#page=72",
+      "label": "NGen · Financial statements · PDF page 72",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          85498000,
+          68451000,
+          17047000
+        ],
+        [
+          41826000,
+          25842000,
+          15984000
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.ngen.ca/hubfs/NGen_Annual-Report-2026.pdf#page=73",
+      "data": [
+        9898000,
+        9128000
+      ]
+    }
+  },
+  "11004557": {
+    "title": "What changed when revenue halved?",
+    "shortName": "Canada’s Ocean Supercluster",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "Technology Leadership project expenses fell from $39.1 million to $10.4 million. Spending fell alongside revenue.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://oceansupercluster.ca/wp-content/uploads/Annual-Report_2024-25_Eng.pdf#page=56",
+    "label": "Canada’s Ocean Supercluster · Financial statements · PDF page 56",
+    "data": [
+      [
+        24062503,
+        23755222,
+        307281
+      ],
+      [
+        48364370,
+        47561028,
+        803342
+      ]
+    ],
+    "balance": {
+      "source": "https://oceansupercluster.ca/wp-content/uploads/Annual-Report_2024-25_Eng.pdf#page=55",
+      "label": "Canada’s Ocean Supercluster · Financial statements · PDF page 55",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          32040745,
+          30451272,
+          1589473
+        ],
+        [
+          35069156,
+          33786964,
+          1282192
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries, benefits and contract labour",
+      "source": "https://oceansupercluster.ca/wp-content/uploads/Annual-Report_2024-25_Eng.pdf#page=56",
+      "data": [
+        3666232,
+        3824924
+      ]
+    }
+  },
+  "4022319": {
+    "title": "How much went into Accelerate awards?",
+    "shortName": "Mitacs",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "Accelerate awards accounted for $199.7 million of the $311.4 million spent by Mitacs in 2026. The rest includes internships, training and administration.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.mitacs.ca/wp-content/uploads/2026/07/2025-26_Financial-Report_EN.pdf#page=6",
+    "label": "Mitacs · Financial statements · PDF page 6",
+    "data": [
+      [
+        309683434,
+        311409547,
+        -1726113
+      ],
+      [
+        297425779,
+        286133875,
+        11291904
+      ]
+    ],
+    "balance": {
+      "source": "https://www.mitacs.ca/wp-content/uploads/2026/07/2025-26_Financial-Report_EN.pdf#page=5",
+      "label": "Mitacs · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          308314403,
+          260215277,
+          48099126
+        ],
+        [
+          320140605,
+          270315366,
+          49825239
+        ]
+      ]
+    }
+  },
+  "4036794": {
+    "title": "Can one fund be negative while the total is positive?",
+    "shortName": "Council of Canadian Academies",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "The council ended 2026 with a surplus. Its unrestricted fund still had a negative balance, but the deferred compensation fund brought total net assets above zero.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.cca-reports.ca/wp-content/uploads/2026/10/2025_26_CCA_Impact-Report-3.pdf#page=27",
+    "label": "Council of Canadian Academies · Financial statements · PDF page 27",
+    "data": [
+      [
+        4217497,
+        4166079,
+        51418
+      ],
+      [
+        3994201,
+        4047923,
+        -53722
+      ]
+    ],
+    "balance": {
+      "source": "https://www.cca-reports.ca/wp-content/uploads/2026/10/2025_26_CCA_Impact-Report-3.pdf#page=25",
+      "label": "Council of Canadian Academies · Financial statements · PDF page 25",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          952362,
+          396103,
+          556259
+        ],
+        [
+          1377586,
+          872745,
+          504841
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.cca-reports.ca/wp-content/uploads/2026/10/2025_26_CCA_Impact-Report-3.pdf#page=27",
+      "data": [
+        3116512,
+        2905003
+      ]
+    }
+  },
+  "4389859": {
+    "title": "How did the cancer partnership break even?",
+    "shortName": "Canadian Partnership Against Cancer",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "The partnership recorded $50.5 million from the federal government in 2026. Revenue exactly matched expenses in both years. Deferred contributions appear among liabilities.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://s22457.pcdn.co/wp-content/uploads/2026/07/20260331-FS-Final-English.pdf#page=5",
+    "label": "Canadian Partnership Against Cancer · Financial statements · PDF page 5",
+    "data": [
+      [
+        51573700,
+        51573700,
+        0
+      ],
+      [
+        61749427,
+        61749427,
+        0
+      ]
+    ],
+    "balance": {
+      "source": "https://s22457.pcdn.co/wp-content/uploads/2026/07/20260331-FS-Final-English.pdf#page=6",
+      "label": "Canadian Partnership Against Cancer · Financial statements · PDF page 6",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          9175150,
+          9175150,
+          0
+        ],
+        [
+          11253421,
+          11253421,
+          0
+        ]
+      ]
+    }
+  },
+  "345661": {
+    "title": "How did lower project costs change the result?",
+    "shortName": "Engineers Canada",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "Engineers Canada reports project spending below regular expenses. Those projects cost $866,054 in 2025, down from $3.9 million in 2024.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Project spending",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://engineerscanada.ca/system/files/Board-meeting-files/AMM%20book%202026-05-08.pdf#page=44",
+    "label": "Engineers Canada · Financial statements · PDF page 44",
+    "data": [
+      [
+        12387575,
+        11124282,
+        -866054,
+        397239
+      ],
+      [
+        12329612,
+        11133170,
+        -3922133,
+        -2725691
+      ]
+    ],
+    "balance": {
+      "source": "https://engineerscanada.ca/system/files/Board-meeting-files/AMM%20book%202026-05-08.pdf#page=43",
+      "label": "Engineers Canada · Financial statements · PDF page 43",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          15418179,
+          529358,
+          14888821
+        ],
+        [
+          15292704,
+          801122,
+          14491582
+        ]
+      ]
+    }
+  },
+  "8305633": {
+    "title": "How did strategic initiatives affect the 2023 result?",
+    "shortName": "CPA Canada",
+    "end": "03-31",
+    "scale": 1000,
+    "group": "Professions",
+    "note": "This historical comparison ends in March 2023. A separate $8.8 million expense for strategic initiatives outweighed $770,000 of investment income.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Investment income less strategic initiatives",
+      "Net result"
+    ],
+    "years": [
+      2023,
+      2022
+    ],
+    "source": "https://www.cpacanada.ca/-/media/site/operational/ex-executive/docs/03047-ex_2022-23-annual-report_fs-full_en_final.pdf#page=6",
+    "label": "CPA Canada · Financial statements · PDF page 6",
+    "data": [
+      [
+        130233000,
+        133486000,
+        -7998000,
+        -11251000
+      ],
+      [
+        124098000,
+        120009000,
+        740000,
+        4829000
+      ]
+    ],
+    "balance": {
+      "source": "https://www.cpacanada.ca/-/media/site/operational/ex-executive/docs/03047-ex_2022-23-annual-report_fs-full_en_final.pdf#page=5",
+      "label": "CPA Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          128692000,
+          44659000,
+          84033000
+        ],
+        [
+          141918000,
+          48811000,
+          93107000
+        ]
+      ]
+    }
+  },
+  "988421": {
+    "title": "How much revenue came from member services?",
+    "shortName": "Digital Health Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "Membership services generated $950,697 in 2026. The operations page also shows how eHealth events can incur costs in more than one fiscal year.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://digitalhealthcanada.com/wp-content/uploads/2026/07/2025-2026-Digital-Health-Canada-Annual-Report.pdf#page=26",
+    "label": "Digital Health Canada · Financial statements · PDF page 26",
+    "data": [
+      [
+        3952765,
+        3714081,
+        238684
+      ],
+      [
+        3372873,
+        3125763,
+        247110
+      ]
+    ],
+    "balance": {
+      "source": "https://digitalhealthcanada.com/wp-content/uploads/2026/07/2025-2026-Digital-Health-Canada-Annual-Report.pdf#page=24",
+      "label": "Digital Health Canada · Financial statements · PDF page 24",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          3245158,
+          2358466,
+          886692
+        ],
+        [
+          2605621,
+          1956613,
+          649008
+        ]
+      ]
+    }
+  },
+  "3858324": {
+    "title": "How did a discontinued program affect spending?",
+    "shortName": "Canada Health Infoway",
+    "end": "03-31",
+    "scale": 1000,
+    "group": "Infrastructure",
+    "note": "The totals combine continuing operations and the discontinued PrescribeIT program. The 2026 spending includes $24.6 million for PrescribeIT, covered by its revenue and restricted funding.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://www.infoway-inforoute.ca/en/component/edocman/6658-annual-report-2025-2026/view-document#page=26",
+    "label": "Canada Health Infoway · Financial statements · PDF page 26",
+    "data": [
+      [
+        86208000,
+        86208000,
+        0
+      ],
+      [
+        88443000,
+        88443000,
+        0
+      ]
+    ],
+    "balance": {
+      "source": "https://www.infoway-inforoute.ca/en/component/edocman/6658-annual-report-2025-2026/view-document#page=25",
+      "label": "Canada Health Infoway · Financial statements · PDF page 25",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          102476000,
+          102476000,
+          0
+        ],
+        [
+          116027000,
+          116027000,
+          0
+        ]
+      ]
+    }
+  },
+  "4073975": {
+    "title": "How did net assets grow with a zero operating result?",
+    "shortName": "Nuclear Waste Management Organization",
+    "end": "12-31",
+    "scale": 1000,
+    "group": "Infrastructure",
+    "note": "Revenue and expenses matched. The change in net assets reflects pension and other benefit remeasurements shown separately on PDF page 87.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.nwmo.ca/-/media/Reports-MASTER/Corporate-reports/Annual-and-triennial-reports/NWMO-Triennial-report-2023-25.ashx?rev=eda343f6179e49609e2f2e61a27fa691&sc_lang=en#page=86",
+    "label": "Nuclear Waste Management Organization · Consolidated accounts · PDF page 86",
+    "data": [
+      [
+        191438000,
+        191438000,
+        0
+      ],
+      [
+        348421000,
+        348421000,
+        0
+      ]
+    ],
+    "balance": {
+      "source": "https://www.nwmo.ca/-/media/Reports-MASTER/Corporate-reports/Annual-and-triennial-reports/NWMO-Triennial-report-2023-25.ashx?rev=eda343f6179e49609e2f2e61a27fa691&sc_lang=en#page=85",
+      "label": "Nuclear Waste Management Organization · Consolidated accounts · PDF page 85",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          127307000,
+          103246000,
+          24061000
+        ],
+        [
+          323662000,
+          308977000,
+          14685000
+        ]
+      ]
+    }
+  },
+  "2698129": {
+    "title": "How much did the agency spend against its budget?",
+    "shortName": "Canada’s Drug Agency",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "The Canadian Agency for Drugs and Technologies in Health operates as Canada’s Drug Agency. The agency spent $65.5 million in 2025 against a $69.8 million budget. Only actuals appear here.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.cda-amc.ca/sites/default/files/corporate/2025-03-31_EN_Financial_STMT.pdf#page=7",
+    "label": "Canada’s Drug Agency · Financial statements · PDF page 7",
+    "data": [
+      [
+        66989211,
+        65477768,
+        1511443
+      ],
+      [
+        54641281,
+        54794807,
+        -153526
+      ]
+    ],
+    "balance": {
+      "source": "https://www.cda-amc.ca/sites/default/files/corporate/2025-03-31_EN_Financial_STMT.pdf#page=6",
+      "label": "Canada’s Drug Agency · Financial statements · PDF page 6",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          26293447,
+          20460496,
+          5832951
+        ],
+        [
+          19031523,
+          14710015,
+          4321508
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.cda-amc.ca/sites/default/files/corporate/2025-03-31_EN_Financial_STMT.pdf#page=7",
+      "data": [
+        36262018,
+        35765006
+      ]
+    }
+  },
+  "1396447": {
+    "title": "How much did staff costs rise?",
+    "shortName": "Canadian Council on Animal Care",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "Salaries and benefits rose by about $161,000, outpacing the increase in revenue. The council still recorded a surplus.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://ccac.ca/sites/default/files/documents/CCAC_Financial_Statements_2024-2025.pdf#page=5",
+    "label": "Canadian Council on Animal Care · Financial statements · PDF page 5",
+    "data": [
+      [
+        3653526,
+        3595278,
+        58248
+      ],
+      [
+        3532954,
+        3366749,
+        166205
+      ]
+    ],
+    "balance": {
+      "source": "https://ccac.ca/sites/default/files/documents/CCAC_Financial_Statements_2024-2025.pdf#page=8",
+      "label": "Canadian Council on Animal Care · Financial statements · PDF page 8",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2514978,
+          294446,
+          2220532
+        ],
+        [
+          2366825,
+          204541,
+          2162284
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://ccac.ca/sites/default/files/documents/CCAC_Financial_Statements_2024-2025.pdf#page=5",
+      "data": [
+        2452191,
+        2290857
+      ]
+    }
+  },
+  "1833235": {
+    "title": "How much did the deficit shrink?",
+    "shortName": "Canadian Dental Hygienists’ Association",
+    "end": "04-30",
+    "scale": 1,
+    "group": "Professions",
+    "note": "Memberships generated nearly $5 million in 2025. Higher revenue helped narrow the deficit. The balance sheet combines all three funds.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://files.cdha.ca/AnnualReport/CDHA-EN-financialstatements2025.pdf#page=5",
+    "label": "Canadian Dental Hygienists’ Association · Summary statements · PDF page 5",
+    "data": [
+      [
+        6133353,
+        6189056,
+        -55703
+      ],
+      [
+        5698966,
+        5876449,
+        -177483
+      ]
+    ],
+    "balance": {
+      "source": "https://files.cdha.ca/AnnualReport/CDHA-EN-financialstatements2025.pdf#page=4",
+      "label": "Canadian Dental Hygienists’ Association · Summary statements · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          5955983,
+          2199212,
+          3756771
+        ],
+        [
+          6317078,
+          2504604,
+          3812474
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://files.cdha.ca/AnnualReport/CDHA-EN-financialstatements2025.pdf#page=5",
+      "data": [
+        2979779,
+        2873917
+      ]
+    }
+  },
+  "349780": {
+    "title": "What changed when convention costs fell?",
+    "shortName": "Canadian Psychological Association",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "The association’s annual convention cost $264,922 in 2024, down from $446,424 the previous year. Its overall surplus more than tripled.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2024,
+      2023
+    ],
+    "source": "https://cpa.ca/docs/File/Governance/2024-12-31%20Canadian%20Psychological%20Association%20wFS%20ENG.pdf#page=6",
+    "label": "Canadian Psychological Association · Financial statements · PDF page 6",
+    "data": [
+      [
+        3752847,
+        3591222,
+        161625
+      ],
+      [
+        3720386,
+        3669912,
+        50474
+      ]
+    ],
+    "balance": {
+      "source": "https://cpa.ca/docs/File/Governance/2024-12-31%20Canadian%20Psychological%20Association%20wFS%20ENG.pdf#page=5",
+      "label": "Canadian Psychological Association · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          4850776,
+          1569105,
+          3281671
+        ],
+        [
+          4634070,
+          1514024,
+          3120046
+        ]
+      ]
+    }
+  },
+  "385859": {
+    "title": "How did two project lines change the result?",
+    "shortName": "Canadian Counselling and Psychotherapy Association",
+    "end": "01-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "The association had a small operating surplus. Regional development and special projects then brought the final result into deficit.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Regional and special projects",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.ccpa-accp.ca/wp-content/uploads/2025/06/FY25_Financial-Statements-1.pdf#page=7",
+    "label": "Canadian Counselling and Psychotherapy Association · Financial statements · PDF page 7",
+    "data": [
+      [
+        3680127,
+        3671144,
+        -171870,
+        -162887
+      ],
+      [
+        3119518,
+        2956389,
+        -132607,
+        30522
+      ]
+    ],
+    "balance": {
+      "source": "https://www.ccpa-accp.ca/wp-content/uploads/2025/06/FY25_Financial-Statements-1.pdf#page=5",
+      "label": "Canadian Counselling and Psychotherapy Association · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2090884,
+          1356704,
+          734180
+        ],
+        [
+          1998027,
+          1101278,
+          896749
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://www.ccpa-accp.ca/wp-content/uploads/2025/06/FY25_Financial-Statements-1.pdf#page=7",
+      "data": [
+        2420362,
+        1856118
+      ]
+    }
+  },
+  "1969374": {
+    "title": "How can net assets be negative after a surplus?",
+    "shortName": "Canadian Society for Civil Engineering",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "Liabilities still exceeded assets in 2024. The annual surplus reduced the gap by $114,000.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Loss on equipment disposal",
+      "Net result"
+    ],
+    "years": [
+      2024,
+      2023
+    ],
+    "source": "https://www.csce.ca/common/Uploaded%20files/CSCE-AR-2024_FINAL.pdf#page=43",
+    "label": "Canadian Society for Civil Engineering · Financial statements · PDF page 43",
+    "data": [
+      [
+        694174,
+        560092,
+        -20082,
+        114000
+      ],
+      [
+        528825,
+        481820,
+        0,
+        47005
+      ]
+    ],
+    "balance": {
+      "source": "https://www.csce.ca/common/Uploaded%20files/CSCE-AR-2024_FINAL.pdf#page=42",
+      "label": "Canadian Society for Civil Engineering · Financial statements · PDF page 42",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          182459,
+          419388,
+          -236929
+        ],
+        [
+          471812,
+          822741,
+          -350929
+        ]
+      ]
+    }
+  },
+  "614904": {
+    "title": "How did investments cushion a deficit?",
+    "shortName": "Canadian Institute of Planners",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "This comparison ends in December 2024. An investment gain offset most of a $122,788 operating shortfall.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Gain on investments",
+      "Net result"
+    ],
+    "years": [
+      2024,
+      2023
+    ],
+    "source": "https://www.cip-icu.ca/wp-content/uploads/2025/05/2024-Canadian-Institute-of-Planners-Financial-Statements-ENGLISH-1.pdf#page=7",
+    "label": "Canadian Institute of Planners · Financial statements · PDF page 7",
+    "data": [
+      [
+        2895337,
+        3018125,
+        117168,
+        -5620
+      ],
+      [
+        2730937,
+        2715653,
+        40429,
+        55713
+      ]
+    ],
+    "balance": {
+      "source": "https://www.cip-icu.ca/wp-content/uploads/2025/05/2024-Canadian-Institute-of-Planners-Financial-Statements-ENGLISH-1.pdf#page=6",
+      "label": "Canadian Institute of Planners · Financial statements · PDF page 6",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          3808450,
+          733861,
+          3074589
+        ],
+        [
+          4016383,
+          936174,
+          3080209
+        ]
+      ]
+    }
+  },
+  "350753": {
+    "title": "What happened to the budgeted deficit?",
+    "shortName": "Canadian Association of Medical Radiation Technologists",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "The rightmost columns show actual results. The 2025 budget projected an $84,947 deficit, while the year ended with a $183,570 surplus.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://camrt.ca/wp-content/uploads/2026/05/20251231-Financial-Statements-ML-signed-CAMRT.pdf#page=5",
+    "label": "Canadian Association of Medical Radiation Technologists · Financial statements · PDF page 5",
+    "data": [
+      [
+        6418235,
+        6234665,
+        183570
+      ],
+      [
+        6044418,
+        5838741,
+        205677
+      ]
+    ],
+    "balance": {
+      "source": "https://camrt.ca/wp-content/uploads/2026/05/20251231-Financial-Statements-ML-signed-CAMRT.pdf#page=7",
+      "label": "Canadian Association of Medical Radiation Technologists · Financial statements · PDF pages 7–8",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          6842805,
+          3643507,
+          3199298
+        ],
+        [
+          6085250,
+          3069522,
+          3015728
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries, benefits and other staff expenses",
+      "source": "https://camrt.ca/wp-content/uploads/2026/05/20251231-Financial-Statements-ML-signed-CAMRT.pdf#page=5",
+      "data": [
+        2692658,
+        2551364
+      ]
+    }
+  },
+  "428957": {
+    "title": "Which revenue source doubled?",
+    "shortName": "Canadian Association of Journalists",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Media",
+    "note": "Sponsorships more than doubled to $100,100 in 2025. Participation fees and grants both fell.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://caj.ca/wp-content/uploads/2025-Financial-Statements.pdf#page=8",
+    "label": "Canadian Association of Journalists · Financial statements · PDF page 8",
+    "data": [
+      [
+        292439,
+        280290,
+        12149
+      ],
+      [
+        270788,
+        276389,
+        -5601
+      ]
+    ],
+    "balance": {
+      "source": "https://caj.ca/wp-content/uploads/2025-Financial-Statements.pdf#page=6",
+      "label": "Canadian Association of Journalists · Financial statements · PDF page 6",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          203232,
+          41264,
+          161968
+        ],
+        [
+          196211,
+          56392,
+          139819
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Wages",
+      "source": "https://caj.ca/wp-content/uploads/2025-Financial-Statements.pdf#page=8",
+      "data": [
+        110305,
+        89101
+      ]
+    }
+  },
+  "2495261": {
+    "title": "How did smaller investment gains change the result?",
+    "shortName": "Independent Production Fund",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Media",
+    "note": "Expenses here combine operating costs and $3.65 million in funding distributions in 2025. The balance sheet comparison is omitted because the published 2024 totals differ by $1.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Unrealized investment gain",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://www.ipf.ca/wp-content/uploads/2025/12/IPF-2025-FS-English.pdf#page=5",
+    "label": "Independent Production Fund · Operating fund · PDF page 5",
+    "data": [
+      [
+        5922094,
+        4737470,
+        210639,
+        1395263
+      ],
+      [
+        5635316,
+        4451888,
+        2787091,
+        3970519
+      ]
+    ]
+  },
+  "4231112": {
+    "title": "Why does $168.6 million in revenue leave just $42,914?",
+    "shortName": "Canadian Research Knowledge Network",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "The network reports $163.6 million in licence fees on both sides of its 2026 accounts. They explain why such a large revenue total can coexist with a $42,914 surplus. The comparative figures come from the 2026 summary.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2026,
+      2025
+    ],
+    "source": "https://annualreport.crkn-rcdr.ca/wp-content/uploads/2026/08/SummaryFinancialStatements-EN.pdf#page=5",
+    "label": "Canadian Research Knowledge Network · Summary statements · PDF page 5",
+    "data": [
+      [
+        168625324,
+        168582410,
+        42914
+      ],
+      [
+        162916633,
+        162857360,
+        59273
+      ]
+    ],
+    "balance": {
+      "source": "https://annualreport.crkn-rcdr.ca/wp-content/uploads/2026/08/SummaryFinancialStatements-EN.pdf#page=4",
+      "label": "Canadian Research Knowledge Network · Summary statements · PDF page 4",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          141010372,
+          136050230,
+          4960142
+        ],
+        [
+          161958085,
+          157040857,
+          4917228
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://annualreport.crkn-rcdr.ca/wp-content/uploads/2026/08/SummaryFinancialStatements-EN.pdf#page=5",
+      "data": [
+        3614605,
+        3556597
+      ]
+    }
+  },
+  "10182958": {
+    "title": "How much did spending fall with project revenue?",
+    "shortName": "Clean Resource Innovation Network",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Research",
+    "note": "Project revenue fell from $29.3 million to $19.7 million. Spending fell at nearly the same rate, leaving a smaller surplus. The two financial statements share one PDF page.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://assets.ctfassets.net/moavdcmtge6v/70CNMtjPgWnHM9GB7WtJqZ/05e41fa059432ea6ca4eb5abef627f2e/CRIN-AnnualReport-2024-25-Sept18-%C3%86_.pdf#page=12",
+    "label": "Clean Resource Innovation Network · Financial statements · PDF page 12",
+    "data": [
+      [
+        20359592,
+        20136799,
+        222793
+      ],
+      [
+        29809031,
+        29567821,
+        241210
+      ]
+    ],
+    "balance": {
+      "source": "https://assets.ctfassets.net/moavdcmtge6v/70CNMtjPgWnHM9GB7WtJqZ/05e41fa059432ea6ca4eb5abef627f2e/CRIN-AnnualReport-2024-25-Sept18-%C3%86_.pdf#page=12",
+      "label": "Clean Resource Innovation Network · Financial statements · PDF page 12",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          8941151,
+          8313182,
+          627969
+        ],
+        [
+          12799632,
+          12394456,
+          405176
+        ]
+      ]
+    }
+  },
+  "9755250": {
+    "title": "How did the federation finish 2023?",
+    "shortName": "Canadian Federation of Library Associations",
+    "end": "08-31",
+    "scale": 1,
+    "group": "Professions",
+    "note": "This historical comparison uses the federation’s unaudited 2023 accounts. The report restates prior-year balances.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2023,
+      2022
+    ],
+    "source": "https://cfla-fcab.ca/wp-content/uploads/2024/02/CFLA-SIGNED-FS-2023-1.pdf#page=5",
+    "label": "Canadian Federation of Library Associations · Unaudited statements · PDF page 5",
+    "data": [
+      [
+        150901,
+        144816,
+        6085
+      ],
+      [
+        160258,
+        96911,
+        63347
+      ]
+    ],
+    "balance": {
+      "source": "https://cfla-fcab.ca/wp-content/uploads/2024/02/CFLA-SIGNED-FS-2023-1.pdf#page=3",
+      "label": "Canadian Federation of Library Associations · Unaudited statements · PDF page 3",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          169764,
+          43000,
+          126764
+        ],
+        [
+          187775,
+          67096,
+          120679
+        ]
+      ]
+    }
+  },
+  "7776713": {
+    "title": "What changed when pickleball revenue stood still?",
+    "shortName": "Pickleball Canada",
+    "end": "12-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "Revenue rose by only $665, while costs climbed by more than $350,000. The federation moved from surplus to a small deficit.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://pickleballcanada.org/wp-content/uploads/2026/09/Pickleball-Canada-Audited-Financial-Statements-2025-Signed.pdf#page=8",
+    "label": "Pickleball Canada · Financial statements · PDF page 8",
+    "data": [
+      [
+        1240668,
+        1248336,
+        -7668
+      ],
+      [
+        1240003,
+        893090,
+        346913
+      ]
+    ],
+    "balance": {
+      "source": "https://pickleballcanada.org/wp-content/uploads/2026/09/Pickleball-Canada-Audited-Financial-Statements-2025-Signed.pdf#page=6",
+      "label": "Pickleball Canada · Financial statements · PDF page 6",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          1547817,
+          697937,
+          849880
+        ],
+        [
+          1432651,
+          575103,
+          857548
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries",
+      "source": "https://pickleballcanada.org/wp-content/uploads/2026/09/Pickleball-Canada-Audited-Financial-Statements-2025-Signed.pdf#page=8",
+      "data": [
+        431545,
+        242251
+      ]
+    }
+  },
+  "343609": {
+    "title": "How did the result change without insurance proceeds?",
+    "shortName": "Diving Plongeon Canada",
+    "end": "08-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "A $145,334 insurance payment helped the organization finish 2024 in surplus. The following year it recorded a currency loss and no insurance proceeds.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Insurance and currency",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://diving.ca/wp-content/uploads/2025/12/EN-FINAL-VERSION-2-compressed.pdf#page=62",
+    "label": "Diving Plongeon Canada · Financial statements · PDF page 62",
+    "data": [
+      [
+        7255955,
+        7553428,
+        -16747,
+        -314220
+      ],
+      [
+        7879362,
+        7890823,
+        96851,
+        85390
+      ]
+    ],
+    "balance": {
+      "source": "https://diving.ca/wp-content/uploads/2025/12/EN-FINAL-VERSION-2-compressed.pdf#page=60",
+      "label": "Diving Plongeon Canada · Financial statements · PDF page 60",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          2315248,
+          287921,
+          2027327
+        ],
+        [
+          3512756,
+          1171209,
+          2341547
+        ]
+      ]
+    }
+  },
+  "8304513": {
+    "title": "When did liabilities overtake assets?",
+    "shortName": "Climbing Escalade Canada",
+    "end": "03-31",
+    "scale": 1,
+    "group": "Sport",
+    "note": "The 2025 deficit brought net assets below zero. Both charts use the restated 2024 figures in the same report.",
+    "columns": [
+      "Revenue",
+      "Expenses",
+      "Net result"
+    ],
+    "years": [
+      2025,
+      2024
+    ],
+    "source": "https://climbingcanada.ca/wp-content/uploads/20250331-Final-FS-Climbing-Escalade-Canada_signed.pdf#page=7",
+    "label": "Climbing Escalade Canada · Financial statements · PDF page 7",
+    "data": [
+      [
+        869036,
+        923533,
+        -54497
+      ],
+      [
+        1061533,
+        990394,
+        71139
+      ]
+    ],
+    "balance": {
+      "source": "https://climbingcanada.ca/wp-content/uploads/20250331-Final-FS-Climbing-Escalade-Canada_signed.pdf#page=5",
+      "label": "Climbing Escalade Canada · Financial statements · PDF page 5",
+      "columns": [
+        "Assets",
+        "Liabilities",
+        "Net assets"
+      ],
+      "data": [
+        [
+          224222,
+          230413,
+          -6191
+        ],
+        [
+          197361,
+          149055,
+          48306
+        ]
+      ]
+    },
+    "pay": {
+      "label": "Salaries and benefits",
+      "source": "https://climbingcanada.ca/wp-content/uploads/20250331-Final-FS-Climbing-Escalade-Canada_signed.pdf#page=7",
+      "data": [
+        214873,
+        221133
+      ]
+    }
+  }
+}
