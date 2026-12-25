@@ -36,15 +36,48 @@ export async function read(path, signal) {
   if (!response.ok) throw new Error('Could not read '+path)
   return response
 }
+export function expandHistory({version, columns, ...history}) {
+  if (version !== 1 || columns.length !== 7 || columns.some(c=>c.length!==history.total))
+    throw new Error('Incomplete filing history')
+  const [ids,status,receipts,years,dates,other,basis] = columns
+  history.histories = {}
+  history.declarations = {}
+  ids.forEach((id,i)=>{
+    if (!/^[1-9][0-9]*$/.test(id) || history.histories[id] || years[i].length !== dates[i].length)
+      throw new Error('Invalid filing history')
+    const annual = years[i].map((year,j)=>{
+      const stamp = dates[i][j]
+      if (stamp === '') return [year,'']
+      const ymd = String((year || 0)*10000 + stamp)
+      return [year,ymd.slice(0,4)+'-'+ymd.slice(4,6)+'-'+ymd.slice(6)]
+    })
+    history.histories[id] = [status[i],receipts[i],annual,other[i]]
+    if (basis[i] !== null) {
+      if (!annual[basis[i]]) throw new Error('Missing declaration')
+      history.declarations[id] = annual[basis[i]]
+    }
+  })
+  return history
+}
+async function compressed(path, signal) {
+  const reply = await read(path,signal)
+  const bytes = new Uint8Array(await reply.arrayBuffer())
+  // Some proxies already decode a .gz response.
+  if (bytes[0] !== 31 || bytes[1] !== 139) return JSON.parse(new TextDecoder().decode(bytes))
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
+  return new Response(stream).json()
+}
 export async function data(path, signal) {
   if (['./history.json','./directory.json'].includes(path) && typeof DecompressionStream==='function') {
+    if (path === './history.json') {
+      try {
+        return expandHistory(await compressed('./history-columns.json.gz',signal))
+      } catch (err) {
+        if (signal?.aborted) throw err
+      }
+    }
     try {
-      const reply = await read(path+'.gz',signal)
-      const bytes = new Uint8Array(await reply.arrayBuffer())
-      // Some proxies already decode a .gz response.
-      if (bytes[0] !== 31 || bytes[1] !== 139) return JSON.parse(new TextDecoder().decode(bytes))
-      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
-      return await new Response(stream).json()
+      return await compressed(path+'.gz',signal)
     } catch (err) {
       if (signal?.aborted) throw err
     }

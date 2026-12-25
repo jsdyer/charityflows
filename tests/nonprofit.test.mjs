@@ -208,18 +208,25 @@ test('Federal agreement matches include exact roots and keep every version separ
 test('Ledger indexes accept gzip, already decoded and ordinary JSON on fallback', async t => {
   const {data} = await import('../web/nonprofits/widgets.mjs')
   const {gzipSync} = await import('node:zlib')
-  const expected = {checked:'2026-12-24'}
+  const expected = {checked:'2026-12-24', total:1, histories:{'7':['Unknown',[],[],2]}, declarations:{}}
+  const packet = JSON.stringify({version:1, checked:expected.checked, total:1,
+    columns:[['7'],['Unknown'],[[]],[[]],[[]],[2],[null]]})
   const plain = JSON.stringify(expected)
   const original = globalThis.fetch
   t.after(()=>{globalThis.fetch = original})
-  for (const body of [gzipSync(plain),plain,'corrupt']) {
+  for (const [body, fallback] of [[gzipSync(packet),null],[packet,null],['corrupt',gzipSync(plain)],['corrupt','corrupt']]) {
     const calls = []
     globalThis.fetch = async path => {
       calls.push(path)
-      return new Response(path.endsWith('.gz') ? body : plain)
+      return new Response(path.includes('columns') ? body : path.endsWith('.gz') ? fallback : plain)
     }
     assert.deepEqual(await data('./history.json'),expected)
-    assert.equal(calls.length,typeof DecompressionStream==='function' && body==='corrupt'?2:1)
+    const paths = typeof DecompressionStream==='function' ? ['./history-columns.json.gz'] : ['./history.json']
+    if (typeof DecompressionStream==='function' && fallback) {
+      paths.push('./history.json.gz')
+      if (fallback==='corrupt') paths.push('./history.json')
+    }
+    assert.deepEqual(calls,paths)
   }
 })
 

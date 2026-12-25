@@ -119,7 +119,46 @@ $('clear-basket').onclick = () => {
   $('query').focus();
 };
 
-function drawList(updateLink = true) {
+// The manifest supplies the unfiltered first page. Every search, filter,
+// sort, extra page or profile uses the full local lookup, shared across actions.
+let fullDirectory, complete = false, listRequest = 0;
+function indexRows(rows) {
+  for (const r of rows) {
+    r[7] = normalized([r[0], r[1], r[2], r[3], geography[r[2]],aliases.get(r[0])?.terms.join(' ')].join(' '));
+    r[8] = normalized(r[1]);
+    lookup.set(r[0], r);
+  }
+}
+function loadDirectory() {
+  if (fullDirectory) return fullDirectory;
+  $('result-status').textContent = 'Opening the complete directory for local search…';
+  $('results').inert = $('more').disabled = true;
+  fullDirectory = readJSON('./index.json').then(rows => {
+    if (rows.length !== manifest.charities) throw new Error('Directory edition changed');
+    lookup.clear();
+    indexRows(rows);
+    directory = rows;
+    sortedRevenue = [...rows].sort((a, b) => (b[5] ?? -Infinity) - (a[5] ?? -Infinity) || a[1].localeCompare(b[1]));
+    complete = true;
+    return true;
+  }).catch(() => {
+    fullDirectory = undefined;
+    $('results').replaceChildren();
+    $('more').hidden = true;
+    $('clear').hidden = false;
+    $('result-status').textContent = 'The directory could not be opened. Search again or reload this page.';
+    return false;
+  }).finally(() => {
+    $('results').inert = $('more').disabled = false;
+  });
+  return fullDirectory;
+}
+async function drawList(updateLink = true) {
+  const current = ++listRequest;
+  if (!complete && (charity || fullDirectory || Math.min(perPage, manifest.charities) > directory.length || $('query').value ||
+      $('region').value || $('designation').value || $('sort').value !== 'name')) {
+    if (!await loadDirectory() || current !== listRequest) return false;
+  }
   const text = normalized(searchText($('query').value));
   const tokens = text.split(' ').filter(Boolean);
   reportLinks('group-suggestions','Related group reports',text.length<3?[]:
@@ -135,7 +174,8 @@ function drawList(updateLink = true) {
       hits = matches.concat(hits.filter(r => !ids.has(r[0])));
     }
   }
-  $('result-status').textContent = hits.length ? integer.format(hits.length) + (hits.length === 1 ? ' charity' : ' charities') : 'No matches. Try fewer words or clear a filter.';
+  const total = complete ? hits.length : manifest.charities;
+  $('result-status').textContent = total ? integer.format(total) + (total === 1 ? ' charity' : ' charities') : 'No matches. Try fewer words or clear a filter.';
   if (!hits.length) {
     const next = document.createElement('a');
     next.href = './nonprofits/';
@@ -163,8 +203,9 @@ function drawList(updateLink = true) {
   });
   $('results').replaceChildren(...list);
   updateBasket();
-  $('more').hidden = perPage >= hits.length;
+  $('more').hidden = perPage >= total;
   if (updateLink) save();
+  return true;
 }
 
 function drawMetrics(row, baseline) {
@@ -363,7 +404,11 @@ async function open(row, savedPeriod, jump = true, target = null) {
   drawList(false);
   try {
     const bucket = Number(row[0].slice(0, 9)) % manifest.buckets;
-    if (!memo.has(bucket)) memo.set(bucket, await readJSON('./data/' + bucket + '.json'));
+    const [ready, filings] = await Promise.all([
+      loadDirectory(), memo.get(bucket) || readJSON('./data/' + bucket + '.json')
+    ]);
+    if (!ready) throw new Error('Directory unavailable');
+    memo.set(bucket, filings);
     if (request !== ticket) return;
     historyRows = memo.get(bucket)[row[0]];
     if (!historyRows?.length) throw new Error('No filing rows');
@@ -550,7 +595,7 @@ async function init() {
     $('query').focus({preventScroll:true});
     $('query').scrollIntoView({block:'center'});
   }
-  function submit() {
+  async function submit() {
     if (!$('query').value.trim()) return find();
     clearTimeout(timer);
     if (!ready) {
@@ -558,7 +603,7 @@ async function init() {
       $('result-status').scrollIntoView({block:'center'});
       return;
     }
-    drawList();
+    if (!await drawList()) return;
     ($('results').querySelector('button') || $('clear')).focus({preventScroll:true});
     $('directory').scrollIntoView({block:'start'});
   }
@@ -608,20 +653,17 @@ async function init() {
       $('source-list').append(' ', a);
     }
     for (const [code, label] of Object.entries(statuses)) $('designation').append(option(label, code));
-    directory = await readJSON('./index.json');
-    for (const r of directory) {
-      r[7] = normalized([r[0], r[1], r[2], r[3], geography[r[2]],aliases.get(r[0])?.terms.join(' ')].join(' '));
-      r[8] = normalized(r[1]);
-      lookup.set(r[0], r);
-    }
-    sortedRevenue = [...directory].sort((a, b) => (b[5] ?? -Infinity) - (a[5] ?? -Infinity) || a[1].localeCompare(b[1]));
-    const regions = [...new Set(directory.map(r => r[2]).filter(r => r))].sort();
+    if (manifest.preview) {
+      directory = manifest.preview.rows;
+      indexRows([...directory, ...manifest.preview.examples]);
+    } else if (!await loadDirectory()) return; // Earlier cached manifests.
+    const regions = manifest.preview?.regions || [...new Set(directory.map(r => r[2]).filter(Boolean))].sort();
     $('region').append(...regions.map(r => option(geography[r] || r, r)));
   } catch {
     $('result-status').textContent = 'The directory could not be opened. Follow the official charity-search link or reload this page.';
     return;
   }
-  function restore() {
+  async function restore() {
     clearTimeout(timer);
     const hash = new URLSearchParams(location.hash.slice(1));
     $('query').value = pendingQuery ?? (hash.get('query') || '').slice(0,130);
@@ -630,6 +672,10 @@ async function init() {
       const select = $(field);
       select.value = hash.get(field);
       if (select.selectedIndex < 0) select.selectedIndex = 0;
+    }
+    if (hash.has('charity') && !complete) {
+      const ticket = ++request;
+      if (!await loadDirectory() || ticket !== request) return;
     }
     const selected = lookup.get(hash.get('charity'));
     if (selected) open(selected, hash.get('period'), true, hash);
@@ -657,10 +703,10 @@ async function init() {
     $('track-gifts').focus();
   };
   $('jump-gifts').addEventListener('click', () => $('gift-title').focus());
-  $('more').addEventListener('click', () => {
+  $('more').addEventListener('click', async () => {
     const next = perPage;
     perPage += 15;
-    drawList();
+    if (!await drawList()) return;
     $('results').children[next]?.querySelector('button')?.focus();
   });
   $('period').addEventListener('change', () => { drawPeriod(); $('action-status').textContent = ''; });
@@ -681,7 +727,7 @@ async function init() {
   ready = true;
   for (const field of ['region','designation','sort']) $(field).disabled = false;
   window.addEventListener('popstate', restore);
-  restore();
+  await restore();
   if (submitted && !charity) submit();
 }
 init();

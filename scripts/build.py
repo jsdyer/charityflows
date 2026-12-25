@@ -195,6 +195,24 @@ def group_details(bn, history, transfers):
             row[8] = [entry[:3] for entry in row[8][:GRANT_LIMIT]]
 
 
+def directory_preview(rows, example):
+    """Everything needed for the unfiltered first page and gift chart."""
+    numbers = set()
+    if example:
+        numbers.add(example["donor"])
+        numbers.update(bn for bn, name, *_ in example["row"][8] if bn and not name)
+    preview = {
+        "rows": rows[:15],
+        "regions": sorted({r[2] for r in rows if r[2]}),
+        "examples": [r for r in rows if r[0] in numbers],
+    }
+    size = len(encode(preview))
+    print("Directory preview", size, "bytes")
+    if size > 12_000:
+        raise ValueError("Directory preview exceeds 12,000 bytes")
+    return preview
+
+
 def publish(files, scratch):
     if __package__:
         from . import england_wales
@@ -256,6 +274,7 @@ def publish(files, scratch):
     paired(dist / "index.json", directory)
     built = datetime.now(timezone.utc).date().isoformat()
     (dist / "manifest.json").write_bytes(encode({
+        "preview": directory_preview(directory, example),
         "example": example, "built": built, "charities": len(directory), "filings": filings, "covered": covered, "buckets": BUCKETS,
         "grantLimit": GRANT_LIMIT, "sources": {yr: CDN + src["dataset"] for yr, src in SOURCES.items()},
         "giftSources": {yr: source_url(yr, "gifts") for yr in SOURCES},

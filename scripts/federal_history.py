@@ -118,6 +118,27 @@ def summarize(label, events, through):
     return [LABEL.get(label, 'Unknown'), dates, returns, len(events)-len(dates)-len(returns)], basis
 
 
+def compact_history(meta):
+    """Keep all event order, missing values and duplicate receipts intact."""
+    payload = dict(meta)
+    declarations = payload.pop('declarations')
+    rows = []
+    for number, (status, receipts, returns, other) in payload.pop('histories').items():
+        # Separate year and date columns compress well. Most receipt years
+        # equal the return year, but they can differ in either direction.
+        years = [year for year, _ in returns]
+        dates = [int(day.replace('-', '')) - (year or 0) * 10000 if day else ''
+                 for year, day in returns]
+        declaration = returns.index(declarations[number]) if number in declarations else None
+        rows.append((number, status, receipts, years, dates, other, declaration))
+    payload.update(version=1, columns=list(zip(*rows)))
+    encoded = gzip.compress(packed(payload), compresslevel=5, mtime=0)
+    print('Federal browser history', len(encoded), 'bytes')
+    if len(encoded) > 1_600_000:
+        raise ValueError('Federal history exceeds 1,600,000 compressed bytes')
+    return encoded
+
+
 def publish(dist, doc=None):
     if doc is None:
         doc = validate(load(), directory())
@@ -145,6 +166,7 @@ def publish(dist, doc=None):
                 matched=len(histories), total=len(histories),
                 source=SOURCE, unavailable=[], counts=dict(count))
     (target / 'history.json').write_bytes(packed(meta))
+    (target / 'history-columns.json.gz').write_bytes(compact_history(meta))
     print('Federal histories', doc['checked'], len(histories), 'including individual checks',
           len(doc['individual']), dict(count), flush=True)
     return meta

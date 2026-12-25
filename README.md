@@ -85,7 +85,7 @@ The Canada Revenue Agency publishes annual T3010 packages on the Open Government
 
 The [2011 package](https://open.canada.ca/data/en/dataset/8e4fbdda-f73e-4c49-b0f3-79b86d4a81fb) has no published recipient table in the catalogue checked December 4, 2026. The chart includes those finances and leaves gift count and total unknown. For the other years the build matches donor business number and fiscal period end within one annual package, plus form ID from 2009 onward. If the same filing key occurs in multiple packages, the later package takes precedence. Names, locations and designations use the latest identification entry. Reporting periods use the original dates. Financial metrics use CRA form lines 4700, 5100, 4200 and 4350. The gifts panel uses positive `Total Gifts` amounts and combines rows sharing a full recipient account number. The letters in `RR` are case-insensitive. All nine business-number digits and four account digits must match. Other recipient rows remain separate. Counts and totals cover all matched gifts in the selected filing. The table and its CSV present the 40 largest entries per period. Fields for addresses, directors and non-qualified donees are outside the index. Filings are self-reported and names may change.
 
-You can type a search or choose an example while the directory downloads. Province, designation and sort become available once it opens. With Python Playwright and Chromium installed, run `python3 tests/slow_directory.py` for the delayed-load regression check.
+The opening page uses the manifest for the first 15 charities, all region options and the gift example. The first search, filter, sort, additional page or charity profile requests the complete directory once. Searches stay local. Typing while it loads applies the latest query. The build checks that the preview adds at most 12,000 bytes to the manifest. With Python Playwright and Chromium installed, run `python3 tests/slow_directory.py` for the delayed-load regression check.
 
 The opening chart takes the five largest entries from the latest CanadaHelps filing with matched gifts. The build includes this small preview in the manifest. Selected profiles use the same chart and ranking, with bar length relative to the largest entry in that filing.
 
@@ -106,6 +106,10 @@ The [CoolCode VPS watchdog](https://github.com/jsdyer/jsdyer.github.io/tree/main
 <!-- /schedule-reliability -->
 
 ## Nonprofit Ledger
+
+The ledger uses a compressed, column-based copy of the filing summaries for its opening charts and searches. The build records receipt dates relative to each annual return year, preserving missing dates, late filings, duplicate entries and the exact declaration used. The original history files and event downloads remain available. The browser falls back to the original history if the compact copy is unavailable. The compressed copy has a build budget of 1,600,000 bytes.
+
+Run `node --test tests/preview.test.mjs` after the build to compare every reconstructed summary with its original and check the charity preview against the complete directory.
 
 The directory covers 50,368 active corporations under the Canada Not-for-profit Corporations Act on December 24, 2026. The nine-digit business number appears in the 2003–2025 index for 11,503 rows and has no match for 38,387. The other 478 lack a number. The index is historical. Consult the CRA for current registration. The location describes a registered office. The annual corporate return year does not identify financial statements.
 
